@@ -32,7 +32,7 @@ class IA:
     def __init__(self, cle: str, cfg: dict):
         self.cle, self.cfg = cle, cfg
         self.epuises: dict[str, str] = {}
-        self.appels, self.dernier = 0, 0.0
+        self.appels, self.dernier, self.debut = 0, 0.0, time.monotonic()
 
     def demander(self, role: str, consigne: str, donnees, schema: dict):
         if not self.cle:
@@ -60,7 +60,10 @@ class IA:
 
     def _appeler(self, modele, consigne, donnees, schema) -> str | None:
         """Texte JSON, ou None si ce modèle n'est plus utilisable."""
+        pannes = 0
         for essai in range(5):
+            if time.monotonic() - self.debut > self.cfg["duree_max_minutes"] * 60:
+                raise IAIndisponible(f"durée maximale de {self.cfg['duree_max_minutes']} minutes atteinte")
             if self.appels >= self.cfg["max_appels"]:
                 raise IAIndisponible(f"garde-fou de {self.cfg['max_appels']} appels atteint")
             time.sleep(max(0, self.dernier + self.cfg["pause_secondes"] - time.monotonic()))
@@ -70,10 +73,14 @@ class IA:
                                   headers={"x-goog-api-key": self.cle},
                                   json=self._corps(consigne, donnees, schema))
             except requests.RequestException as e:
-                if essai >= 2:
+                print(f"IA {self.appels} {modele} : {type(e).__name__} après {time.monotonic() - self.dernier:.0f} s", flush=True)
+                pannes += 1
+                if pannes >= 2:                # modèle surchargé : on passe au suivant
                     self.epuises[modele] = type(e).__name__
                     return None
                 continue
+            print(f"IA {self.appels} {modele} : HTTP {r.status_code} en {time.monotonic() - self.dernier:.0f} s"
+                  + ("" if r.status_code == 200 else f", {_motif(r)[:160]}"), flush=True)
             if r.status_code == 200:
                 try:
                     c = r.json()["candidates"][0]
@@ -89,7 +96,10 @@ class IA:
                 m = re.search(r'"retryDelay":\s*"(\d+)', r.text)
                 time.sleep(min(int(m.group(1)) + 1 if m else 30, 70))
             elif r.status_code >= 500:
-                time.sleep(10 * (essai + 1))
+                pannes += 1
+                if pannes >= 3:
+                    break
+                time.sleep(15 * pannes)
             elif r.status_code == 400 and "API key" not in r.text:
                 raise IAErreur(f"demande refusée : {_motif(r)}")
             else:
