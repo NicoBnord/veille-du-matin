@@ -1,0 +1,157 @@
+{
+ "code": "FRA",
+ "nom": "France",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "La France importe des hydrocarbures et des produits énergétiques.",
+    "source": 2
+   },
+   {
+    "fait": "La sécurité énergétique repose sur une forte production nucléaire.",
+    "source": 2
+   },
+   {
+    "fait": "Le pays assure sa souveraineté par une production agricole diversifiée.",
+    "source": 2
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "La France est liée aux traités et directives de l'Union européenne.",
+    "source": 3
+   },
+   {
+    "fait": "L'économie dépend des investissements directs étrangers.",
+    "source": 2
+   },
+   {
+    "fait": "Le commerce extérieur est fortement orienté vers l'Union européenne.",
+    "source": 2
+   }
+  ],
+  "allies": [
+   {
+    "fait": "L'Allemagne est un partenaire privilégié dans la coopération bilatérale.",
+    "source": 1
+   },
+   {
+    "fait": "La France est membre fondateur de l'OTAN.",
+    "source": 1
+   },
+   {
+    "fait": "Le partenariat avec les Émirats arabes unis inclut des contrats d'armement.",
+    "source": 1
+   },
+   {
+    "fait": "Le Qatar collabore dans les secteurs de la sécurité et des hydrocarbures.",
+    "source": 1
+   }
+  ],
+  "rivaux": [
+   {
+    "fait": "La France s'est opposée à l'intervention américaine en Irak en 2003.",
+    "source": 1
+   },
+   {
+    "fait": "Le pays s'oppose aux mouvements russes contre l'Ukraine.",
+    "source": 1
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "Le président Macron souhaite accroître l'indépendance économique nationale.",
+    "source": 2
+   },
+   {
+    "fait": "La diplomatie française met en avant les droits de l'homme.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "La dette publique française est élevée par rapport au PIB.",
+    "source": 2
+   },
+   {
+    "fait": "Le chômage structurel reste une préoccupation majeure.",
+    "source": 2
+   },
+   {
+    "fait": "La réforme des retraites a suscité d'importantes contestations sociales.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [
+   {
+    "fait": "Le gouvernement français refuse l'ingérence dans ses subdivisions administratives.",
+    "source": 3
+   },
+   {
+    "fait": "L'exécutif ne peut pas gouverner par décret en dehors des cas d'urgence.",
+    "source": 3
+   }
+  ],
+  "reactions_passees": [
+   {
+    "fait": "La France a mené des opérations militaires au Mali.",
+    "source": 1
+   },
+   {
+    "fait": "La France a soutenu l'attaque israélienne lors de la crise de Suez.",
+    "source": 1
+   },
+   {
+    "fait": "Les diplomates français ont fait grève en 2022.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": 41.7548883068387,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=FRA"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 10.5510306048836,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=FRA"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 11.5126596964816,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=FRA"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 67.9747342736055,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=FRA"
+  },
+  {
+   "nom": "Population",
+   "valeur": 68997455,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=FRA"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of France",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_France&oldid=1392643485"
+  },
+  {
+   "titre": "Economy of France",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_France&oldid=1393548577"
+  },
+  {
+   "titre": "Politics of France",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_France&oldid=1390029738"
+  }
+ ]
+}

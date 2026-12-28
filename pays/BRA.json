@@ -1,0 +1,120 @@
+{
+ "code": "BRA",
+ "nom": "Brésil",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "Le Brésil a atteint l'autosuffisance pétrolière en 2006-2007.",
+    "source": 2
+   },
+   {
+    "fait": "Le pays produit de l'énergie principalement via des sources renouvelables.",
+    "source": 2
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "La Chine est le premier partenaire pour les exportations brésiliennes en 2021.",
+    "source": 2
+   },
+   {
+    "fait": "La Chine est également le premier fournisseur d'importations du pays.",
+    "source": 2
+   }
+  ],
+  "allies": [
+   {
+    "fait": "Le Brésil appartient au groupe BRICS avec la Russie, l'Inde, la Chine et l'Afrique du Sud.",
+    "source": 1
+   },
+   {
+    "fait": "Le Brésil fait partie du groupe G4 pour réformer le Conseil de sécurité de l'ONU.",
+    "source": 1
+   }
+  ],
+  "rivaux": [],
+  "priorites": [
+   {
+    "fait": "Le Brésil souhaite obtenir un siège permanent au Conseil de sécurité de l'ONU.",
+    "source": 1
+   },
+   {
+    "fait": "La politique étrangère privilégie l'intégration régionale en Amérique du Sud.",
+    "source": 1
+   },
+   {
+    "fait": "Le Brésil utilise l'aide au développement pour renforcer ses liens internationaux.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "Le pays fait face à une bureaucratie complexe pour les affaires.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [
+   {
+    "fait": "Le Brésil s'oppose officiellement aux interventions militaires étrangères.",
+    "source": 1
+   }
+  ],
+  "reactions_passees": [
+   {
+    "fait": "Le Brésil a commandé une force de stabilisation de l'ONU en Haïti.",
+    "source": 1
+   },
+   {
+    "fait": "Le pays a quitté l'UNASUR en 2019 pour rejoindre PROSUR.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": -10.8440412585642,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=BRA"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 11.0881349065327,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=BRA"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 5.52507357671033,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=BRA"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 35.2914822615074,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=BRA"
+  },
+  {
+   "nom": "Population",
+   "valeur": 212812405,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=BRA"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of Brazil",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Brazil&oldid=1392559539"
+  },
+  {
+   "titre": "Economy of Brazil",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Brazil&oldid=1392696317"
+  },
+  {
+   "titre": "Politics of Brazil",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Brazil&oldid=1390595856"
+  }
+ ]
+}

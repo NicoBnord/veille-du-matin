@@ -1,0 +1,101 @@
+{
+ "code": "CHN",
+ "nom": "Chine",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "La Chine importe des ressources énergétiques et des matières premières pour alimenter son économie.",
+    "source": 1
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "L'économie chinoise dépend fortement des relations d'exportation et de son secteur manufacturier.",
+    "source": 2
+   }
+  ],
+  "allies": [
+   {
+    "fait": "La Chine maintient des relations diplomatiques et économiques étroites avec de nombreux pays en développement à travers des forums multilatéraux.",
+    "source": 1
+   }
+  ],
+  "rivaux": [
+   {
+    "fait": "Les États-Unis et la Chine sont engagés dans une guerre commerciale et une concurrence pour la domination économique et technologique.",
+    "source": 1
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "Le gouvernement donne la priorité au développement de la fabrication de haute technologie et de l'innovation.",
+    "source": 2
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "La main-d'œuvre chinoise diminue en raison d'un vieillissement rapide de la population.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [
+   {
+    "fait": "La Chine refuse d'entretenir des relations diplomatiques avec tout pays reconnaissant Taïwan.",
+    "source": 1
+   }
+  ],
+  "reactions_passees": [
+   {
+    "fait": "La Chine a mis en place ses propres accords commerciaux multilatéraux en réponse aux tarifs douaniers américains en 2017.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": 24.0191966181448,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=CHN"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 18.05726254831,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=CHN"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 8.01385425531727,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=CHN"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 37.9563878652794,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=CHN"
+  },
+  {
+   "nom": "Population",
+   "valeur": 1406585000,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=CHN"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of China",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_China&oldid=1393326743"
+  },
+  {
+   "titre": "Economy of China",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_China&oldid=1392441508"
+  },
+  {
+   "titre": "Politics of China",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_China&oldid=1393445690"
+  }
+ ]
+}
