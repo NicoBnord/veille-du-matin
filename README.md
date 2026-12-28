@@ -36,8 +36,9 @@ Onglet **Actions > Veille du matin > Run workflow**, puis choisis :
 2. `tester-sources` : ouvre l'étape « Lancer » pour voir quelles sources répondent.
 3. `calibrer` : affiche le seuil de regroupement conseillé. Reporte-le dans `config/reglages.yaml` (`seuil`).
 4. `collecter` : le rapport s'affiche en bas de la page de l'exécution. Vérifie les regroupements.
-5. `pays` : crée les 12 fiches pays.
-6. `veille` : analyse, page et envoi. Le lien du message peut montrer l'édition précédente pendant une ou deux minutes.
+5. `tri` : essai rapide qui liste les sujets majeurs retenus, sans fiches ni envoi.
+6. `pays` : crée les 12 fiches pays.
+7. `veille` : analyse, page et envoi. Le lien du message peut montrer l'édition précédente pendant une ou deux minutes.
 
 Pour vérifier le message d'échec : mets `articles_min: 99999` dans `config/reglages.yaml`,
 lance `collecter`, puis remets `40`.
