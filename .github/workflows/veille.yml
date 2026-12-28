@@ -67,7 +67,9 @@ jobs:
           esac
       - name: Afficher le rapport
         if: always() && hashFiles('sortie/rapport.md') != ''
-        run: head -c 900000 sortie/rapport.md >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          head -c 900000 sortie/rapport.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "$ACTION" = collecter ]; then cat sortie/rapport.md; fi
       - uses: actions/upload-artifact@v7
         if: always() && hashFiles('sortie/rapport.md') != ''
         with:
