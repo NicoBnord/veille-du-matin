@@ -1,0 +1,2069 @@
+{
+ "date": "2026-12-28",
+ "avis": [],
+ "fiches": [
+  {
+   "id": "c61f6db2c1",
+   "titre_source": "SCMP Plus’ year in review 2026: US-China relations",
+   "titre": "Bilan des relations États-Unis-Chine pour 2026",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 80,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Chine"
+   ],
+   "zones": [
+    "Chine"
+   ],
+   "analyse": {
+    "resume": "En 2026, les relations entre les États-Unis et la Chine ont été marquées par quatre rencontres entre les présidents Donald Trump et Xi Jinping. Les deux pays ont maintenu une trêve commerciale fragile convenue à Busan en octobre 2025. Cependant, des différends subsistent concernant les droits de douane, l'intelligence artificielle et les marchés énergétiques.",
+    "pourquoi": "Ces discussions régulent la concurrence économique et technologique mondiale entre les deux puissances.",
+    "termes": [
+     {
+      "anglais": "trade truce",
+      "francais": "trêve commerciale"
+     },
+     {
+      "anglais": "tariffs",
+      "francais": "tarifs douaniers"
+     },
+     {
+      "anglais": "advanced Nvidia chips",
+      "francais": "puces Nvidia avancées"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis et Chine (bilan général)",
+      "recit": "Quatre réunions en face-à-face ont permis de stabiliser les relations bilatérales et de préserver la trêve commerciale de Busan, malgré des tensions persistantes sur la technologie et l'énergie.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les relations bilatérales restent tendues mais encadrées par des discussions au sommet pour éviter une rupture commerciale totale.",
+     "raison": "Le rapport d'activité de fin d'année documente les quatre rencontres présidentielles et le maintien de la trêve de Busan.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Maintien de restrictions sur les technologies avancées tout en préservant le dialogue commercial.",
+      "appui": "M1.A1"
+     },
+     {
+      "pays": "Chine",
+      "reaction": "Recherche de stabilité pour ses exportations tout en subissant l'impact des restrictions sur les puces avancées.",
+      "appui": "M1.A1"
+     }
+    ],
+    "chaine": [
+     "Maintien de la trêve commerciale",
+     "Poursuite des exportations et des échanges technologiques sous contraintes",
+     "Stabilisation relative des marchés mondiaux"
+    ],
+    "entreprises": [
+     {
+      "nom": "Nvidia",
+      "effet": "incertain",
+      "pourquoi": "Les restrictions sur l'utilisation de ses puces avancées par des entreprises chinoises testent les liens bilatéraux."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Reprise des hostilités douanières en cas d'échec des négociations sur l'intelligence artificielle.",
+      "echeance": "À court terme",
+      "signal": "Annonce de nouvelles surtaxes douanières par Washington ou Pékin."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "SCMP Plus’ year in review 2026: US-China relations",
+     "lien": "https://www.scmp.com/plus/news/china/diplomacy/article/3379535/scmp-plus-year-review-2026-us-china-relations"
+    }
+   ],
+   "suivi": "c61f6db2c1",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "8f7073d457",
+   "titre_source": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
+   "titre": "Frappes militaires américaines contre Cuba",
+   "niveau": "confirmé",
+   "raison": "au moins 4 sources indépendantes",
+   "importance": 75,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Cuba",
+    "Iran",
+    "Royaume-Uni",
+    "Somalie",
+    "Irak",
+    "Yémen",
+    "Syrie",
+    "Nigéria",
+    "Venezuela",
+    "Brésil",
+    "Afrique du Sud",
+    "Chine",
+    "Mexique",
+    "Pérou",
+    "Russie"
+   ],
+   "zones": [
+    "Afrique",
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Les États-Unis ont mené une frappe de précision contre des sites militaires et un chantier naval à La Havane pour éliminer un programme de drones et de missiles offensifs. Le président américain Donald Trump a justifié l'attaque par la menace directe que représentait l'île, tandis que le président cubain Miguel Díaz-Canel a dénoncé un prétexte mensonger. Une réunion d'urgence du Conseil de sécurité de l'ONU est prévue.",
+    "pourquoi": "Cette action militaire directe marque une escalade majeure des tensions et de l'confrontation entre Washington et La Havane.",
+    "termes": [
+     {
+      "anglais": "precision strike",
+      "francais": "frappe de précision"
+     },
+     {
+      "anglais": "naval shipyard",
+      "francais": "chantier naval"
+     },
+     {
+      "anglais": "security threat",
+      "francais": "menace pour la sécurité"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les frappes étaient nécessaires pour détruire un programme d'armes et de drones offensifs qui menaçait directement le territoire américain.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103"
+       },
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss"
+       }
+      ]
+     },
+     {
+      "camp": "Cuba",
+      "recit": "Les accusations américaines constituent un prétexte calomnieux et mensonger pour justifier une agression injustifiée contre le pays.",
+      "sources": [
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump"
+       },
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'armée américaine a effectivement mené des frappes aériennes sur des infrastructures militaires à La Havane.",
+     "raison": "L'annonce officielle de l'administration américaine est confirmée par de nombreux médias internationaux et observateurs sur place.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "Condamnation ferme des frappes qualifiées d'acte d'agression non provoqué.",
+      "appui": "M5.A1"
+     },
+     {
+      "pays": "Chine",
+      "reaction": "Condamnation de l'offensive américaine et dénonciation d'ambitions impériales.",
+      "appui": "M5.A3"
+     }
+    ],
+    "chaine": [
+     "Frappes aériennes américaines à La Havane",
+     "Saisine d'urgence du Conseil de sécurité de l'ONU",
+     "Tensions géopolitiques accrues dans la région caribéenne"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Nouvelles actions militaires américaines si Cuba riposte à l'attaque.",
+      "echeance": "À très court terme",
+      "signal": "Déclarations de représailles ou mouvements de troupes cubains."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "lien": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Democratas se posicionam contra eventual ataque de Trump a Cuba",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/democratas-se-posicionam-contra-eventual-ataque-de-trump-a-cuba.shtml"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Cuban president vows to ‘repel any aggression’ after US strikes Havana sites",
+     "lien": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "DIRECT - Frappes américaines sur Cuba: le Conseil de sécurité de l'ONU tiendra une réunion d'urgence ce mardi",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261228-les-%C3%A9tats-unis-ont-lanc%C3%A9-une-frappe-de-pr%C3%A9cision-contre-cuba-selon-le-pr%C3%A9sident-donald-trump"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Trump says US military launched strike on Cuba",
+     "lien": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "EUA atacam Cuba, e Trump diz ter destruído programa de drones e mísseis da ilha",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-eua-lancaram-ataque-de-precisao-contra-cuba.shtml"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "Trump says 'we're not finished' after U.S. strikes Cuba",
+     "lien": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Trump threatens Cuba with 'crippling' attack if it retaliates",
+     "lien": "https://www.dw.com/en/trump-threatens-cuba-with-crippling-attack-if-it-retaliates/live-80303551"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+     "lien": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump diz a jornal que 'não pretende' realizar novos ataques imediatos a Cuba",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-a-jornal-que-nao-pretende-realizar-novos-ataques-imediatos-a-cuba.shtml"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "US strike on Havana first direct confrontation between two countries in Cuba — media",
+     "lien": "https://tass.com/world/2242139"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Cuban Foreign Ministry slams US recent attack as 'unjustified act of aggression'",
+     "lien": "https://tass.com/world/2242157"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Amorim diz que ataque dos EUA contra Cuba viola carta da ONU e que ilha não é Venezuela",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/amorim-diz-que-ataque-dos-eua-viola-carta-da-onu-e-que-ilha-nao-e-venezuela.shtml"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "US to deliver new strikes against Cuba if Havana opts to respond — Trump",
+     "lien": "https://tass.com/world/2242165"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "US strike on Cuba to achieve nothing — Medvedev",
+     "lien": "https://tass.com/politics/2242177"
+    }
+   ],
+   "suivi": "8f7073d457",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "1eb2a4da9e",
+   "titre_source": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+   "titre": "Bilan des victimes et situation humanitaire à Gaza",
+   "niveau": "confirmé",
+   "raison": "au moins 3 sources indépendantes",
+   "importance": 75,
+   "theme": "conflits",
+   "pays": [
+    "Palestine",
+    "Israël",
+    "Territoires palestiniens"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Monde",
+    "Moyen-Orient",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Le bilan des morts du conflit à Gaza a atteint 75 000 Palestiniens depuis octobre 2023, selon le ministère de la Santé. Malgré l'entrée en vigueur d'un cessez-le-feu en octobre 2025, des milliers de personnes restent portées disparues et les conditions de vie quotidiennes demeurent extrêmement difficiles en raison des destructions massives.",
+    "pourquoi": "Ce décompte documente l'ampleur de la crise humanitaire et sanitaire à la suite de plusieurs années d'affrontements.",
+    "termes": [
+     {
+      "anglais": "death toll",
+      "francais": "bilan des morts"
+     },
+     {
+      "anglais": "ceasefire",
+      "francais": "cessez-le-feu"
+     },
+     {
+      "anglais": "health ministry",
+      "francais": "ministère de la santé"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Sources locales et internationales",
+      "recit": "Le conflit et ses séquelles ont entraîné la mort de 75 000 personnes, avec des destructions généralisées des infrastructures d'eau et de logement rendant la vie quasi impossible malgré le cessez-le-feu.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2242345"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le bilan des victimes dépasse 75 000 morts et la crise humanitaire persiste en raison des destructions accumulées.",
+     "raison": "Les chiffres sont relayés par le ministère de la Santé local ainsi que par plusieurs organisations et agences de presse internationales.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Israël",
+      "reaction": "Poursuite des opérations ciblées sporadiques et gestion des conséquences sécuritaires régionales.",
+      "appui": "M3.A4"
+     }
+    ],
+    "chaine": [
+     "Destruction des infrastructures de base",
+     "Crise sanitaire et environnementale majeure",
+     "Augmentation continue du bilan humain recensé"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Aggravation des risques épidémiques due à la contamination des eaux usées.",
+      "echeance": "À moyen terme",
+      "signal": "Rapports sanitaires d'ONG sur la propagation de maladies."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Death toll from conflict in Gaza rises to 75,000 — Health Ministry",
+     "lien": "https://tass.com/world/2242345"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Palestine: le bilan des morts à Gaza atteint les 75 000 personnes, selon le ministère de la Santé",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "A happy memory turned into an obituary: The wedding photos of Gaza",
+     "lien": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Forças israelenses matam quatro em Gaza, incluindo menina de 11 anos, diz Defesa Civil",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/forcas-israelenses-matam-quatro-em-gaza-incluindo-menina-de-11-anos-diz-defesa-civil.shtml"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+     "lien": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza"
+    }
+   ],
+   "suivi": "1eb2a4da9e",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "6b2934fdf7",
+   "titre_source": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie",
+   "titre": "Poutine attribue l'intrusion d'un missile en Finlande à un dysfonctionnement technique",
+   "niveau": "confirmé",
+   "raison": "au moins 4 sources indépendantes",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Finlande",
+    "Russie",
+    "Pologne"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Moyen-Orient",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Le président russe Vladimir Putin a affirmé lors d'un entretien téléphonique avec son homologue finlandais Alexander Stubb qu'un missile de croisière russe abattu en Finlande la semaine précédente y avait pénétré en raison d'un « dysfonctionnement technique ». Helsinki a confirmé avoir reçu des explications tout en maintenant son enquête sur cet incident.",
+    "pourquoi": "L'incident touche directement l'espace aérien d'un pays scandinave et accroît les craintes sécuritaires en Europe.",
+    "termes": [
+     {
+      "anglais": "technical malfunction",
+      "francais": "dysfonctionnement technique"
+     },
+     {
+      "anglais": "cruise missile",
+      "francais": "missile de croisière"
+     },
+     {
+      "anglais": "airspace",
+      "francais": "espace aérien"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Russie",
+      "recit": "La Russie (par la voix de Vladimir Poutine, média d'État Tass) indique que le missile a pénétré dans l'espace aérien finlandais de manière involontaire à la suite d'un problème technique.",
+      "sources": [
+       {
+        "nom": "The Moscow Times",
+        "lien": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/politics/2242457"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+       }
+      ]
+     },
+     {
+      "camp": "Finlande",
+      "recit": "Les forces finlandaises ont abattu le missile au-dessus de leur territoire et le président Stubb a tenu une conversation sérieuse et professionnelle avec Poutine pour exiger que cela ne se reproduise pas.",
+      "sources": [
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Un missile russe a traversé la frontière finlandaise avant d'être abattu, et les dirigeants des deux pays se sont entretenus pour en discuter.",
+     "raison": "L'incident est confirmé à la fois par les autorités finlandaises qui ont intercepté l'engin et par la reconnaissance officielle de Moscou.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Finlande",
+      "reaction": "Maintien de l'enquête officielle et renforcement de la vigilance militaire.",
+      "appui": "M4.A7"
+     }
+    ],
+    "chaine": [
+     "Intrusion non intentionnelle d'un missile dans l'espace aérien finlandais",
+     "Interception et destruction de l'appareil par l'aviation finlandaise",
+     "Appel diplomatique de clarification entre Moscou et Helsinki"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Renforcement des patrouilles aériennes de l'OTAN aux frontières nordiques.",
+      "echeance": "À court terme",
+      "signal": "Annonce de déploiements d'avions de chasse supplémentaires par les alliés."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "The Moscow Times",
+     "type": "exil",
+     "etat": "",
+     "titre": "Putin Blames ‘Technical Malfunction’ for Missile Entering Finland in Call With Finnish President",
+     "lien": "https://www.themoscowtimes.com/2026/12/28/putin-blames-technical-malfunction-for-missile-entering-finland-in-call-with-a812625"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Putin called Finnish President Alexander Stubb about a Russian missile shot down in Finland and blamed the incident on a ‘technical malfunction,’ Helsinki says",
+     "lien": "https://meduza.io/en/news/2026/12/28/putin-called-finnish-president-alexander-stubb-about-a-russian-missile-shot-down-in-finland-and-blamed-the-incident-on-a-technical-malfunction-helsinki-says"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Finnish president says Putin blames ‘technical malfunction’ for missile entering Finland",
+     "lien": "https://www.scmp.com/news/world/europe/article/3379595/finnish-president-says-putin-blames-technical-malfunction-missile-entering-finland"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Downing Kh-101 over Finland by Russian military would have had worse consequences — Putin",
+     "lien": "https://tass.com/politics/2242457"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+     "lien": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+     "lien": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie",
+     "lien": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "Finlandia mantiene la investigación sobre la entrada de un misil ruso pese a la llamada de Putin",
+     "lien": "https://www.infobae.com/america/agencias/2026/12/28/finlandia-mantiene-la-investigacion-sobre-la-entrada-de-un-misil-ruso-pese-a-la-llamada-de-putin/"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Finnish president describes call with Putin as serious, professional — newspaper",
+     "lien": "https://tass.com/world/2242479"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Putin says he asked Stubb to tell Poland Russian drone was not headed there",
+     "lien": "https://tass.com/politics/2242453"
+    }
+   ],
+   "suivi": "6b2934fdf7",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "b7ce622398",
+   "titre_source": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA",
+   "titre": "Condamnations internationales de la frappe américaine sur Cuba",
+   "niveau": "confirmé",
+   "raison": "au moins 4 sources indépendantes",
+   "importance": 60,
+   "theme": "géopolitique",
+   "pays": [
+    "Russie",
+    "Chine",
+    "Cuba",
+    "États-Unis",
+    "Slovaquie",
+    "Azerbaïdjan"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "Moyen-Orient",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "La Russie et la Chine ont vivement condamné les frappes menées par les États-Unis contre Cuba, qualifiant l'opération d'acte d'agression unilatéral et de violation du droit international. Moscou et Pékin ont exhorté Washington à cesser toute forme de coercition et à privilégier la voie diplomatique.",
+    "pourquoi": "Cette réaction conjointe des grandes puissances rivales des États-Unis souligne la portée géopolitique mondiale de l'attaque.",
+    "termes": [
+     {
+      "anglais": "unprovoked aggression",
+      "francais": "agression non provoquée"
+     },
+     {
+      "anglais": "unlawful use of force",
+      "francais": "recours illégal à la force"
+     },
+     {
+      "anglais": "international law",
+      "francais": "droit international"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Russie et Chine",
+      "recit": "Les actions militaires américaines contre Cuba constituent une agression illégale et préméditée qui menace la paix régionale et viole le droit international.",
+      "sources": [
+       {
+        "nom": "The Moscow Times",
+        "lien": "https://www.themoscowtimes.com/2026/12/28/russia-denounces-us-strike-on-cuba-as-unprovoked-act-of-aggression-a812626"
+       },
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/28/russian-foreign-ministry-categorically-condemns-u-s-strike-on-cuba"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-chama-ataque-a-cuba-de-pretexto-para-derrubar-regime-e-china-condena-ofensiva-dos-eua.shtml"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Moscou et Pékin ont officiellement condamné l'intervention américaine à Cuba en qualifiant l'acte d'illégal.",
+     "raison": "Les déclarations des ministères des Affaires étrangères et des représentants officiels russes et chinois ont été largement relayées.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "Examen de la situation par les agences compétentes pour déterminer une réponse appropriée.",
+      "appui": "M5.A4"
+     },
+     {
+      "pays": "Chine",
+      "reaction": "Appel à l'arrêt immédiat des hostilités et rejet de toute politique de blocus ou de sanctions.",
+      "appui": "M5.A9"
+     }
+    ],
+    "chaine": [
+     "Frappes américaines sur Cuba",
+     "Protestations diplomatiques formelles de la Russie et de la Chine",
+     "Polarisation accrue des relations internationales au Conseil de sécurité"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Soutien économique ou diplomatique accru de la part de Pékin et Moscou envers Cuba.",
+      "echeance": "À moyen terme",
+      "signal": "Signature d'accords d'aide ou visites officielles de hauts dignitaires à La Havane."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "The Moscow Times",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russia Denounces U.S. Strike on Cuba as ‘Unprovoked Act of Aggression’",
+     "lien": "https://www.themoscowtimes.com/2026/12/28/russia-denounces-us-strike-on-cuba-as-unprovoked-act-of-aggression-a812626"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russian Foreign Ministry ‘categorically condemns’ U.S. strike on Cuba",
+     "lien": "https://meduza.io/en/news/2026/12/28/russian-foreign-ministry-categorically-condemns-u-s-strike-on-cuba"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "China condemns US strikes on Cuba as military hits out at ‘naked imperial ambitions’",
+     "lien": "https://www.scmp.com/news/china/diplomacy/article/3379571/chinas-military-condemns-naked-imperial-ambitions-after-us-strikes-cuba"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Kremlin aide comments on US attack on Cuba, Putin’s meeting with Slovak PM",
+     "lien": "https://tass.com/politics/2242147"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russia categorically condemns unlawful use of force by US against Cuba — Foreign Ministry",
+     "lien": "https://tass.com/politics/2242185"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-chama-ataque-a-cuba-de-pretexto-para-derrubar-regime-e-china-condena-ofensiva-dos-eua.shtml"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+     "lien": "https://tass.com/politics/2242243"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+     "lien": "https://tass.com/world/2242263"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Experts say US strike on Cuba violates domestic and international law",
+     "lien": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss"
+    },
+    {
+     "nom": "The Moscow Times",
+     "type": "exil",
+     "etat": "",
+     "titre": "Slovak PM Fico, Putin Discuss Ukraine and Energy Supplies in Moscow",
+     "lien": "https://www.themoscowtimes.com/2026/12/28/slovak-pm-fico-putin-discuss-ukraine-and-energy-supplies-in-moscow-a812627"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Minsk, Moscow discuss reliability of oil and gas supplies",
+     "lien": "https://tass.com/world/2242215"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+     "lien": "https://tass.com/economy/2242173"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
+     "lien": "https://tass.com/politics/2242443"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
+     "lien": "https://tass.com/economy/2242203"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
+     "lien": "https://tass.com/economy/2242201"
+    }
+   ],
+   "suivi": "b7ce622398",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "bed0d362b1",
+   "titre_source": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+   "titre": "Accusations d'ingérence du Soudan contre l'Éthiopie",
+   "niveau": "confirmé",
+   "raison": "au moins 5 sources indépendantes",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Soudan",
+    "Éthiopie"
+   ],
+   "zones": [
+    "Afrique",
+    "France et UE",
+    "Moyen-Orient",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le Soudan a officiellement désigné l'Éthiopie voisine comme « État agresseur » et a demandé une réunion d'urgence du Conseil de sécurité de l'ONU. Khartoum accuse Addis-Abeba d'avoir permis aux paramilitaires des Forces de soutien rapide (FSR) de franchir sa frontière pour mener des attaques. Ces combats à la frontière ont entraîné la fuite de milliers de civils et font craindre une extension régionale du conflit.",
+    "pourquoi": "Ces accusations font suite à une offensive lancée le 25 décembre 2026 par les FSR depuis le territoire éthiopien contre une ville frontalière soudanaise.",
+    "termes": [
+     {
+      "anglais": "aggressor state",
+      "francais": "État agresseur"
+     },
+     {
+      "anglais": "cross-border attacks",
+      "francais": "attaques transfrontalières"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Soudan",
+      "recit": "L'Éthiopie soutient et facilite les attaques transfrontalières des paramilitaires des FSR en les laissant opérer depuis son territoire.",
+      "sources": [
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+       },
+       {
+        "nom": "AllAfrica",
+        "lien": "https://allafrica.com/stories/202612280219.html"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
+       },
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+       }
+      ]
+     },
+     {
+      "camp": "Éthiopie",
+      "recit": "Le Premier ministre Abiy Ahmed nie toute implication de son pays dans ces attaques ou dans le conflit.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des paramilitaires des FSR ont mené des incursions depuis la zone frontalière éthiopienne, sans qu'une participation militaire directe de l'État éthiopien ne soit formellement établie par des sources indépendantes.",
+     "raison": "Plusieurs sources concordantes attestent de la provenance géographique des assaillants, mais les preuves d'une complicité active officielle du gouvernement éthiopien font l'objet de contestations.",
+     "confiance": "moyenne"
+    },
+    "reactions": [],
+    "chaine": [
+     "Incursions armées des FSR à la frontière soudano-éthiopienne",
+     "Fuite de milliers de civils des zones de combat vers des camps de déplacés",
+     "Aggravation des pénuries alimentaires et crise humanitaire dans l'est du Soudan"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Débat et examen des accusations au Conseil de sécurité de l'ONU",
+      "echeance": "Court terme",
+      "signal": "Tenue de la session d'urgence demandée par le Soudan"
+     },
+     {
+      "scenario": "Escalade militaire bilatérale entre l'armée soudanaise et les forces éthiopiennes à la frontière",
+      "echeance": "Moyen terme",
+      "signal": "Accrochages directs ou déploiement de troupes régulières le long de la frontière"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "Sudan accuses Ethiopia of civil war involvement, threatening regional stability",
+     "lien": "https://www.npr.org/2026/12/28/nx-s1-6093261/sudan-accuses-ethiopia-of-civil-war-involvement-threatening-regional-stability"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+     "lien": "https://allafrica.com/stories/202612280219.html"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Est du Soudan: des milliers de personnes fuient les combats, l'Éthiopie à nouveau accusée d'ingérence",
+     "lien": "https://www.rfi.fr/fr/afrique/20261228-est-du-soudan-des-milliers-de-personnes-fuient-les-combats-l-%C3%A9thiopie-%C3%A0-nouveau-accus%C3%A9e-d-ing%C3%A9rence"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Après l’offensive lancée au Soudan par des paramilitaires en Ethiopie, le risque de l’escalade régionale",
+     "lien": "https://www.lemonde.fr/afrique/article/2026/12/28/apres-l-offensive-lancee-au-soudan-par-des-paramilitaires-depuis-l-ethiopie-le-risque-de-l-escalade-regionale_6826082_3212.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Why is Sudan accusing Ethiopia of supporting the RSF?",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/28/why-is-sudan-accusing-ethiopia-of-supporting-the-rsf?traffic_source=rss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+     "lien": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Sudan: DNHR Calls for Urgent Civilian Protection Amid Reports of Killings and Displacement",
+     "lien": "https://allafrica.com/stories/202612280230.html"
+    }
+   ],
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "9b31dc8547",
+   "titre_source": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "titre": "Frappes mutuelles de missiles et drones entre l'Ukraine et la Russie",
+   "niveau": "confirmé",
+   "raison": "au moins 3 sources indépendantes",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Ukraine",
+    "Russie"
+   ],
+   "zones": [
+    "France et UE",
+    "Monde",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "L'Ukraine a annoncé avoir mené des frappes contre des cibles russes en utilisant pour la première fois ses propres missiles balistiques et de croisière de fabrication nationale. En parallèle, les deux pays ont poursuivi leurs attaques de drones et de missiles, touchant des infrastructures et causant des victimes des deux côtés de la ligne de front. Kiev met également en garde contre une attaque massive imminente des forces russes sur son réseau énergétique.",
+    "pourquoi": "L'Ukraine tente de renforcer son autonomie stratégique grâce à ses capacités de frappe à longue portée de production locale, tandis que la Russie poursuit ses bombardements ciblés sur les infrastructures adverses.",
+    "termes": [
+     {
+      "anglais": "cruise missiles",
+      "francais": "missiles de croisière"
+     },
+     {
+      "anglais": "ballistic missiles",
+      "francais": "missiles balistiques"
+     },
+     {
+      "anglais": "state defense order",
+      "francais": "commande publique de défense"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Ukraine",
+      "recit": "Kiev affirme avoir déployé avec succès ses missiles indigènes avant la fin de l'année et alerte sur un plan russe de lancement de 70 missiles contre des cibles critiques et énergétiques.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+       },
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html"
+       }
+      ]
+     },
+     {
+      "camp": "Russie (média d'État TASS)",
+      "recit": "Moscou affirme neutraliser les installations de drones ukrainiennes avec ses frappes Geran, accroître sa production militaire industrielle de défense à 100 milliards de dollars et accuse Kiev d'utiliser les cessez-le-feu pour effectuer des rotations de troupes.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/politics/2242113"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/politics/2242179"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/defense/2242361"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/defense/2242287"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/politics/2242197"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/defense/2242349"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'Ukraine déploie désormais une nouvelle génération de missiles balistiques et de croisière de fabrication locale pour frapper la Russie, tout en subissant des attaques régulières sur ses infrastructures.",
+     "raison": "Les déclarations ukrainiennes sur ces nouveaux armements coïncident avec des signalements indépendants d'attaques de drones et missiles longue portée sur le territoire russe.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "Poursuivre les frappes de représailles et intensifier les livraisons d'armement par le complexe militaro-industriel",
+      "appui": "La Russie a augmenté ses commandes d'État de défense à 100 milliards de dollars et cible régulièrement les installations militaires ukrainiennes."
+     },
+     {
+      "pays": "Ukraine",
+      "reaction": "Renforcer les frappes en territoire russe et solliciter une aide financière et matérielle extérieure continue",
+      "appui": "L'Ukraine est dépendante de financements extérieurs et cherche à frapper en profondeur pour désorganiser la logistique russe."
+     }
+    ],
+    "chaine": [
+     "Frappes ukrainiennes en profondeur à l'aide d'armes de production locale",
+     "Bombardements russes en réplique sur les installations critiques et énergétiques ukrainiennes",
+     "Perturbations accrues de l'approvisionnement en électricité et en eau pour la population ukrainienne"
+    ],
+    "entreprises": [
+     {
+      "nom": "Kalashnikov Group",
+      "effet": "positif",
+      "pourquoi": "L'entreprise d'armement russe a exécuté la totalité de ses contrats 2026 pour la fourniture de drones de reconnaissance Skat."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Offensive de missiles russes d'envergure sur les infrastructures ukrainiennes",
+      "echeance": "Court terme",
+      "signal": "Tirs coordonnés de dizaines de missiles signalés par les autorités ukrainiennes"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "lien": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Poland, Romania as Germany’s shield, Russia’s possible response to NATO: SVR’s remarks",
+     "lien": "https://tass.com/politics/2242113"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russian strikes kill four people in Ukraine as Ukrainian drones injure 15 in southern Russia, officials say",
+     "lien": "https://meduza.io/en/feature/2026/12/28/russian-strikes-kill-four-people-in-ukraine-as-ukrainian-drones-injure-15-in-southern-russia-officials-say"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dit que la Russie prépare une offensive de grande ampleur, à la veille d’une deuxième trêve",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-guerre-en-ukraine-nous-couper-du-petrole-et-du-gaz-russes-entrainera-une-grave-crise-energetique-en-2027-affirme-robert-fico-premier-ministre-slovaque-apres-sa-rencontre-avec-vladimir-poutine_6825724_3210.html"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Ukrainian drone strikes damage homes in southern Russia, injuring nine. Reports say aircraft factory in Smolensk region was also targeted.",
+     "lien": "https://meduza.io/en/news/2026/12/28/ukrainian-drone-strikes-damage-homes-in-southern-russia-injuring-nine-reports-say-aircraft-factory-in-smolensk-region-was-also-targeted"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
+     "lien": "https://tass.com/politics/2242179"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
+     "lien": "https://tass.com/defense/2242361"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone",
+     "lien": "https://tass.com/defense/2242287"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+     "lien": "https://tass.com/politics/2242197"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
+     "lien": "https://tass.com/defense/2242349"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "New guided projectile developed for Russian artillery — Rostec CEO",
+     "lien": "https://tass.com/defense/2242221"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+     "lien": "https://tass.com/defense/2242231"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+     "lien": "https://tass.com/politics/2242225"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Supercam drones talk to each other using AI — Rostec CEO",
+     "lien": "https://tass.com/defense/2242245"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Ukraine attacks Energodar one hour after city got heat running again — governor",
+     "lien": "https://tass.com/politics/2242249"
+    }
+   ],
+   "suivi": "9b31dc8547",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "d6900843c4",
+   "titre_source": "Serbia's student-led movement declares victory in presidential election",
+   "titre": "Victoire de Radomir Saičić à l'élection présidentielle serbe",
+   "niveau": "confirmé",
+   "raison": "au moins 3 sources indépendantes",
+   "importance": 60,
+   "theme": "géopolitique",
+   "pays": [
+    "Serbie"
+   ],
+   "zones": [
+    "Monde",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Radomir Saičić, professeur de chimie et nouveau venu en politique représentant le mouvement étudiant, a remporté l'élection présidentielle en Serbie. Les résultats préliminaires lui accordent entre 83,7 % et 84,75 % des voix après dépouillement de la quasi-totalité des bureaux de vote. Ce scrutin a été marqué par le boycott de la principale force d'opposition.",
+    "pourquoi": "Ce scrutin fait suite à une percée politique historique du mouvement d'origine étudiante en octobre face aux nationalistes au pouvoir depuis longtemps.",
+    "termes": [
+     {
+      "anglais": "polling stations",
+      "francais": "bureaux de vote"
+     },
+     {
+      "anglais": "boycott",
+      "francais": "boycott"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Mouvement étudiant / Radomir Saičić",
+      "recit": "Victoire écrasante dès le premier tour avec environ 84 % des suffrages exprimés.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+       },
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+       },
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/28/serbia-elects-student-list-candidate-radomir-saicic-as-president-he-opposes-sanctions-against-russia"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Radomir Saičić est élu président de la Serbie avec un score très élevé favorisé par le boycott d'une partie de l'opposition.",
+     "raison": "Les chiffres officiels de la commission électorale et les données préliminaires de l'organisme de surveillance CRTA convergent.",
+     "confiance": "élevée"
+    },
+    "reactions": [],
+    "chaine": [
+     "Victoire électorale d'un candidat opposé aux sanctions contre la Russie",
+     "Maintien probable des relations économiques et diplomatiques bilatérales avec Moscou"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Investiture officielle et confirmation de la ligne diplomatique sur les sanctions",
+      "echeance": "Court terme",
+      "signal": "Déclarations officielles de politique étrangère du nouveau président lors de sa prise de fonctions"
+     }
+    ],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Political newcomer Saičić declares victory in Serbia’s presidential election",
+     "lien": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Serbia's student-led movement declares victory in presidential election",
+     "lien": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia.",
+     "lien": "https://meduza.io/en/news/2026/12/28/serbia-elects-student-list-candidate-radomir-saicic-as-president-he-opposes-sanctions-against-russia"
+    }
+   ],
+   "suivi": "d6900843c4",
+   "depuis": "2026-12-28",
+   "statut": "terminé"
+  },
+  {
+   "id": "57d262d0bd",
+   "titre_source": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+   "titre": "Attaque meurtrière contre l'armée tchadienne et médiation algérienne",
+   "niveau": "confirmé",
+   "raison": "au moins 2 sources indépendantes",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Tchad",
+    "Algérie",
+    "Niger"
+   ],
+   "zones": [
+    "Afrique",
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Une attaque jihadiste attribuée à Boko Haram a coûté la vie à au moins 56 militaires tchadiens dans la région du lac Tchad. À la suite de cet assaut, le Tchad a de nouveau accusé le Niger voisin de servir de refuge aux insurgés. Pour désamorcer la crise entre les deux pays du Sahel, l'Algérie a engagé une médiation diplomatique réunissant les ministres concernés.",
+    "pourquoi": "L'attaque armée meurtrière survenue fin décembre a ravivé les tensions diplomatiques entre le Tchad et le Niger concernant la gestion sécuritaire des frontières.",
+    "termes": [
+     {
+      "anglais": "talks",
+      "francais": "concertations"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Tchad",
+      "recit": "L'armée tchadienne subit de lourdes pertes dues à Boko Haram et accuse le Niger d'offrir un sanctuaire aux combattants armés.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-jas-op%C3%A8re-dans-une-terrain-qu-il-conna%C3%AEt-bien"
+       },
+       {
+        "nom": "Jeune Afrique",
+        "lien": "https://www.jeuneafrique.com/1874205/politique/entre-mahamat-idriss-deby-itno-et-abdourahamane-tiani-la-delicate-mediation-dabdelmadjid-tebboune/"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
+       }
+      ]
+     },
+     {
+      "camp": "Algérie",
+      "recit": "Alger agit comme médiateur neutre pour préserver les bonnes relations de voisinage entre le Tchad et le Niger.",
+      "sources": [
+       {
+        "nom": "Jeune Afrique",
+        "lien": "https://www.jeuneafrique.com/1874205/politique/entre-mahamat-idriss-deby-itno-et-abdourahamane-tiani-la-delicate-mediation-dabdelmadjid-tebboune/"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'attaque de Boko Haram a causé d'importantes pertes dans les rangs tchadiens, entraînant une crispation diplomatique avec Niamey et l'ouverture d'un canal de médiation à Alger.",
+     "raison": "Le bilan des pertes militaires et les rencontres diplomatiques organisées en Algérie sont confirmés de manière concordante.",
+     "confiance": "élevée"
+    },
+    "reactions": [],
+    "chaine": [
+     "Attaque de Boko Haram et mort de dizaines de militaires tchadiens",
+     "Accusations du Tchad à l'égard du Niger et tensions diplomatiques bilatérales",
+     "Ouverture de pourparlers de médiation à Alger"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Accord sur des patrouilles conjointes ou un mécanisme de surveillance frontalière",
+      "echeance": "Court terme",
+      "signal": "Communiqué conjoint des ministres tchadien et nigérien à l'issue de la médiation d'Alger"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Attaque meurtrière contre l’armée tchadienne: «JAS opère dans une terrain qu’il connaît bien»",
+     "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-jas-op%C3%A8re-dans-une-terrain-qu-il-conna%C3%AEt-bien"
+    },
+    {
+     "nom": "Jeune Afrique",
+     "type": "prive",
+     "etat": "",
+     "titre": "Entre Mahamat Idriss Déby Itno et Abdourahamane Tiani, la délicate médiation d’Abdelmadjid Tebboune",
+     "lien": "https://www.jeuneafrique.com/1874205/politique/entre-mahamat-idriss-deby-itno-et-abdourahamane-tiani-la-delicate-mediation-dabdelmadjid-tebboune/"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad",
+     "lien": "https://www.rfi.fr/fr/afrique/20261228-attaque-meurtri%C3%A8re-contre-l-arm%C3%A9e-tchadienne-l-algerie-se-pose-en-m%C3%A9diatrice-entre-le-niger-et-le-tchad"
+    }
+   ],
+   "suivi": "57d262d0bd",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "5854852f72",
+   "titre_source": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
+   "titre": "Frappes israéliennes au Liban et mort d'un chef du Hezbollah",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Liban",
+    "Israël"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "L'aviation israélienne a mené des raids dans l'est du Liban et dans la banlieue sud de Beyrouth après plusieurs mois d'accalmie. Ces frappes ont entraîné la mort de Mohammad Ali Charaf, chef militaire du Hezbollah. Dès la fin des funérailles, le Hezbollah a repris ses actions de protestation et sa mobilisation dans plusieurs régions libanaises.",
+    "pourquoi": "Ces opérations aériennes marquent une reprise ciblée des frappes israéliennes contre les structures et le commandement militaire du Hezbollah.",
+    "termes": [],
+    "versions": [
+     {
+      "camp": "Liban / Hezbollah",
+      "recit": "Le Hezbollah confirme la mort de son responsable militaire lors des raids israéliens et relance une large mobilisation populaire et politique.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'aviation israélienne a éliminé le chef militaire du Hezbollah dans des frappes ciblées, relançant les tensions et la mobilisation du mouvement chiite.",
+     "raison": "La tenue des funérailles et la mort du dirigeant sont rapportées directement sur place.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Israël",
+      "reaction": "Maintenir un état d'alerte élevé face au risque de riposte armée",
+      "appui": "Israël engage régulièrement des dépenses et des moyens de défense élevés en contexte de conflit armé régional."
+     }
+    ],
+    "chaine": [
+     "Frappes ciblées de l'aviation israélienne au Liban",
+     "Mort du chef militaire Mohammad Ali Charaf",
+     "Mobilisation accrue du Hezbollah et risque de reprise des hostilités frontalières"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Riposte armée du Hezbollah contre des positions israéliennes",
+      "echeance": "Court terme",
+      "signal": "Tirs de roquettes ou de drones revendiqués depuis le sud du Liban"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261228-liban-apr%C3%A8s-les-frappes-isra%C3%A9liennes-le-hezbollah-reprend-sa-mobilisation"
+    }
+   ],
+   "suivi": "5854852f72",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "223cf27e3b",
+   "titre_source": "Spain’s King Felipe begins talks on forming government after defeat of Pedro Sanchez",
+   "titre": "Consultations gouvernementales en Espagne",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "géopolitique",
+   "pays": [
+    "Espagne"
+   ],
+   "zones": [
+    "Chine"
+   ],
+   "analyse": {
+    "resume": "Le roi d'Espagne Felipe VI a entamé des consultations au palais de la Zarzuela pour former un nouveau gouvernement. Cette démarche intervient un mois après la défaite électorale des socialistes du Premier ministre sortant Pedro Sanchez. Le monarque doit s'entretenir avec huit responsables politiques de différents groupes parlementaires.",
+    "pourquoi": "La défaite des socialistes et l'absence de majorité évidente nécessitent l'intervention du roi pour trouver une coalition viable.",
+    "termes": [
+     {
+      "anglais": "government formation",
+      "francais": "formation du gouvernement"
+     },
+     {
+      "anglais": "parliamentary election",
+      "francais": "élection parlementaire"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Maison royale espagnole",
+      "recit": "Le roi mène des consultations régulières avec tous les chefs de file des partis représentés au parlement pour évaluer les options de formation d'un nouvel exécutif.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le roi Felipe VI consulte l'ensemble des partis pour identifier une majorité parlementaire capable de soutenir un nouveau gouvernement.",
+     "raison": "Les informations proviennent directement des annonces officielles de la Maison Royale rapportées par la presse.",
+     "confiance": "élevée"
+    },
+    "reactions": [],
+    "chaine": [],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Spain’s King Felipe begins talks on forming government after defeat of Pedro Sanchez",
+     "lien": "https://www.scmp.com/news/world/europe/article/3379603/spains-king-felipe-begins-talks-forming-government-after-defeat-pedro-sanchez"
+    }
+   ],
+   "suivi": "223cf27e3b",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "0918727ddd",
+   "titre_source": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+   "titre": "Tentative de retour avortée de Sheikh Hasina au Bangladesh",
+   "niveau": "confirmé",
+   "raison": "au moins 6 sources indépendantes",
+   "importance": 45,
+   "theme": "géopolitique",
+   "pays": [
+    "Bangladesh"
+   ],
+   "zones": [
+    "France et UE",
+    "Monde",
+    "Moyen-Orient"
+   ],
+   "analyse": {
+    "resume": "L'ancienne Première ministre bangladaise Sheikh Hasina, en exil depuis 2024, a tenté de rentrer dans son pays en se présentant à la frontière indienne, mais elle a été refoulée. Visée par une condamnation à mort suite au soulèvement de 2024, elle affirme vouloir retenter sa chance. Son apparition a ravivé des tensions politiques et des heurts au Bangladesh.",
+    "pourquoi": "L'ex-dirigeante cherche à regagner son pays et à peser à nouveau sur la vie politique nationale malgré les menaces judiciaires pesant sur elle.",
+    "termes": [
+     {
+      "anglais": "exile",
+      "francais": "exil"
+     },
+     {
+      "anglais": "death sentence",
+      "francais": "peine de mort"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Gouvernement du Bangladesh",
+      "recit": "L'ancienne Première ministre a été empêchée d'entrer sur le territoire national et sera immédiatement arrêtée si elle parvient à y pénétrer.",
+      "sources": [
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+       }
+      ]
+     },
+     {
+      "camp": "Sheikh Hasina et ses partisans",
+      "recit": "L'ex-dirigeante s'est présentée à la frontière dans le but de rentrer d'exil et compte renouveler ses efforts malgré les obstacles.",
+      "sources": [
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+       },
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Sheikh Hasina a tenté de traverser la frontière depuis l'Inde pour rentrer au Bangladesh mais a été bloquée par les autorités locales.",
+     "raison": "Plusieurs médias concordants confirment qu'elle s'est présentée à la frontière avant d'être refoulée.",
+     "confiance": "élevée"
+    },
+    "reactions": [],
+    "chaine": [
+     "Tentative de retour de Sheikh Hasina",
+     "Refoulement à la frontière et tensions locales",
+     "Remobilisation du débat politique au Bangladesh"
+    ],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "lien": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+     "lien": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+     "lien": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "lien": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261228-bangladesh-sheikh-hasina-n-est-pas-rentr%C3%A9e-mais-tout-le-monde-en-parle"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+     "lien": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss"
+    }
+   ],
+   "suivi": "0918727ddd",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "db26aef084",
+   "titre_source": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "titre": "Accusations contre Megaspeed à Singapour et nouvelle loi américaine sur les puces",
+   "niveau": "confirmé",
+   "raison": "au moins 7 sources indépendantes",
+   "importance": 45,
+   "theme": "tech et IA",
+   "pays": [
+    "Singapour",
+    "États-Unis",
+    "Chine"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Monde",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Singapour a inculpé l'entreprise Megaspeed International pour des infractions financières liées au transfert présumé de serveurs contenant des puces d'intelligence artificielle Nvidia vers la Chine en violation des contrôles américains. Parallèlement, le président américain Donald Trump a annoncé qu'il laissait passer une nouvelle loi stricte sur le contrôle des exportations de semi-conducteurs sans toutefois y apposer sa signature, qu'il juge excessive.",
+    "pourquoi": "Les autorités de régulation tentent de contrer le contournement des sanctions technologiques américaines visant à restreindre l'accès de la Chine aux technologies avancées.",
+    "termes": [
+     {
+      "anglais": "export controls",
+      "francais": "contrôles à l'exportation"
+     },
+     {
+      "anglais": "AI chips",
+      "francais": "puces d'intelligence artificielle"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorités de Singapour et enquêteurs",
+      "recit": "Megaspeed a participé à des achats et transferts frauduleux de serveurs équipés de puces Nvidia à destination de la Chine.",
+      "sources": [
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/singapura-acusa-megaspeed-de-crimes-financeiros.shtml"
+       },
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+       },
+       {
+        "nom": "Infobae",
+        "lien": "https://www.infobae.com/tecno/2026/12/28/quien-esta-detras-del-desvio-de-chips-de-nvidia-singapur-suma-a-megaspeed-a-la-lista-de-imputados/"
+       }
+      ]
+     },
+     {
+      "camp": "Donald Trump",
+      "recit": "La nouvelle législation sur le contrôle des puces est mauvaise et dangereuse pour les États-Unis, mais il la laisse entrer en vigueur sans sa signature pour éviter un conflit direct avec le Congrès.",
+      "sources": [
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566"
+       },
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Megaspeed fait face à des poursuites judiciaires à Singapour pour des transferts illégaux de puces Nvidia vers la Chine, tandis que la législation américaine sur les restrictions de puces entre en vigueur sans la signature directe du président.",
+     "raison": "Les faits d'inculpation et la position de l'exécutif américain sont amplement documentés par plusieurs sources de presse internationales.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Renforcement du cadre juridique limitant l'exportation de technologies sensibles vers la Chine.",
+      "appui": "M13.A5"
+     },
+     {
+      "pays": "Chine",
+      "reaction": "Surveillance étroite des nouvelles interdictions, notamment sur la maintenance des équipements, susceptible d'entraîner des ripostes.",
+      "appui": "M13.A6"
+     }
+    ],
+    "chaine": [
+     "Contrôles américains renforcés sur les puces",
+     "Contournement présumé via des intermédiaires à Singapour",
+     "Inculpation de l'entreprise Megaspeed et entrée en vigueur de la loi"
+    ],
+    "entreprises": [
+     {
+      "nom": "Nvidia",
+      "effet": "incertain",
+      "pourquoi": "L'entreprise est au cœur des enquêtes sur les détournements de puces et des nouvelles restrictions réglementaires."
+     },
+     {
+      "nom": "Megaspeed International",
+      "effet": "négatif",
+      "pourquoi": "La société est formellement inculpée de crimes financiers et d'implication dans des transferts illégaux."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Durcissement des contrôles et des audits sur la chaîne d'approvisionnement des semi-conducteurs en Asie.",
+      "echeance": "Janvier 2027",
+      "signal": "Application effective des dispositions sur la maintenance prévues par la loi."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "lien": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Singapura acusa Megaspeed de crimes financeiros",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/singapura-acusa-megaspeed-de-crimes-financeiros.shtml"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "lien": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "¿Quién está detrás del desvío de chips de Nvidia? Singapur suma a Megaspeed a la lista de imputados",
+     "lien": "https://www.infobae.com/tecno/2026/12/28/quien-esta-detras-del-desvio-de-chips-de-nvidia-singapur-suma-a-megaspeed-a-la-lista-de-imputados/"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "lien": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "lien": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "The US chip bill’s real danger for China? A little-known maintenance ban",
+     "lien": "https://www.scmp.com/tech/policy/article/3379577/us-chip-bills-real-danger-china-little-known-maintenance-ban"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "US chip bill poised to test China ties, with or without Trump’s signature: analysts",
+     "lien": "https://www.scmp.com/news/china/diplomacy/article/3379581/us-chip-bill-poised-test-china-ties-or-without-trumps-signature-analysts"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Inside the new US chip bill: what it targets, how China might retaliate, and what’s next",
+     "lien": "https://www.scmp.com/tech/tech-war/article/3379576/inside-new-us-chip-bill-what-it-targets-how-china-might-retaliate-and-whats-next"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Beijing should rally universities, Europe against sweeping US AI chip curbs, scholars say",
+     "lien": "https://www.scmp.com/economy/policy/article/3379555/beijing-should-rally-universities-europe-against-sweeping-us-ai-chip-curbs-scholars-say"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "China’s top legislature begins reviewing first comprehensive AI law",
+     "lien": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "US removes CXMT from Pentagon’s list of Chinese military companies, notice shows",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379605/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows"
+    }
+   ],
+   "suivi": "db26aef084",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  },
+  {
+   "id": "27e789bef4",
+   "titre_source": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais",
+   "titre": "Tensions géopolitiques autour de Taïwan et déclarations américaines",
+   "niveau": "confirmé",
+   "raison": "au moins 4 sources indépendantes",
+   "importance": 45,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Chine",
+    "Taïwan"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Les autorités taïwanaises ont rejeté les propos du président américain Donald Trump qualifiant l'île de partie intégrante de la Chine. Parallèlement, Taïwan renforce son arsenal de défense non létal pour contrer les actions des milices maritimes chinoises, tandis qu'aux États-Unis, le soutien à une intervention directe en cas de conflit évolue.",
+    "pourquoi": "Les déclarations sur le statut de Taïwan se croisent avec la montée des frictions maritimes et l'évolution de l'opinion publique américaine sur la défense de l'île.",
+    "termes": [
+     {
+      "anglais": "maritime militia",
+      "francais": "milice maritime"
+     },
+     {
+      "anglais": "less-lethal weapons",
+      "francais": "armes non létales"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Donald Trump",
+      "recit": "Taïwan est évoqué comme faisant partie de la Chine dans le cadre de critiques sur les projets de loi relatifs aux puces électroniques.",
+      "sources": [
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml"
+       }
+      ]
+     },
+     {
+      "camp": "Gouvernement de Taïwan",
+      "recit": "L'île rejette fermement l'affirmation selon laquelle elle fait partie de la Chine et développe ses capacités de défense face aux pressions maritimes.",
+      "sources": [
+       {
+        "nom": "Infobae",
+        "lien": "https://www.infobae.com/america/the-new-york-times/2026/12/28/taiwan-rechaza-la-afirmacion-de-trump-de-que-la-isla-es-parte-de-china/"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les propos tenus par Donald Trump sur le statut de Taïwan ont entraîné une réaction de rejet officiel de Taipei, qui poursuit ses préparatifs de sécurité en mer.",
+     "raison": "Les déclarations publiques et les mesures prises par les garde-côtes de Taïwan sont rapportées par plusieurs médias.",
+     "confiance": "élevée"
+    },
+    "reactions": [
+     {
+      "pays": "Chine",
+      "reaction": "Poursuite des pressions maritimes pour affirmer sa juridiction autour de l'île.",
+      "appui": "M14.A3"
+     },
+     {
+      "pays": "États-Unis",
+      "reaction": "Débats politiques internes sur l'opportunité d'intervenir militairement en cas d'attaque, sur fond de fatigue conflictuelle.",
+      "appui": "M14.A4"
+     }
+    ],
+    "chaine": [
+     "Propos de Donald Trump sur le statut de Taïwan",
+     "Contestation immédiate par Taipei",
+     "Renforcement des mesures de dissuasion non létales par les garde-côtes taïwanais"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Accroissement des incidents maritimes entre les garde-côtes taïwanais et les navires chinois.",
+      "echeance": "À court terme",
+      "signal": "Nouveaux déploiements de matériel non létal par Taïwan."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump se refere a Taiwan como parte da China em publicação nas redes sociais",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-se-refere-a-taiwan-como-parte-da-china-em-publicacao-nas-redes-sociais.shtml"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China",
+     "lien": "https://www.infobae.com/america/the-new-york-times/2026/12/28/taiwan-rechaza-la-afirmacion-de-trump-de-que-la-isla-es-parte-de-china/"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Taiwan expands arsenal of less-lethal weapons to counter Beijing’s maritime militia",
+     "lien": "https://www.scmp.com/news/china/military/article/3379543/taiwan-expands-arsenal-less-lethal-weapons-counter-beijings-maritime-militia"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "War-weary Americans grow less willing to defend Taiwan against a possible Chinese attack",
+     "lien": "https://www.npr.org/2026/12/28/nx-s1-6085695/poll-americans-support-for-u-s-involvement-in-china-taiwan-conflict-has-dropped"
+    }
+   ],
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "statut": "nouveau"
+  }
+ ],
+ "silencieux": [],
+ "sources_ok": 19,
+ "sources_total": 20
+}
