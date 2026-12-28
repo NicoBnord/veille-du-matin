@@ -31,7 +31,7 @@ S_FICHES = _obj(fiches=_liste(_obj(
     chaine=_liste(T),
     entreprises=_liste(_obj(nom=T, effet={"type": "string", "enum": ["positif", "négatif", "incertain"]}, pourquoi=T)),
     scenarios=_liste(_obj(scenario=T, echeance=T, signal=T)),
-    termine={"type": "boolean"}, dementi_par=_liste(T))))
+    termine={"type": "boolean"}, confirment=_liste(T), dementi_par=_liste(T))))
 S_VERIF = _obj(verifications=_liste(_obj(
     id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
 
@@ -53,6 +53,7 @@ C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles
 - entreprises : celles nommées dans les articles ou dont le lien est direct et évident. Effet « incertain » dans le doute.
 - scenarios : 0 à 3, avec une échéance et un signal concret à surveiller. Aucun pourcentage. Aucun conseil d'achat ou de vente.
 - termine : vrai seulement si un article dit que l'événement est fini.
+- confirment : id des articles qui rapportent bien le fait central du titre, et pas seulement un sujet voisin.
 - dementi_par : id des articles qui réfutent l'information par une preuve ou une source indépendante. Le simple
   démenti d'une partie accusée ne compte pas : il va dans versions."""
 C_VERIF = """Tu es le second relecteur. Compare chaque fiche à ses articles, phrase par phrase. fidele = faux si un fait,
@@ -169,6 +170,15 @@ def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
                 ver["sources"] = [{"nom": idx[a].source_nom, "lien": idx[a].lien} for a in ver.pop("articles") if a in idx]
             f["versions"] = [x for x in f["versions"] if x["sources"]]
             f["reactions"] = [x for x in f["reactions"] if x["appui"].strip()]
+            # Un article voisin ne confirme rien : le niveau est recalculé, il ne peut que baisser
+            appuis = [idx[a] for a in f.pop("confirment") if a in idx]
+            if r["niveau"] == "confirmé":
+                c = fiabilite.classer(Evenement(e.id, e.titre, appuis)) if appuis else None
+                if c is None or c.niveau != "confirmé":
+                    r["niveau"] = "probable"
+                    r["raison"] = c.raison if c and c.niveau == "probable" else "aucun article ne confirme clairement le fait"
+                else:
+                    r["raison"] = c.raison
             contre = [idx[a] for a in f.pop("dementi_par") if a in idx and idx[a].type not in ("inconnu", "reseau", "etat")]
             if contre:
                 r["niveau"], r["raison"] = "démenti", "réfuté par " + ", ".join(sorted({a.source_nom for a in contre}))

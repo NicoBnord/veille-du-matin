@@ -19,7 +19,7 @@ def fiche(id, **k):
                        {"pays": "Chili", "reaction": "?", "appui": " "}],
          "chaine": ["Séisme", "Port fermé"], "entreprises": [{"nom": "PortCo", "effet": "négatif", "pourquoi": "fermeture"}],
          "scenarios": [{"scenario": "Répliques", "echeance": "7 jours", "signal": "Bulletin"}],
-         "termine": False, "dementi_par": []}
+         "termine": False, "confirment": [id + ".A1", id + ".A2"], "dementi_par": []}
     return {**f, **k}
 
 
@@ -59,6 +59,15 @@ def test_dementi_par_media_etat_refuse():
     for type_, attendu in (("etat", "probable"), ("prive", "démenti")):
         e = fiabilite.classer(Evenement("x", "T", [art("a", type_)]))
         assert analyse.rediger(X(), [(e, {"importance": 1, "theme": "autre", "pays": []})], {}, CFG["analyse"], [])[0]["niveau"] == attendu
+
+
+def test_article_voisin_ne_confirme_pas():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            return {"fiches": [fiche("M1", confirment=["M1.A1"])]} if s is analyse.S_FICHES else super().demander(role, c, d, s)
+    e = fiabilite.classer(Evenement("x", "T", [art("a"), art("b")]))
+    assert e.niveau == "confirmé"
+    assert analyse.rediger(X(), [(e, {"importance": 1, "theme": "autre", "pays": []})], {}, CFG["analyse"], [])[0]["niveau"] == "probable"
 
 
 def test_fusion_reclasse():

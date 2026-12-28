@@ -146,6 +146,9 @@ def lire_gdelt(cfg_g: dict, cfg: dict, maintenant: datetime) -> tuple[list[Artic
             lot = json.loads(corps, strict=False).get("articles", [])
         except Exception as e:
             erreurs.append(f"{r['theme']} : {str(e)[:60]}")
+            if len(erreurs) == 2 and not articles:
+                erreurs.append("abandon")       # GDELT refuse : inutile d'insister
+                break
             continue
         for x in lot:
             lien, titre = lien_propre(x.get("url", "")), nettoyer(x.get("title", ""), 300)

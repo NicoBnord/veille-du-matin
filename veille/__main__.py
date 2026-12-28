@@ -87,11 +87,9 @@ def faire_collecte(racine: Path, reglages: dict, etat: dict, maintenant: datetim
 
     lim = reglages["echec"]
     avis = [avis] if avis else []
-    en_panne = maj_pannes(etat, etats, lim["jours_panne_avant_alerte"], jour)
+    en_panne = maj_pannes(etat, etats + ([gdelt] if gdelt else []), lim["jours_panne_avant_alerte"], jour)
     if en_panne:
         avis.append("Sources en panne : " + " ; ".join(en_panne))
-    if gdelt and not gdelt.ok:
-        avis.append(f"GDELT n'a rien renvoyé ({gdelt.erreur or 'réponse vide'}).")
     ecartees = [s for s in sources if s.get("statut") == "ecarte"]
     rapport.ecrire(sortie, jour, evenements, etats, gdelt, ecartees, doutes, avis)
 
