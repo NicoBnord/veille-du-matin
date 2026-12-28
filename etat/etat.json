@@ -7,6 +7,10 @@
   "oms": {
    "jours": 1,
    "dernier_jour": "2026-12-28"
+  },
+  "indianexpress": {
+   "jours": 1,
+   "dernier_jour": "2026-12-28"
   }
  }
 }
