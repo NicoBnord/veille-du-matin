@@ -1,1 +1,12 @@
-{}
+{
+ "pannes": {
+  "timesofisrael": {
+   "jours": 1,
+   "dernier_jour": "2026-12-28"
+  },
+  "oms": {
+   "jours": 1,
+   "dernier_jour": "2026-12-28"
+  }
+ }
+}
