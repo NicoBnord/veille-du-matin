@@ -1,0 +1,48 @@
+# statut : actif | ecarte
+# verif  : "2026-12-28" = flux lu et valide ce jour-là (articles récents)
+#          a_tester     = adresse trouvée dans un répertoire public, PAS encore lue
+# type   : etat | public | prive | exil | institution | agregateur | reseau
+# groupe : les sources d'un même groupe comptent pour UNE seule source
+# preuve_directe : l'organisme annonce ses propres décisions
+# age_max_jours  : au-delà, le flux est déclaré « figé » (3 par défaut)
+# ajout : true   = source absente de ton cahier, proposée pour combler un trou
+sources:
+  # ---------- Flux vérifiés ----------
+  - {id: aljazeera, nom: Al Jazeera, url: "https://www.aljazeera.com/xml/rss/all.xml", type: etat, etat: Qatar, zone: Moyen-Orient, langue: en, verif: "2026-12-28", note: "Financé par le Qatar"}
+  - {id: scmp, nom: South China Morning Post, url: "https://www.scmp.com/rss/91/feed", type: prive, zone: Chine, langue: en, verif: "2026-12-28", note: "Hong Kong, propriété d'Alibaba"}
+  - {id: tass, nom: TASS, url: "https://tass.com/rss/v2.xml", type: etat, etat: Russie, zone: Russie, langue: en, verif: "2026-12-28"}
+  - {id: moscowtimes, nom: The Moscow Times, url: "https://www.themoscowtimes.com/rss/news", type: exil, zone: Russie, langue: en, verif: "2026-12-28"}
+  - {id: meduza, nom: Meduza, url: "https://meduza.io/rss/en/all", type: exil, zone: Russie, langue: en, verif: "2026-12-28"}
+  - {id: allafrica, nom: AllAfrica, url: "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf", type: agregateur, zone: Afrique, langue: en, verif: "2026-12-28", note: "Le journal d'origine est lu entre crochets"}
+  - {id: infobae, nom: Infobae, url: "https://www.infobae.com/arc/outboundfeeds/rss/", type: prive, zone: Amérique latine, langue: es, verif: "2026-12-28"}
+  - {id: bce, nom: BCE, url: "https://www.ecb.europa.eu/rss/press.html", type: institution, zone: France et UE, langue: en, preuve_directe: true, age_max_jours: 30, verif: "2026-12-28"}
+
+  # ---------- Demandés dans le cahier, à tester chez toi ----------
+  - {id: bbc, nom: BBC, url: "https://feeds.bbci.co.uk/news/world/rss.xml", type: public, zone: Monde, langue: en, verif: a_tester}
+  - {id: thehindu, nom: The Hindu, url: "https://www.thehindu.com/feeder/default.rss", type: prive, zone: Inde, langue: en, verif: a_tester}
+  - {id: indianexpress, nom: Indian Express, url: "https://indianexpress.com/section/india/feed/", type: prive, zone: Inde, langue: en, verif: a_tester}
+  - {id: timesofisrael, nom: Times of Israel, url: "https://www.timesofisrael.com/feed/", type: prive, zone: Israël et Moyen-Orient, langue: en, verif: a_tester, note: "Erreur serveur lors de mon essai du 28/12"}
+  - {id: folha, nom: Folha de S.Paulo, url: "https://feeds.folha.uol.com.br/mundo/rss091.xml", type: prive, zone: Amérique latine, langue: pt, verif: a_tester}
+  - {id: jeuneafrique, nom: Jeune Afrique, url: "https://www.jeuneafrique.com/feed/", type: prive, zone: Afrique, langue: fr, verif: a_tester, note: "Accès refusé lors de mon essai du 28/12"}
+
+  # ---------- Propositions pour combler les trous (États-Unis, France, santé) ----------
+  - {id: npr, nom: NPR, url: "https://feeds.npr.org/1004/rss.xml", type: public, zone: États-Unis, langue: en, verif: a_tester, ajout: true}
+  - {id: guardian, nom: The Guardian, url: "https://www.theguardian.com/world/rss", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true}
+  - {id: lemonde, nom: Le Monde, url: "https://www.lemonde.fr/rss/une.xml", type: prive, zone: France et UE, langue: fr, verif: a_tester, ajout: true}
+  - {id: rfi, nom: RFI, url: "https://www.rfi.fr/fr/rss", type: public, zone: France et UE, langue: fr, verif: a_tester, ajout: true}
+  - {id: dw, nom: Deutsche Welle, url: "https://rss.dw.com/xml/rss-en-all", type: public, zone: France et UE, langue: en, verif: a_tester, ajout: true}
+  - {id: onu, nom: ONU Info, url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", type: institution, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 7}
+  - {id: oms, nom: OMS, url: "https://www.who.int/rss-feeds/news-english.xml", type: institution, zone: Monde, langue: en, preuve_directe: true, age_max_jours: 30, verif: a_tester, ajout: true}
+  - {id: fed, nom: Réserve fédérale, url: "https://www.federalreserve.gov/feeds/press_all.xml", type: institution, zone: États-Unis, langue: en, preuve_directe: true, age_max_jours: 30, verif: a_tester, ajout: true}
+
+  # ---------- Écartés, avec la raison ----------
+  - {id: reuters, nom: Reuters, type: prive, statut: ecarte, raison: "Flux RSS publics fermés en 2020 ; ses dépêches sont repérées via les médias qui les reprennent"}
+  - {id: ap, nom: AP, type: prive, statut: ecarte, raison: "Pas de flux officiel gratuit trouvé"}
+  - {id: afp, nom: AFP, type: prive, statut: ecarte, raison: "Pas de flux officiel gratuit trouvé ; présente via les reprises"}
+  - {id: xinhua, nom: Xinhua, type: etat, etat: Chine, statut: ecarte, raison: "Flux lisible mais figé depuis janvier 2018"}
+  - {id: caixin, nom: Caixin, type: prive, statut: ecarte, raison: "Pas de flux officiel gratuit trouvé"}
+  - {id: haaretz, nom: Haaretz, type: prive, statut: ecarte, raison: "Pas de flux officiel vérifié trouvé"}
+  - {id: fmi, nom: FMI, type: institution, statut: ecarte, raison: "Pas de flux d'actualité vérifié ; ses données serviront aux fiches pays (étape 2)"}
+  - {id: banquemondiale, nom: Banque mondiale, type: institution, statut: ecarte, raison: "API de données : fiches pays (étape 2)"}
+  - {id: fred, nom: FRED, type: institution, statut: ecarte, raison: "API de données, clé nécessaire : étape 2"}
+  - {id: arxiv, nom: arXiv, type: institution, statut: ecarte, raison: "Trop d'articles pour trier sans IA : étape 2"}

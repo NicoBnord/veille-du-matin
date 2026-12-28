@@ -1,0 +1,188 @@
+"""Tri des événements majeurs, fusion des doublons, fiches, second passage de vérification."""
+import re
+
+from . import fiabilite
+from .ia import IA, IAErreur, IAIndisponible
+from .modeles import Evenement
+
+THEMES = ["géopolitique", "conflits", "macroéconomie", "marchés", "tech et IA", "énergie",
+          "agriculture", "matières premières", "santé", "catastrophes", "autre"]
+
+
+def _obj(**p):
+    return {"type": "object", "properties": p, "required": list(p)}
+
+
+def _liste(x, **k):
+    return {"type": "array", "items": x, **k}
+
+
+T = {"type": "string"}
+S_TRI = _obj(evenements=_liste(_obj(
+    id=T, majeur={"type": "boolean"}, importance={"type": "integer", "minimum": 0, "maximum": 100},
+    theme={"type": "string", "enum": THEMES}, pays=_liste(T))))
+S_FUSION = _obj(groupes=_liste(_liste(T)))
+S_FICHES = _obj(fiches=_liste(_obj(
+    id=T, titre=T, resume=T, pourquoi=T,
+    termes=_liste(_obj(anglais=T, francais=T)),
+    versions=_liste(_obj(camp=T, recit=T, articles=_liste(T))),
+    probable=_obj(texte=T, raison=T, confiance={"type": "string", "enum": ["faible", "moyenne", "élevée", "impossible à trancher"]}),
+    reactions=_liste(_obj(pays=T, reaction=T, appui=T)),
+    chaine=_liste(T),
+    entreprises=_liste(_obj(nom=T, effet={"type": "string", "enum": ["positif", "négatif", "incertain"]}, pourquoi=T)),
+    scenarios=_liste(_obj(scenario=T, echeance=T, signal=T)),
+    termine={"type": "boolean"}, dementi_par=_liste(T))))
+S_VERIF = _obj(verifications=_liste(_obj(
+    id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
+
+C_TRI = """Trie ces événements. « majeur » = touche beaucoup de monde, change une politique, une économie ou un
+rapport de force, ou marque une vraie avancée. Pas de quota : 3 ou 40 selon le jour. Écarte sport, faits divers,
+people, opinions, conseils pratiques et articles de fond sans fait nouveau. « pays » : noms français des pays concernés.
+Réponds pour chaque id, sans en ajouter."""
+C_FUSION = """Regroupe les id qui décrivent exactement le MÊME événement (même fait, même lieu, même moment).
+Un même conflit ou un même thème ne suffit pas. Ne renvoie que les groupes d'au moins deux id. En cas de doute, ne regroupe pas."""
+C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles.
+- titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
+- termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
+- versions : ce que dit chaque camp, avec les id des articles qui le montrent. N'attribue rien à un camp sans article.
+  Un média d'État reflète souvent son gouvernement : dis-le. Un seul récit disponible = une seule version.
+- probable : version la plus probable et la raison. Si rien ne permet de trancher, confiance = « impossible à trancher ».
+- reactions : réactions PROBABLES des pays concernés (hypothèses). « appui » : fait des fiches pays ou des articles sur
+  lequel tu t'appuies ; pas de fait, pas de réaction. Jamais de cliché national.
+- chaine : étapes de cause à effet, de l'événement au quotidien ou aux marchés. Vide si trop spéculatif.
+- entreprises : celles nommées dans les articles ou dont le lien est direct et évident. Effet « incertain » dans le doute.
+- scenarios : 0 à 3, avec une échéance et un signal concret à surveiller. Aucun pourcentage. Aucun conseil d'achat ou de vente.
+- termine : vrai seulement si un article dit que l'événement est fini.
+- dementi_par : id des articles qui réfutent l'information par une preuve ou une source indépendante. Le simple
+  démenti d'une partie accusée ne compte pas : il va dans versions."""
+C_VERIF = """Tu es le second relecteur. Compare chaque fiche à ses articles, phrase par phrase. fidele = faux si un fait,
+chiffre, nom, lieu ou lien de cause du résumé ou des versions n'est pas dans les articles, ou si une incertitude
+a disparu. Liste les problèmes. resume_corrige : résumé corrigé, fidèle aux articles (recopie le résumé s'il est bon)."""
+
+
+def _donnees(e: Evenement, code: str, n: int) -> tuple[dict, dict]:
+    """Choisit des articles variés (une origine d'abord) et leur donne un id court."""
+    vus, premiers, reste = set(), [], []
+    for a in e.articles:
+        (reste if a.origine in vus else premiers).append(a)
+        vus.add(a.origine)
+    choisis = sorted(premiers, key=lambda a: a.type == "inconnu")[:n]
+    choisis += reste[:n - len(choisis)]
+    index = {f"{code}.A{i}": a for i, a in enumerate(choisis, 1)}
+    return {"id": code, "niveau": e.niveau, "articles": [
+        {"id": k, "source": a.source_nom, "type": a.type, "etat": a.etat, "date": a.date,
+         "titre": a.titre, "extrait": a.extrait} for k, a in index.items()]}, index
+
+
+def _par_lots(ia, role, consigne, lots, schema, cle, erreurs):
+    """Envoie chaque lot ; un lot refusé est coupé en deux. Renvoie {id: réponse}."""
+    res, file = {}, list(lots)
+    while file:
+        lot = file.pop(0)
+        try:
+            attendus = {x["id"] for x in lot}
+            for r in ia.demander(role, consigne, lot, schema)[cle]:
+                if r["id"] in attendus:
+                    res.setdefault(r["id"], r)
+        except IAErreur as e:
+            if len(lot) > 1:
+                file[:0] = [lot[:len(lot) // 2], lot[len(lot) // 2:]]
+            else:
+                erreurs.append(f"{lot[0]['id']} : {e}")
+        except IAIndisponible as e:
+            erreurs.append(f"IA indisponible : {e}")
+            break
+    return res
+
+
+def _lots(x, n):
+    return [x[i:i + n] for i in range(0, len(x), n)]
+
+
+def candidats(evenements, n):
+    return [e for e in evenements
+            if e.niveau != "à vérifier" or len({a.groupe for a in e.articles}) >= 3][:n]
+
+
+def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
+    codes = {f"E{i}": e for i, e in enumerate(candidats(evenements, cfg["max_candidats"]), 1)}
+    lignes = [{"id": k, "titre": e.titre, "niveau": e.niveau, "sources": len(e.origines),
+               "zones": e.zones, "extrait": e.articles[0].extrait[:200]} for k, e in codes.items()]
+    tri = _par_lots(ia, "leger", C_TRI, _lots(lignes, cfg["lot_tri"]), S_TRI, "evenements", erreurs)
+    if len(tri) < len(codes):
+        erreurs.append(f"{len(codes) - len(tri)} événements n'ont pas pu être triés")
+    majeurs = {k: (codes[k], t) for k, t in tri.items() if t["majeur"]}
+
+    if len(majeurs) > 1:
+        try:
+            r = ia.demander("leger", C_FUSION, [
+                {"id": k, "titres": [a.titre for a in e.articles[:4]]} for k, (e, _) in majeurs.items()], S_FUSION)
+            for g in r["groupes"]:
+                g = [k for k in dict.fromkeys(g) if k in majeurs]
+                if len(g) < 2:
+                    continue
+                e, t = majeurs[g[0]]
+                for k in g[1:]:
+                    e2, t2 = majeurs.pop(k)
+                    e.articles += e2.articles
+                    e.zones = sorted({*e.zones, *e2.zones})
+                    t["pays"] = list(dict.fromkeys(t["pays"] + t2["pays"]))
+                    t["importance"] = max(t["importance"], t2["importance"])
+                fiabilite.classer(e)
+        except (IAErreur, IAIndisponible) as x:
+            erreurs.append(f"fusion des doublons ignorée : {x}")
+    return sorted(majeurs.values(), key=lambda x: -x[1]["importance"])
+
+
+def _nombres(texte: str) -> set[str]:
+    texte = re.sub(r"(?<=\d)[\s\u00a0\u202f.,](?=\d{3}\b)", "", texte)
+    return {n.replace(",", ".") for n in re.findall(r"\d+(?:[.,]\d+)?", texte)}
+
+
+def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
+    entrees, index = [], {}
+    for i, (e, t) in enumerate(majeurs, 1):
+        d, idx = _donnees(e, f"M{i}", cfg["articles_par_fiche"])
+        d["fiches_pays"] = {p: fiches_pays[p] for p in t["pays"][:4] if p in fiches_pays}
+        entrees.append(d)
+        index[f"M{i}"] = idx
+    fiches = _par_lots(ia, "fort", C_FICHES, _lots(entrees, cfg["lot_fiches"]), S_FICHES, "fiches", erreurs)
+    a_verifier = [{"id": d["id"], "articles": d["articles"],
+                   "fiche": {k: fiches[d["id"]][k] for k in ("titre", "resume", "pourquoi", "versions")}}
+                  for d in entrees if d["id"] in fiches]
+    verifs = _par_lots(ia, "leger", C_VERIF, _lots(a_verifier, cfg["lot_fiches"]), S_VERIF, "verifications", erreurs)
+
+    sortie = []
+    for i, (e, t) in enumerate(majeurs, 1):
+        code = f"M{i}"
+        idx, f, v = index[code], fiches.get(code), verifs.get(code)
+        r = {"id": e.id, "titre_source": e.titre, "titre": e.titre, "niveau": e.niveau, "raison": e.raison,
+             "importance": t["importance"], "theme": t["theme"], "pays": t["pays"], "zones": e.zones,
+             "analyse": None, "controle": "analyse indisponible", "problemes": [],
+             "sources": [{"nom": a.source_nom, "type": a.type, "etat": a.etat, "titre": a.titre, "lien": a.lien}
+                         for a in e.articles[:15]]}
+        if f:
+            f = {k: x for k, x in f.items() if k != "id"}
+            r["titre"] = f.pop("titre")
+            # Une version sans article réel derrière elle est supprimée
+            for ver in f["versions"]:
+                ver["sources"] = [{"nom": idx[a].source_nom, "lien": idx[a].lien} for a in ver.pop("articles") if a in idx]
+            f["versions"] = [x for x in f["versions"] if x["sources"]]
+            f["reactions"] = [x for x in f["reactions"] if x["appui"].strip()]
+            contre = [idx[a] for a in f.pop("dementi_par") if a in idx and idx[a].type not in ("inconnu", "reseau", "etat")]
+            if contre:
+                r["niveau"], r["raison"] = "démenti", "réfuté par " + ", ".join(sorted({a.source_nom for a in contre}))
+            if v is None:
+                r["controle"] = "non relu"
+            elif v["fidele"]:
+                r["controle"] = "relu, fidèle aux articles"
+            else:
+                r["controle"], r["problemes"] = "corrigé à la relecture", v["problemes"][:5]
+                f["resume"] = v["resume_corrige"].strip() or f["resume"]
+            connus = _nombres(" ".join(f"{a.titre} {a.extrait}" for a in idx.values()))
+            absents = sorted(_nombres(f["resume"]) - connus)
+            if absents:
+                r["problemes"].append("Chiffre non retrouvé tel quel dans les extraits : " + ", ".join(absents))
+            r["analyse"] = f
+        sortie.append(r)
+    return sortie

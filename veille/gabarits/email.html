@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><body style="margin:0;padding:16px;font:16px/1.5 Arial,sans-serif">
+<div style="max-width:620px;margin:auto">
+<h1 style="font-size:22px;margin:0 0 6px">Veille du {{ e.date|date_fr }}</h1>
+<p style="margin:0 0 18px">{{ e.fiches|length }} événements majeurs.{% if url %} <a href="{{ url }}">Lire les analyses complètes</a>{% endif %}</p>
+{% for a in e.avis %}<p style="border:1px solid #b07a1c;border-radius:6px;padding:8px">{{ a }}</p>{% endfor %}
+{% for f in e.fiches %}
+<h2 style="font-size:18px;margin:22px 0 2px">{{ f.titre }}</h2>
+<p style="margin:0 0 6px;font-size:14px">{{ f.niveau|capitalize }}, {{ f.statut }}, {{ f.theme }}</p>
+{% if f.analyse %}<p style="margin:0 0 6px">{{ f.analyse.resume }}</p>
+<p style="margin:0 0 6px"><strong>Pourquoi c’est important.</strong> {{ f.analyse.pourquoi }}</p>
+{% if f.analyse.versions|length > 1 %}<p style="margin:0 0 6px"><strong>Version la plus probable</strong> (confiance : {{ f.analyse.probable.confiance }}). {{ f.analyse.probable.texte }}</p>{% endif %}
+{% else %}<p>Analyse indisponible aujourd’hui.</p>{% endif %}
+<p style="margin:0;font-size:14px">Sources : {% for s in f.sources[:4] %}<a href="{{ s.lien }}">{{ s.nom }}</a>{{ ", " if not loop.last }}{% endfor %}</p>
+{% endfor %}
+{% if e.silencieux %}<h2 style="font-size:18px">Sans nouvelles depuis hier</h2><ul>{% for t in e.silencieux %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+<p style="font-size:13px;margin-top:26px">Résumés écrits par une IA à partir des titres et extraits cités. Les réactions et scénarios sont des hypothèses.</p>
+</div></body></html>

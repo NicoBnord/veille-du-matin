@@ -1,0 +1,176 @@
+"""Étape 2 avec une fausse IA : aucun appel réel, aucune vraie actualité."""
+import json
+
+import numpy as np
+import pytest
+
+from test_veille import CFG, _projet, art, rss, serveur  # noqa: F401
+from veille import __main__ as cli, analyse, fiabilite, ia as mod_ia, notif, page, pays, regroupement, suivi
+from veille.modeles import Evenement
+
+
+def fiche(id, **k):
+    f = {"id": id, "titre": "Séisme <b>fort</b>", "resume": "Un séisme a fait 12 blessés.", "pourquoi": "Port touché.",
+         "termes": [{"anglais": "earthquake", "francais": "séisme"}],
+         "versions": [{"camp": "Autorités", "recit": "12 blessés", "articles": [id + ".A1"]},
+                      {"camp": "Inventé", "recit": "x", "articles": ["M9.A9"]}],
+         "probable": {"texte": "12 blessés.", "raison": "Sources concordantes.", "confiance": "moyenne"},
+         "reactions": [{"pays": "Pérou", "reaction": "Aide", "appui": "Déclaration citée"},
+                       {"pays": "Chili", "reaction": "?", "appui": " "}],
+         "chaine": ["Séisme", "Port fermé"], "entreprises": [{"nom": "PortCo", "effet": "négatif", "pourquoi": "fermeture"}],
+         "scenarios": [{"scenario": "Répliques", "echeance": "7 jours", "signal": "Bulletin"}],
+         "termine": False, "dementi_par": []}
+    return {**f, **k}
+
+
+class FausseIA:
+    appels = 0
+
+    def __init__(self, *a, **k):
+        pass
+
+    def demander(self, role, consigne, d, schema):
+        if schema is analyse.S_TRI:
+            return {"evenements": [{"id": x["id"], "majeur": "Séisme" in x["titre"], "importance": 80,
+                                    "theme": "catastrophes", "pays": ["Pérou"]} for x in d]}
+        if schema is analyse.S_FUSION:
+            return {"groupes": []}
+        if schema is analyse.S_FICHES:
+            return {"fiches": [fiche(x["id"]) for x in d]}
+        if schema is analyse.S_VERIF:
+            return {"verifications": [{"id": x["id"], "fidele": False, "problemes": ["chiffre absent"],
+                                       "resume_corrige": "Un séisme a fait 99 blessés."} for x in d]}
+        raise mod_ia.IAIndisponible("fin")
+
+
+def test_redaction_controlee():
+    e = fiabilite.classer(Evenement("x", "T", [art("a", titre="Quake, 12 hurt"), art("b", titre="Sismo: 12 heridos")]))
+    r = analyse.rediger(FausseIA(), [(e, {"importance": 1, "theme": "autre", "pays": []})], {}, CFG["analyse"], [])[0]
+    assert [v["camp"] for v in r["analyse"]["versions"]] == ["Autorités"]     # version sans article supprimée
+    assert [x["pays"] for x in r["analyse"]["reactions"]] == ["Pérou"]
+    assert r["controle"] == "corrigé à la relecture" and "99" in r["problemes"][-1]
+    assert r["niveau"] == "confirmé"
+
+
+def test_dementi_par_media_etat_refuse():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            return {"fiches": [fiche("M1", dementi_par=["M1.A1"])]} if s is analyse.S_FICHES else super().demander(role, c, d, s)
+    for type_, attendu in (("etat", "probable"), ("prive", "démenti")):
+        e = fiabilite.classer(Evenement("x", "T", [art("a", type_)]))
+        assert analyse.rediger(X(), [(e, {"importance": 1, "theme": "autre", "pays": []})], {}, CFG["analyse"], [])[0]["niveau"] == attendu
+
+
+def test_fusion_reclasse():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            return {"groupes": [["E1", "E2", "E77"]]} if s is analyse.S_FUSION else super().demander(role, c, d, s)
+    evs = [fiabilite.classer(Evenement(i, f"Séisme {i}", [art(i, titre=f"Séisme {i}")])) for i in "ab"]
+    m = analyse.choisir_majeurs(X(), evs, CFG["analyse"], [])
+    assert len(m) == 1 and m[0][0].niveau == "confirmé"
+
+
+def test_lot_coupe_en_deux():
+    class X:
+        def demander(self, role, c, lot, s):
+            if len(lot) > 1:
+                raise mod_ia.IAErreur("trop gros")
+            if lot[0]["id"] == "c":
+                raise mod_ia.IAErreur("bloqué")
+            return {"r": [{"id": lot[0]["id"]}]}
+    err = []
+    assert set(analyse._par_lots(X(), "x", "", [[{"id": i} for i in "abc"]], {}, "r", err)) == {"a", "b"}
+    assert len(err) == 1
+
+
+class Rep:
+    def __init__(self, code, corps):
+        self.status_code, self.text = code, corps if isinstance(corps, str) else json.dumps(corps)
+
+    def json(self):
+        return json.loads(self.text)
+
+
+def test_client_gemini(monkeypatch):
+    monkeypatch.setattr(mod_ia.time, "sleep", lambda s: None)
+    ok = {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": '{"groupes": []}'}]}}]}
+    file = [Rep(429, "GenerateRequestsPerDayPerProject"), Rep(503, ""), Rep(400, "Unknown name responseFormat"), Rep(200, ok)]
+    vus = []
+
+    def post(url, **k):
+        vus.append((url, k["json"]["generationConfig"]))
+        return file.pop(0)
+    monkeypatch.setattr(mod_ia.requests, "post", post)
+    cfg = {**CFG["ia"], "fort": ["m1", "m2"]}
+    client = mod_ia.IA("k", cfg)
+    assert client.demander("fort", "", [], analyse.S_FUSION) == {"groupes": []}
+    assert "m1" in client.epuises and "/m2:" in vus[-1][0] and "responseJsonSchema" in vus[-1][1]
+    file[:] = [Rep(200, {"candidates": [{"content": {"parts": [{"text": '{"faux": 1}'}]}}]})]
+    with pytest.raises(mod_ia.IAErreur):
+        client.demander("fort", "", [], analyse.S_FUSION)
+    with pytest.raises(mod_ia.IAIndisponible):
+        mod_ia.IA("", cfg).demander("fort", "", [], {})
+
+
+def test_depuis_hier():
+    def vec(textes):
+        v = np.array([[t.startswith("A"), t.startswith("B"), t.startswith("C")] for t in textes], dtype=float)
+        return v, 0.6, ""
+    f = lambda t, fini=False: {"id": t, "titre": t, "titre_source": t, "analyse": {"termine": fini}}
+    j1 = [f("A1"), f("B1")]
+    mem, sil = suivi.comparer(j1, [], "2026-01-01", 4, vec)
+    assert {x["statut"] for x in j1} == {"nouveau"} and sil == []
+    j2 = [f("A2"), f("C1")]
+    mem2, sil = suivi.comparer(j2, mem, "2026-01-02", 4, vec)
+    assert [(x["statut"], x["depuis"]) for x in j2] == [("évolution", "2026-01-01"), ("nouveau", "2026-01-02")]
+    assert sil == ["B1"]
+    j2b = [f("A2"), f("C1")]                                   # relance le même jour : mêmes statuts
+    suivi.comparer(j2b, mem2, "2026-01-02", 4, vec)
+    assert [x["statut"] for x in j2b] == ["évolution", "nouveau"]
+    j3 = [f("A3", True)]
+    suivi.comparer(j3, mem2, "2026-01-03", 4, vec)
+    assert j3[0]["statut"] == "terminé"
+
+
+def test_fait_pays_sans_preuve_rejete():
+    vide = {r: [] for r in pays.RUBRIQUES}
+    brut = {**vide, "allies": [{"fait": "Vrai", "page": 1, "extrait": "member of the Example Pact"},
+                               {"fait": "Inventé", "page": 1, "extrait": "sworn enemy of everyone since forever"},
+                               {"fait": "Mauvaise page", "page": 7, "extrait": "member of the Example Pact"}]}
+    r = pays.filtrer(brut, [{"texte": "It is a member of the “Example Pact”, since 1990."}])
+    assert [x["fait"] for x in r["allies"]] == ["Vrai"]
+
+
+@pytest.mark.parametrize("avec_ia", [True, False])
+def test_veille_complete(serveur, tmp_path, monkeypatch, avec_ia):  # noqa: F811
+    monkeypatch.setattr(regroupement, "vectoriser", lambda t, c: (
+        np.array([[float("éisme" in x), float("anque" in x)] for x in t]), 0.62, ""))
+    monkeypatch.setattr(cli.time, "sleep", lambda s: None)
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    if avec_ia:
+        monkeypatch.setattr(cli, "IA", FausseIA)
+    monkeypatch.setattr(cli, "cmd_pays", lambda *a: 0)
+    envois = []
+    monkeypatch.setattr(notif, "email", lambda *a: envois.append(a) or "envoyé")
+    monkeypatch.setattr(notif, "telegram", lambda *a: envois.append(a) or "non configuré")
+    pages, base = serveur
+    for i in range(3):
+        pages[f"/{i}"] = rss([(f"Séisme version {i}", f"https://s{i}.test/s", f"récit du média {i}", 3),
+                              (f"Banque version {i}", f"https://s{i}.test/b", f"analyse du média {i}", 4)])
+    _projet(tmp_path, base, 3)
+    assert cli.main(["veille"], tmp_path) == 0
+    html = (tmp_path / "site/index.html").read_text(encoding="utf-8")
+    if avec_ia:
+        assert "Séisme &lt;b&gt;fort" in html and "Banque version" not in html
+        assert "Séisme &lt;b&gt;fort" in envois[0][2] and "&lt;b&gt;fort" in envois[1][0]
+    else:
+        assert "IA est indisponible" in html and "Banque version" in html
+    n = len(envois)
+    assert cli.main(["veille", "--si-pas-fait"], tmp_path) == 0 and len(envois) == n   # pas de double envoi
+
+
+def test_telegram_decoupe():
+    f = {"titre": "T" * 200, "statut": "nouveau", "niveau": "probable", "analyse": {"pourquoi": "p" * 400},
+         "sources": [{"lien": "https://x.test/?a=1&b=2"}]}
+    m = page.messages_telegram({"date": "2026-01-01", "fiches": [f] * 40, "avis": [], "silencieux": []}, "https://p.test")
+    assert len(m) > 1 and all(len(x) <= 4096 for x in m) and sum(x.count("p" * 400) for x in m) == 40

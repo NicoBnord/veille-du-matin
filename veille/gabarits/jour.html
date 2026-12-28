@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block titre %}Veille du {{ e.date|date_fr }}{% endblock %}
+{% block corps %}
+<header>
+<h1>Veille du {{ e.date|date_fr }}</h1>
+<p class="doux">{{ e.fiches|length }} événements majeurs, {{ e.sources_ok }} sources sur {{ e.sources_total }} en marche.</p>
+<nav>
+<a href="{{ racine }}pays.html">Fiches pays</a>
+<label>Jour <select id="jour">{% for j in jours %}<option value="{{ racine }}jours/{{ j }}.html"{% if j == e.date %} selected{% endif %}>{{ j|date_fr }}</option>{% endfor %}</select></label>
+<label>Sujet <select id="theme"><option value="">Tous</option>{% for t in e.fiches|map(attribute="theme")|unique|sort %}<option>{{ t }}</option>{% endfor %}</select></label>
+<label>Statut <select id="statut"><option value="">Tous</option>{% for t in ["nouveau", "évolution", "terminé"] %}<option>{{ t }}</option>{% endfor %}</select></label>
+</nav>
+</header>
+<main>
+{% if e.avis %}<div class="avis">{% for a in e.avis %}<p>{{ a }}</p>{% endfor %}</div>{% endif %}
+{% for f in e.fiches %}{% set a = f.analyse %}
+<article data-theme="{{ f.theme }}" data-statut="{{ f.statut }}">
+<div class="meta"><span class="{{ f.niveau.split()|last }}">{{ f.niveau|capitalize }}</span><span>{{ f.statut|capitalize }}{% if f.depuis != e.date %}, suivi depuis le {{ f.depuis|date_fr }}{% endif %}</span><span>{{ f.theme|capitalize }}</span></div>
+<h2>{{ f.titre }}</h2>
+{% if a %}
+<p>{{ a.resume }}</p>
+<p><strong>Pourquoi c’est important.</strong> {{ a.pourquoi }}</p>
+<details><summary>Analyse complète</summary>
+{% if a.versions %}<h3>Ce que dit chaque camp</h3><ul>{% for v in a.versions %}<li><strong>{{ v.camp }}</strong> : {{ v.recit }} {% for s in v.sources %}<a href="{{ s.lien }}">{{ s.nom }}</a>{{ ", " if not loop.last }}{% endfor %}</li>{% endfor %}</ul>{% endif %}
+<h3>Version la plus probable</h3><p>{{ a.probable.texte }} {{ a.probable.raison }}</p><p class="doux">Confiance : {{ a.probable.confiance }}</p>
+{% if a.reactions %}<h3>Réactions probables</h3><ul>{% for r in a.reactions %}<li><strong>{{ r.pays }}</strong> : {{ r.reaction }} <span class="doux">Appui : {{ r.appui }}</span></li>{% endfor %}</ul>{% endif %}
+{% if a.chaine %}<h3>Chaîne d’impacts</h3><ol>{% for c in a.chaine %}<li>{{ c }}</li>{% endfor %}</ol>{% endif %}
+{% if a.entreprises %}<h3>Entreprises touchées</h3><ul>{% for x in a.entreprises %}<li><strong>{{ x.nom }}</strong>, effet {{ x.effet }} : {{ x.pourquoi }}</li>{% endfor %}</ul>{% endif %}
+{% if a.scenarios %}<h3>Scénarios et signaux à surveiller</h3><ul>{% for s in a.scenarios %}<li>{{ s.scenario }} <span class="doux">Échéance : {{ s.echeance }}. Signal : {{ s.signal }}</span></li>{% endfor %}</ul>{% endif %}
+{% if a.termes %}<h3>Termes anglais</h3><ul>{% for t in a.termes %}<li><span lang="en">{{ t.anglais }}</span> : {{ t.francais }}</li>{% endfor %}</ul>{% endif %}
+</details>
+{% else %}<p class="doux">Analyse indisponible aujourd’hui. Les sources ci-dessous restent consultables.</p>{% endif %}
+<details><summary>Sources ({{ f.sources|length }})</summary>
+<p class="doux">{{ f.niveau|capitalize }} : {{ f.raison }}. Contrôle : {{ f.controle }}.</p>
+{% for p in f.problemes %}<p class="doux">{{ p }}</p>{% endfor %}
+<ul>{% for s in f.sources %}<li><a href="{{ s.lien }}">{{ s.titre }}</a> <span class="doux">{{ s.nom }}, {{ s|type_source }}</span></li>{% endfor %}</ul></details>
+</article>
+{% else %}<p>Aucun événement majeur retenu aujourd’hui.</p>{% endfor %}
+{% if e.silencieux %}<h2>Sans nouvelles depuis hier</h2><ul>{% for t in e.silencieux %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+</main>
+<footer class="doux"><p>Résumés écrits par une IA à partir des titres et extraits des médias cités. Réactions, impacts et scénarios sont des hypothèses, pas des conseils d’investissement.</p></footer>
+<script>
+const $=i=>document.getElementById(i);
+$("jour").onchange=e=>location.href=e.target.value;
+const filtrer=()=>document.querySelectorAll("article").forEach(a=>a.hidden=
+ ($("theme").value&&a.dataset.theme!==$("theme").value)||($("statut").value&&a.dataset.statut!==$("statut").value)||false);
+$("theme").onchange=$("statut").onchange=filtrer;
+</script>
+{% endblock %}

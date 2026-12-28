@@ -1,0 +1,57 @@
+# Tous les réglages de l'étape 1. Aucune clé secrète ici.
+collecte:
+  fenetre_heures: 26          # 24 h + marge pour les retards de GitHub
+  delai_secondes: 20
+  essais: 2
+  taille_max_mo: 8
+  extrait_max_caracteres: 600
+  parallelisme: 8
+  agent: "VeilleDuMatin/1.0 (lecteur RSS personnel, non commercial)"
+
+regroupement:
+  modele: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  seuil: 0.62                 # À CALIBRER : python -m veille calibrer
+  seuil_secours: 0.30         # utilisé si le modèle ne se charge pas
+  marge_doute: 0.08           # liste les couples d'événements juste sous le seuil
+  max_articles: 2500
+
+echec:
+  part_min_sources_ok: 0.5    # en dessous : la veille est en échec
+  articles_min: 40
+  jours_panne_avant_alerte: 2 # une source en panne est signalée après 2 jours
+
+gdelt:
+  actif: true
+  pause_secondes: 7
+  max_par_requete: 75
+  requetes:
+    - {theme: conflits, q: '(airstrike OR ceasefire OR invasion OR "missile attack")'}
+    - {theme: geopolitique, q: '(sanctions OR summit OR treaty OR "foreign minister")'}
+    - {theme: economie, q: '("central bank" OR inflation OR recession OR "interest rates")'}
+    - {theme: energie_matieres, q: '("crude oil" OR "natural gas" OR wheat OR soybean OR copper)'}
+    - {theme: sante, q: '(outbreak OR epidemic OR "public health emergency")'}
+    - {theme: catastrophes, q: '(earthquake OR cyclone OR flood OR wildfire)'}
+    - {theme: tech, q: '("artificial intelligence" OR semiconductor OR cyberattack)'}
+
+ia:
+  # Essayés dans l'ordre ; un modèle absent ou épuisé est sauté. Quotas relevés fin 2026
+  # par des utilisateurs (à vérifier dans ton AI Studio) : Flash 20/jour, Flash-Lite 500/jour.
+  fort:  [gemini-3.8-flash, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.1-flash-lite]
+  leger: [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
+  pause_secondes: 13          # 5 demandes par minute au plus
+  max_appels: 90              # garde-fou par exécution
+  delai_secondes: 180
+
+analyse:
+  max_candidats: 600
+  lot_tri: 40
+  lot_fiches: 4
+  articles_par_fiche: 10
+
+suivi:
+  jours: 4                    # au-delà, un sujet revenu est considéré comme nouveau
+
+pays:
+  jours_validite: 30
+  max_par_jour: 2             # mises à jour étalées, après l'envoi de la veille
+  caracteres_par_page: 40000

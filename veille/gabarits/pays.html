@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block titre %}Fiches pays{% endblock %}
+{% block corps %}
+<header><h1>Fiches pays</h1><p class="doux">Faits tirés de Wikipédia (CC BY-SA 4.0), chiffres de la Banque mondiale. Chaque fait renvoie à la version exacte de la page utilisée.</p>
+<nav><a href="index.html">Veille du jour</a></nav></header>
+<main>
+{% for f in pays %}<article><h2>{{ f.nom }}</h2><p class="doux">Mise à jour le {{ f.date|date_fr }}</p>
+<details><summary>Ouvrir la fiche</summary>
+{% for c, nom in rubriques.items() %}{% if f.faits[c] %}<h3>{{ nom }}</h3><ul>{% for x in f.faits[c] %}<li>{{ x.fait }} <a href="{{ f.pages[x.source - 1].lien }}">source</a></li>{% endfor %}</ul>{% endif %}{% endfor %}
+{% if f.chiffres %}<h3>Chiffres</h3><ul>{% for c in f.chiffres %}<li>{{ c.nom }} : <a href="{{ c.lien }}">{{ "{:,.0f}".format(c.valeur).replace(",", " ") if c.valeur|abs >= 1000 else "%.1f"|format(c.valeur)|replace(".", ",") }}</a> ({{ c.annee }})</li>{% endfor %}</ul>{% endif %}
+</details></article>
+{% else %}<p>Aucune fiche pour l’instant. Lance l’action « pays » sur GitHub.</p>{% endfor %}
+</main>
+{% endblock %}

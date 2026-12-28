@@ -1,0 +1,21 @@
+# Une fiche par pays. Les textes viennent de Wikipédia, les chiffres de la Banque mondiale.
+pays:
+  - {code: USA, nom: États-Unis, en: the United States}
+  - {code: CHN, nom: Chine, en: China}
+  - {code: RUS, nom: Russie, en: Russia}
+  - {code: FRA, nom: France, en: France}
+  - {code: IND, nom: Inde, en: India}
+  - {code: ISR, nom: Israël, en: Israel}
+  - {code: IRN, nom: Iran, en: Iran}
+  - {code: SAU, nom: Arabie saoudite, en: Saudi Arabia}
+  - {code: UKR, nom: Ukraine, en: Ukraine}
+  - {code: NGA, nom: Nigeria, en: Nigeria}
+  - {code: ZAF, nom: Afrique du Sud, en: South Africa}
+  - {code: BRA, nom: Brésil, en: Brazil}
+pages: ["Foreign relations of {en}", "Economy of {en}", "Politics of {en}"]
+indicateurs:
+  EG.IMP.CONS.ZS: "Énergie importée, % de la consommation (négatif = exportateur net)"
+  TM.VAL.FUEL.ZS.UN: "Carburants, % des importations de marchandises"
+  TM.VAL.FOOD.ZS.UN: "Alimentation, % des importations de marchandises"
+  NE.TRD.GNFS.ZS: "Commerce extérieur, % du PIB"
+  SP.POP.TOTL: "Population"

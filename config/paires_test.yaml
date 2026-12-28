@@ -1,0 +1,19 @@
+# Titres INVENTÉS pour régler le seuil de regroupement (aucune vraie actualité).
+# meme: true = même événement. Ajoute ici les erreurs que tu repères.
+paires:
+  - {a: "Central bank of Norland raises rates by half a point", b: "La banque centrale du Norland relève ses taux d'un demi-point", meme: true}
+  - {a: "Strong earthquake hits southern Peru, dozens injured", b: "Fuerte terremoto sacude el sur de Perú y deja decenas de heridos", meme: true}
+  - {a: "Brazil soybean harvest falls after drought", b: "Safra de soja do Brasil cai após seca", meme: true}
+  - {a: "EU agrees new sanctions on Russian oil shipping", b: "L'UE s'accorde sur de nouvelles sanctions contre le transport du pétrole russe", meme: true}
+  - {a: "Ceasefire talks between the two sides collapse in Cairo", b: "Les négociations de cessez-le-feu échouent au Caire", meme: true}
+  - {a: "Cyberattack shuts down hospitals across Italy", b: "Italian hospitals offline after major ransomware attack", meme: true}
+  - {a: "India launches lunar probe from Sriharikota", b: "L'Inde lance une sonde lunaire", meme: true}
+  - {a: "Chipmaker cuts 10,000 jobs as demand slows", b: "Semiconductor company to lay off ten thousand workers", meme: true}
+  - {a: "Strong earthquake hits southern Peru, dozens injured", b: "Strong earthquake hits northern Japan, tsunami warning issued", meme: false}
+  - {a: "Central bank of Norland raises rates", b: "Bank of Japan keeps interest rates unchanged", meme: false}
+  - {a: "Ceasefire talks collapse in Cairo", b: "Ceasefire takes effect in eastern Congo", meme: false}
+  - {a: "Brazil soybean harvest falls after drought", b: "Brazil president meets Chinese leader in Beijing", meme: false}
+  - {a: "EU agrees new sanctions on Russian oil", b: "EU agrees new rules on artificial intelligence", meme: false}
+  - {a: "Drone strike hits oil refinery in Russia", b: "Russian missile strike hits power plant in Ukraine", meme: false}
+  - {a: "India launches lunar probe", b: "India raises tariffs on imported steel", meme: false}
+  - {a: "Flooding kills dozens in Nigeria", b: "Des inondations font des dizaines de morts au Pakistan", meme: false}
