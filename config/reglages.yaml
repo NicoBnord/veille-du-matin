@@ -6,7 +6,7 @@ collecte:
   taille_max_mo: 8
   extrait_max_caracteres: 600
   parallelisme: 8
-  agent: "VeilleDuMatin/1.0 (lecteur RSS personnel, non commercial)"
+  agent: "VeilleDuMatin/1.0 (lecteur personnel, non commercial; https://github.com/NicoBnord/veille-du-matin)"
 
 regroupement:
   modele: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"

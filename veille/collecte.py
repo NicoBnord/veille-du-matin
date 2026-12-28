@@ -37,7 +37,7 @@ def lien_propre(url: str) -> str:
     return urlunsplit((p.scheme, p.netloc, p.path, urlencode(q), ""))
 
 
-def telecharger(url: str, cfg: dict, params: dict | None = None) -> bytes:
+def telecharger(url: str, cfg: dict, params: dict | None = None, attente: int = 2) -> bytes:
     limite = int(cfg["taille_max_mo"] * 1024 * 1024)
     for essai in range(cfg["essais"]):
         try:
@@ -54,7 +54,7 @@ def telecharger(url: str, cfg: dict, params: dict | None = None) -> bytes:
         except (requests.RequestException, RuntimeError) as e:
             if essai + 1 == cfg["essais"]:
                 raise RuntimeError(str(e) if isinstance(e, RuntimeError) else type(e).__name__) from e
-            time.sleep(2 * (essai + 1))
+            time.sleep(attente * (essai + 1))
     raise RuntimeError("aucun essai")
 
 

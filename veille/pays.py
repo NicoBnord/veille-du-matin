@@ -1,6 +1,7 @@
 """Fiches pays : faits tirés de Wikipédia (avec extrait contrôlé) et chiffres de la Banque mondiale."""
 import json
 import re
+import time
 from datetime import date
 from pathlib import Path
 from urllib.parse import quote
@@ -35,9 +36,10 @@ def filtrer(brut: dict, pages: list[dict]) -> dict:
 
 
 def _wikipedia(titre: str, cfg_c: dict, limite: int) -> dict | None:
-    r = json.loads(telecharger("https://en.wikipedia.org/w/api.php", cfg_c, {
+    time.sleep(3)                               # Wikipédia limite les appels rapprochés
+    r = json.loads(telecharger("https://en.wikipedia.org/w/api.php", {**cfg_c, "essais": 4}, {
         "action": "query", "prop": "extracts|info", "explaintext": 1, "redirects": 1,
-        "titles": titre, "format": "json", "formatversion": 2}))
+        "titles": titre, "format": "json", "formatversion": 2}, attente=20))
     p = r["query"]["pages"][0]
     if p.get("missing") or not p.get("extract"):
         return None

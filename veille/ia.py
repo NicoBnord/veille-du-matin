@@ -13,6 +13,13 @@ CONSIGNE_COMMUNE = (
     "N'invente aucun fait, chiffre, nom ou source. Si une information manque, dis-le ou laisse la liste vide.")
 
 
+def _motif(r) -> str:
+    try:
+        return re.sub(r"\s+", " ", r.json()["error"]["message"])[:300]
+    except (KeyError, TypeError, ValueError):
+        return "motif inconnu"
+
+
 class IAErreur(Exception):
     """Cette demande a échoué ; une demande plus petite peut réussir."""
 
@@ -83,14 +90,15 @@ class IA:
                     return None
                 m = re.search(r'"retryDelay":\s*"(\d+)', r.text)
                 time.sleep(min(int(m.group(1)) + 1 if m else 30, 70))
-            elif r.status_code == 400 and not ancien and "responseFormat" in r.text:
-                ancien = True                  # ancienne syntaxe de l'API
+            elif r.status_code == 400 and not ancien and "API key" not in r.text:
+                print(f"{modele}, HTTP 400 : {_motif(r)}")
+                ancien = True                  # second essai avec l'ancienne syntaxe de l'API
             elif r.status_code >= 500:
                 time.sleep(10 * (essai + 1))
             elif r.status_code == 400 and "API key" not in r.text:
-                raise IAErreur("demande refusée (HTTP 400)")
+                raise IAErreur(f"demande refusée : {_motif(r)}")
             else:
-                self.epuises[modele] = f"HTTP {r.status_code}"
+                self.epuises[modele] = f"HTTP {r.status_code}, {_motif(r)}"
                 return None
         self.epuises[modele] = "trop d'erreurs passagères"
         return None
