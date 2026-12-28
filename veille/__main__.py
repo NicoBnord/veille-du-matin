@@ -155,6 +155,7 @@ def cmd_veille(racine: Path, si_pas_fait: bool) -> int:
         if i:
             time.sleep(1.5)
         resultats.append(notif.telegram(m, True))
+    print("\n".join(avis))
     print(f"{len(fiches)} fiches, {ia.appels} appels à l'IA. E-mail : {resultats[0]} | Telegram : {', '.join(resultats[1:])}")
     if "envoyé" in resultats:
         etat["dernier_envoi"] = jour

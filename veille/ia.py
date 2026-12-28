@@ -51,9 +51,8 @@ class IA:
                 raise IAErreur(f"réponse invalide de {modele} ({type(e).__name__})") from e
         raise IAIndisponible(" ; ".join(f"{m} : {r}" for m, r in self.epuises.items()) or "aucun modèle")
 
-    def _corps(self, consigne, donnees, schema, ancien):
-        fmt = ({"responseMimeType": "application/json", "responseJsonSchema": schema} if ancien else
-               {"responseFormat": {"text": {"mimeType": "application/json", "schema": schema}}})
+    def _corps(self, consigne, donnees, schema):
+        fmt = {"responseMimeType": "application/json", "responseJsonSchema": schema}
         return {"systemInstruction": {"parts": [{"text": CONSIGNE_COMMUNE + "\n\n" + consigne}]},
                 "contents": [{"role": "user", "parts": [
                     {"text": "DONNÉES (JSON) :\n" + json.dumps(donnees, ensure_ascii=False)}]}],
@@ -61,7 +60,6 @@ class IA:
 
     def _appeler(self, modele, consigne, donnees, schema) -> str | None:
         """Texte JSON, ou None si ce modèle n'est plus utilisable."""
-        ancien = False
         for essai in range(5):
             if self.appels >= self.cfg["max_appels"]:
                 raise IAIndisponible(f"garde-fou de {self.cfg['max_appels']} appels atteint")
@@ -70,7 +68,7 @@ class IA:
             try:
                 r = requests.post(BASE + modele + ":generateContent", timeout=self.cfg["delai_secondes"],
                                   headers={"x-goog-api-key": self.cle},
-                                  json=self._corps(consigne, donnees, schema, ancien))
+                                  json=self._corps(consigne, donnees, schema))
             except requests.RequestException as e:
                 if essai >= 2:
                     self.epuises[modele] = type(e).__name__
@@ -90,9 +88,6 @@ class IA:
                     return None
                 m = re.search(r'"retryDelay":\s*"(\d+)', r.text)
                 time.sleep(min(int(m.group(1)) + 1 if m else 30, 70))
-            elif r.status_code == 400 and not ancien and "API key" not in r.text:
-                print(f"{modele}, HTTP 400 : {_motif(r)}")
-                ancien = True                  # second essai avec l'ancienne syntaxe de l'API
             elif r.status_code >= 500:
                 time.sleep(10 * (essai + 1))
             elif r.status_code == 400 and "API key" not in r.text:

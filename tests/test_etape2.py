@@ -103,7 +103,7 @@ class Rep:
 def test_client_gemini(monkeypatch):
     monkeypatch.setattr(mod_ia.time, "sleep", lambda s: None)
     ok = {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": '{"groupes": []}'}]}}]}
-    file = [Rep(429, "GenerateRequestsPerDayPerProject"), Rep(503, ""), Rep(400, "Unknown name responseFormat"), Rep(200, ok)]
+    file = [Rep(429, "GenerateRequestsPerDayPerProject"), Rep(503, ""), Rep(200, ok)]
     vus = []
 
     def post(url, **k):
