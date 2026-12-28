@@ -110,6 +110,14 @@ def cmd_page(racine: Path) -> int:
     return 0
 
 
+def cmd_renvoyer(racine: Path) -> int:
+    """Renvoie sur Telegram le fichier de la dernière édition, sans nouvelle analyse."""
+    dernier = max((racine / "donnees").glob("*.json"))
+    r = notif.telegram_fichier(*page.fichier(json.loads(dernier.read_text(encoding="utf-8"))))
+    print("Fichier Telegram :", r)
+    return 0 if r == "envoyé" else 1
+
+
 def cmd_pays(racine: Path, maximum: int, ia: IA | None = None) -> int:
     reglages = charger("reglages.yaml", racine)
     ia = ia or IA(os.getenv("GEMINI_API_KEY", ""), reglages["ia"])
@@ -167,6 +175,7 @@ def cmd_veille(racine: Path, si_pas_fait: bool) -> int:
         if i:
             time.sleep(1.5)
         resultats.append(notif.telegram(m, True))
+    resultats.append(notif.telegram_fichier(*page.fichier(edition)))
     print("\n".join(avis))
     print(f"{len(fiches)} fiches, {ia.appels} appels à l'IA. E-mail : {resultats[0]} | Telegram : {', '.join(resultats[1:])}")
     if "envoyé" in resultats:
@@ -189,6 +198,7 @@ def main(argv=None, racine: Path = RACINE) -> int:
     s.add_parser("page")
     s.add_parser("pays")
     s.add_parser("tri")
+    s.add_parser("renvoyer-fichier")
     c = s.add_parser("veille")
     c.add_argument("--si-pas-fait", action="store_true", help="ne rien faire si la veille du jour est déjà partie")
     a = p.parse_args(argv)
@@ -203,6 +213,8 @@ def main(argv=None, racine: Path = RACINE) -> int:
             return cmd_page(racine)
         if a.cmd == "pays":
             return cmd_pays(racine, 99)
+        if a.cmd == "renvoyer-fichier":
+            return cmd_renvoyer(racine)
         if a.cmd == "tri":
             return cmd_tri(racine)
         if a.cmd == "veille":

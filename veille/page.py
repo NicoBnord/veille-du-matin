@@ -35,6 +35,12 @@ def generer(dossier: Path, editions: list[dict], fiches_pays: list[dict]) -> Non
         pays=sorted(fiches_pays, key=lambda f: f["nom"]), rubriques=RUBRIQUES, racine=""), encoding="utf-8")
 
 
+def fichier(e: dict) -> tuple[str, bytes, str]:
+    """La page du jour en un seul fichier autonome, pour Telegram."""
+    corps = ENV.get_template("jour.html").render(e=e, jours=[], racine="", autonome=True)
+    return f"veille-{e['date']}.html", corps.encode(), "Analyses complètes : ouvre ce fichier."
+
+
 def courriel(e: dict, url: str) -> tuple[str, str, str]:
     n = len(e["fiches"])
     sujet = f"Veille du {date_fr(e['date'])} : {n} événement{'s' if n > 1 else ''} majeur{'s' if n > 1 else ''}"

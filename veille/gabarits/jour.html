@@ -4,12 +4,12 @@
 <header>
 <h1>Veille du {{ e.date|date_fr }}</h1>
 <p class="doux">{{ e.fiches|length }} événements majeurs, {{ e.sources_ok }} sources sur {{ e.sources_total }} en marche.</p>
-<nav>
+{% if not autonome %}<nav>
 <a href="{{ racine }}pays.html">Fiches pays</a>
 <label>Jour <select id="jour">{% for j in jours %}<option value="{{ racine }}jours/{{ j }}.html"{% if j == e.date %} selected{% endif %}>{{ j|date_fr }}</option>{% endfor %}</select></label>
 <label>Sujet <select id="theme"><option value="">Tous</option>{% for t in e.fiches|map(attribute="theme")|unique|sort %}<option>{{ t }}</option>{% endfor %}</select></label>
 <label>Statut <select id="statut"><option value="">Tous</option>{% for t in ["nouveau", "évolution", "terminé"] %}<option>{{ t }}</option>{% endfor %}</select></label>
-</nav>
+</nav>{% endif %}
 </header>
 <main>
 {% if e.avis %}<div class="avis">{% for a in e.avis %}<p>{{ a }}</p>{% endfor %}</div>{% endif %}
@@ -39,11 +39,11 @@
 {% if e.silencieux %}<h2>Sans nouvelles depuis hier</h2><ul>{% for t in e.silencieux %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
 </main>
 <footer class="doux"><p>Résumés écrits par une IA à partir des titres et extraits des médias cités. Réactions, impacts et scénarios sont des hypothèses, pas des conseils d’investissement.</p></footer>
-<script>
+{% if not autonome %}<script>
 const $=i=>document.getElementById(i);
 $("jour").onchange=e=>location.href=e.target.value;
 const filtrer=()=>document.querySelectorAll("article").forEach(a=>a.hidden=
  ($("theme").value&&a.dataset.theme!==$("theme").value)||($("statut").value&&a.dataset.statut!==$("statut").value)||false);
 $("theme").onchange=$("statut").onchange=filtrer;
-</script>
+</script>{% endif %}
 {% endblock %}

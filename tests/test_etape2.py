@@ -162,6 +162,7 @@ def test_veille_complete(serveur, tmp_path, monkeypatch, avec_ia):  # noqa: F811
     envois = []
     monkeypatch.setattr(notif, "email", lambda *a: envois.append(a) or "envoyé")
     monkeypatch.setattr(notif, "telegram", lambda *a: envois.append(a) or "non configuré")
+    monkeypatch.setattr(notif, "telegram_fichier", lambda *a: "non configuré")
     pages, base = serveur
     for i in range(3):
         pages[f"/{i}"] = rss([(f"Séisme version {i}", f"https://s{i}.test/s", f"récit du média {i}", 3),
@@ -217,3 +218,15 @@ def test_note_comparee_et_medias_etat():
            fiabilite.classer(Evenement("a", "Séisme a", [art("a")]))]
     m = analyse.choisir_majeurs(X(), evs, CFG["analyse"], [])
     assert [e.titre for e, _ in m] == ["Séisme a"]
+
+
+def test_fichier_autonome_telegram(monkeypatch):
+    import io
+    e = {"date": "2026-01-01", "fiches": [], "avis": [], "silencieux": [], "sources_ok": 1, "sources_total": 1}
+    nom, corps, legende = page.fichier(e)
+    assert nom == "veille-2026-01-01.html" and b"<script" not in corps and b"<nav" not in corps
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
+    vus = []
+    monkeypatch.setattr(notif.urllib.request, "urlopen", lambda r, **k: vus.append(r) or io.BytesIO(b"{}"))
+    assert notif.telegram_fichier(nom, corps, legende) == "envoyé" and corps in vus[0].data

@@ -30,6 +30,26 @@ def telegram(texte: str, en_html: bool = False) -> str:
         return f"ERREUR {type(e).__name__}"
 
 
+def telegram_fichier(nom: str, contenu: bytes, legende: str) -> str:
+    jeton, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
+    if not jeton or not chat:
+        return "non configuré"
+    lim = "veille" + os.urandom(12).hex()
+    corps = b"".join(f'--{lim}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+                     for k, v in (("chat_id", chat), ("caption", legende[:1000])))
+    corps += (f'--{lim}\r\nContent-Disposition: form-data; name="document"; filename="{nom}"\r\n'
+              "Content-Type: text/html\r\n\r\n").encode() + contenu + f"\r\n--{lim}--\r\n".encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{jeton}/sendDocument", corps,
+                                 {"Content-Type": f"multipart/form-data; boundary={lim}"})
+    try:
+        with urllib.request.urlopen(req, timeout=60):
+            return "envoyé"
+    except urllib.error.HTTPError as e:
+        return f"ERREUR HTTP {e.code}"
+    except Exception as e:
+        return f"ERREUR {type(e).__name__}"
+
+
 def donner_chat_id(attente_minutes: float = 0) -> int:
     """Répond à chaque personne qui a écrit au bot avec son propre numéro. Rien n'est affiché
     dans le journal, qui est public."""
