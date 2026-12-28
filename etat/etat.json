@@ -8,11 +8,7 @@
    "jours": 1,
    "dernier_jour": "2026-12-28"
   },
-  "gdelt": {
-   "jours": 1,
-   "dernier_jour": "2026-12-28"
-  },
-  "allafrica": {
+  "indianexpress": {
    "jours": 1,
    "dernier_jour": "2026-12-28"
   }
