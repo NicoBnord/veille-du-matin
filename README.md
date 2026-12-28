@@ -22,8 +22,8 @@ page web, e-mail et Telegram. Lancement chaque jour à 5 h 17 (Paris), second es
    | IA (obligatoire) | `GEMINI_API_KEY`, créée dans Google AI Studio, **sans activer la facturation** |
    | E-mail | `SMTP_HOST`, `SMTP_PORT` (465 ou 587), `SMTP_USER`, `SMTP_PASSWORD`, `EMAIL_TO` |
 
-   Pour le `CHAT_ID` : écris un message à ton bot, puis ouvre
-   `https://api.telegram.org/bot<JETON>/getUpdates` et lis `chat.id`.
+   Pour le `CHAT_ID` : ajoute d'abord le jeton, écris un message à ton bot, puis lance l'action
+   `trouver-chat-id` : le bot te répond avec ton numéro.
    Pour l'e-mail, beaucoup de fournisseurs exigent un « mot de passe d'application ».
 4. Page web : **Settings > Pages > Source : GitHub Actions**, puis, dans **Secrets and variables > Actions > Variables**,
    crée `URL_PAGE` avec `https://TON_COMPTE.github.io/veille-du-matin/`. Sans cette variable, la page n'est pas publiée.

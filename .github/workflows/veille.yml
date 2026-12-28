@@ -12,7 +12,7 @@ on:
       action:
         description: "Que lancer ?"
         type: choice
-        options: [veille, collecter, pays, tester-sources, calibrer, tester-messages]
+        options: [veille, collecter, pays, tester-sources, calibrer, tester-messages, trouver-chat-id]
         default: veille
 
 permissions:
@@ -50,16 +50,19 @@ jobs:
       - name: Message de test
         if: env.ACTION == 'tester-messages'
         run: python -m veille.notif --test
+      - name: Trouver le numéro de discussion
+        if: env.ACTION == 'trouver-chat-id'
+        run: python -m veille.notif --chat-id
       - uses: actions/cache@v6
-        if: env.ACTION != 'tester-messages'
+        if: ${{ !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION) }}
         with:
           path: .cache/modeles
           key: modele-minilm-multilingue-v1
       - name: Installer
-        if: env.ACTION != 'tester-messages'
+        if: ${{ !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION) }}
         run: pip install -r requirements.txt
       - name: Lancer
-        if: env.ACTION != 'tester-messages'
+        if: ${{ !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION) }}
         run: |
           case "$ACTION" in
             planifie) python -m veille veille --si-pas-fait ;;
@@ -77,7 +80,7 @@ jobs:
           path: sortie/
           retention-days: 14
       - name: Enregistrer
-        if: always() && env.ACTION != 'tester-messages'
+        if: always() && !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION)
         run: |
           git config user.name "veille-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -85,19 +88,19 @@ jobs:
           git add etat donnees pays
           git diff --cached --quiet || { git commit -m "Veille du $(TZ=Europe/Paris date +%F)"; git pull --rebase; git push; }
       - name: Préparer la page
-        if: env.ACTION != 'tester-messages' && vars.URL_PAGE != ''
+        if: ${{ !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION) && vars.URL_PAGE != '' }}
         run: python -m veille page
       - uses: actions/upload-pages-artifact@v5
-        if: env.ACTION != 'tester-messages' && vars.URL_PAGE != ''
+        if: ${{ !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION) && vars.URL_PAGE != '' }}
         with:
           path: site/
       - name: Message d'échec
-        if: failure() && env.ACTION != 'tester-messages'
+        if: failure() && !contains(fromJSON('["tester-messages","trouver-chat-id"]'), env.ACTION)
         run: python -m veille.notif
 
   publier:
     needs: veille
-    if: vars.URL_PAGE != '' && inputs.action != 'tester-messages'
+    if: vars.URL_PAGE != '' && inputs.action != 'tester-messages' && inputs.action != 'trouver-chat-id'
     runs-on: ubuntu-latest
     permissions:
       pages: write

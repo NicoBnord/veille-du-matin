@@ -29,6 +29,31 @@ def telegram(texte: str, en_html: bool = False) -> str:
         return f"ERREUR {type(e).__name__}"
 
 
+def donner_chat_id() -> int:
+    """Répond à chaque personne qui a écrit au bot avec son propre numéro. Rien n'est affiché
+    dans le journal, qui est public."""
+    jeton = os.getenv("TELEGRAM_BOT_TOKEN")
+    if not jeton:
+        print("TELEGRAM_BOT_TOKEN absent")
+        return 1
+    try:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{jeton}/getUpdates", timeout=20) as r:
+            maj = json.load(r)["result"]
+    except urllib.error.HTTPError as e:
+        print(f"Telegram refuse : HTTP {e.code} (jeton incorrect ?)")
+        return 1
+    except Exception as e:
+        print(f"Erreur : {type(e).__name__}")
+        return 1
+    chats = {m["message"]["chat"]["id"] for m in maj if m.get("message", {}).get("chat", {}).get("type") == "private"}
+    for c in chats:
+        os.environ["TELEGRAM_CHAT_ID"] = str(c)
+        print("Réponse :", telegram(f"Ton TELEGRAM_CHAT_ID est : {c}"))
+    if not chats:
+        print("Aucun message reçu : écris d'abord à ton bot, puis relance.")
+    return 0 if chats else 1
+
+
 def email(sujet: str, texte: str, corps_html: str = "") -> str:
     hote, util, mdp, dest = (os.getenv(k) for k in ("SMTP_HOST", "SMTP_USER", "SMTP_PASSWORD", "EMAIL_TO"))
     if not all((hote, util, mdp, dest)):
@@ -60,6 +85,8 @@ def envoyer(sujet: str, texte: str) -> bool:
 
 
 if __name__ == "__main__":
+    if "--chat-id" in sys.argv:
+        sys.exit(donner_chat_id())
     test = "--test" in sys.argv
     lien = os.getenv("LIEN_EXECUTION", "")
     if test:

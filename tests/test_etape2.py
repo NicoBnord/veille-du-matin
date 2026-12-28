@@ -183,3 +183,15 @@ def test_telegram_decoupe():
          "sources": [{"lien": "https://x.test/?a=1&b=2"}]}
     m = page.messages_telegram({"date": "2026-01-01", "fiches": [f] * 40, "avis": [], "silencieux": []}, "https://p.test")
     assert len(m) > 1 and all(len(x) <= 4096 for x in m) and sum(x.count("p" * 400) for x in m) == 40
+
+
+def test_chat_id_envoye_mais_jamais_affiche(monkeypatch, capsys):
+    import io
+    maj = {"result": [{"message": {"chat": {"id": 987654, "type": "private"}}}, {"message": {"chat": {"id": -5, "type": "group"}}}]}
+    envoyes = []
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "")
+    monkeypatch.setattr(notif.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(json.dumps(maj).encode()))
+    monkeypatch.setattr(notif, "telegram", lambda t, h=False: envoyes.append(t) or "envoyé")
+    assert notif.donner_chat_id() == 0 and len(envoyes) == 1 and "987654" in envoyes[0]
+    assert "987654" not in capsys.readouterr().out
