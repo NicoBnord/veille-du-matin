@@ -34,7 +34,7 @@ class FausseIA:
             return {"evenements": [{"id": x["id"], "majeur": "Séisme" in x["titre"], "importance": 80,
                                     "theme": "catastrophes", "pays": ["Pérou"]} for x in d]}
         if schema is analyse.S_FUSION:
-            return {"groupes": [], "a_ecarter": []}
+            return {"groupes": [], "notes": []}
         if schema is analyse.S_FICHES:
             return {"fiches": [fiche(x["id"]) for x in d]}
         if schema is analyse.S_VERIF:
@@ -73,7 +73,7 @@ def test_article_voisin_ne_confirme_pas():
 def test_fusion_reclasse():
     class X(FausseIA):
         def demander(self, role, c, d, s):
-            return {"groupes": [["E1", "E2", "E77"]], "a_ecarter": ["E88"]} if s is analyse.S_FUSION else super().demander(role, c, d, s)
+            return {"groupes": [["E1", "E2", "E77"]], "notes": [{"id": "E1", "importance": 80}, {"id": "E88", "importance": 1}]} if s is analyse.S_FUSION else super().demander(role, c, d, s)
     evs = [fiabilite.classer(Evenement(i, f"Séisme {i}", [art(i, titre=f"Séisme {i}")])) for i in "ab"]
     m = analyse.choisir_majeurs(X(), evs, CFG["analyse"], [])
     assert len(m) == 1 and m[0][0].niveau == "confirmé"
@@ -102,7 +102,7 @@ class Rep:
 
 def test_client_gemini(monkeypatch):
     monkeypatch.setattr(mod_ia.time, "sleep", lambda s: None)
-    ok = {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": '{"groupes": [], "a_ecarter": []}'}]}}]}
+    ok = {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": '{"groupes": [], "notes": []}'}]}}]}
     file = [Rep(429, "GenerateRequestsPerDayPerProject"), Rep(503, ""), Rep(200, ok)]
     vus = []
 
@@ -112,7 +112,7 @@ def test_client_gemini(monkeypatch):
     monkeypatch.setattr(mod_ia.requests, "post", post)
     cfg = {**CFG["ia"], "fort": ["m1", "m2"]}
     client = mod_ia.IA("k", cfg)
-    assert client.demander("fort", "", [], analyse.S_FUSION) == {"groupes": [], "a_ecarter": []}
+    assert client.demander("fort", "", [], analyse.S_FUSION) == {"groupes": [], "notes": []}
     assert "m1" in client.epuises and "/m2:" in vus[-1][0] and "responseJsonSchema" in vus[-1][1]
     file[:] = [Rep(200, {"candidates": [{"content": {"parts": [{"text": '{"faux": 1}'}]}}]})]
     with pytest.raises(mod_ia.IAErreur):
@@ -199,9 +199,21 @@ def test_chat_id_envoye_mais_jamais_affiche(monkeypatch, capsys):
 
 def test_modele_surcharge_est_reessaye(monkeypatch):
     monkeypatch.setattr(mod_ia.time, "sleep", lambda s: None)
-    ok = {"candidates": [{"content": {"parts": [{"text": '{"groupes": [], "a_ecarter": []}'}]}}]}
+    ok = {"candidates": [{"content": {"parts": [{"text": '{"groupes": [], "notes": []}'}]}}]}
     file, vus = [Rep(503, "")] * 7 + [Rep(200, ok)], []
     monkeypatch.setattr(mod_ia.requests, "post", lambda url, **k: vus.append(url) or file.pop(0))
     client = mod_ia.IA("k", {**CFG["ia"], "leger": ["m1", "m2"]})
     client.demander("leger", "", [], analyse.S_FUSION)
     assert len(vus) == 8 and not client.epuises and {"/m1:" in v for v in vus} == {True, False}
+
+
+def test_note_comparee_et_medias_etat():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            if s is analyse.S_FUSION:
+                return {"groupes": [], "notes": [{"id": x["id"], "importance": 65} for x in d]}
+            return super().demander(role, c, d, s)
+    evs = [fiabilite.classer(Evenement("t", "Séisme tass", [art("t", "etat", origine="etat:Russie")])),
+           fiabilite.classer(Evenement("a", "Séisme a", [art("a")]))]
+    m = analyse.choisir_majeurs(X(), evs, CFG["analyse"], [])
+    assert [e.titre for e, _ in m] == ["Séisme a"]

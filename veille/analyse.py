@@ -21,7 +21,7 @@ T = {"type": "string"}
 S_TRI = _obj(evenements=_liste(_obj(
     id=T, majeur={"type": "boolean"}, importance={"type": "integer", "minimum": 0, "maximum": 100},
     theme={"type": "string", "enum": THEMES}, pays=_liste(T))))
-S_FUSION = _obj(groupes=_liste(_liste(T)), a_ecarter=_liste(T))
+S_FUSION = _obj(groupes=_liste(_liste(T)), notes=_liste(_obj(id=T, importance={"type": "integer", "minimum": 0, "maximum": 100})))
 S_FICHES = _obj(fiches=_liste(_obj(
     id=T, titre=T, resume=T, pourquoi=T,
     termes=_liste(_obj(anglais=T, francais=T)),
@@ -46,8 +46,10 @@ C_FUSION = """Voici tous les sujets retenus aujourd'hui.
 groupes : réunis les id qui racontent le même événement OU ses suites immédiates (réactions, déclarations, bilans,
 manifestations liées). Exemple : une frappe, sa condamnation par d'autres pays et sa justification à l'ONU forment un
 seul groupe. Deux faits distincts dans un même conflit restent séparés. Mets en premier l'id du fait principal.
-a_ecarter : seulement les id manifestement mineurs à côté des autres (nouvelle locale, opinion, article de fond).
-Garde les sujets des régions peu couvertes. Liste vide si tous méritent leur place."""
+notes : une note d'importance pour CHAQUE id, en les comparant entre eux. Utilise toute l'échelle :
+90 = bouleversement mondial ; 75 = conséquence internationale ; 60 = conséquence nationale forte ; 45 = secondaire ;
+moins de 40 = nouvelle locale, opinion, article de fond, promotion d'un État ou d'une entreprise.
+Une guerre ou une catastrophe meurtrière en Afrique compte autant qu'en Europe."""
 C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles.
 - titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
 - termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
@@ -117,6 +119,9 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
     lignes = [{"id": k, "titre": e.titre, "niveau": e.niveau, "sources": len(e.origines),
                "zones": e.zones, "extrait": e.articles[0].extrait[:200]} for k, e in codes.items()]
     tri = _par_lots(ia, "leger", C_TRI, _lots(lignes, cfg["lot_tri"]), S_TRI, "evenements", erreurs)
+    oublies = [x for x in lignes if x["id"] not in tri]
+    if tri and oublies:
+        tri |= _par_lots(ia, "leger", C_TRI, _lots(oublies, 30), S_TRI, "evenements", erreurs)
     if len(tri) < len(codes):
         erreurs.append(f"{len(codes) - len(tri)} événements n'ont pas pu être triés")
     # Un sujet suivi par 4 sources indépendantes est retenu même si l'IA hésite (sauf note très basse)
@@ -145,10 +150,14 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
                     t["pays"] = list(dict.fromkeys(t["pays"] + t2["pays"]))
                     t["importance"] = max(t["importance"], t2["importance"])
                 fiabilite.classer(e)
-            for k in r["a_ecarter"]:
-                # Un sujet couvert par au moins 3 sources indépendantes n'est jamais écarté ici
-                if k in majeurs and len(majeurs[k][0].origines) < 3 and majeurs[k][1]["importance"] < 70:
-                    print("Écarté à la comparaison :", majeurs.pop(k)[0].titre[:110])
+            notes = {n["id"]: n["importance"] for n in r["notes"]}
+            for k in list(majeurs):
+                e, t = majeurs[k]
+                t["importance"] = notes.get(k, t["importance"])
+                propagande = bool(e.origines) and all(o.startswith("etat:") for o in e.origines)
+                seuil = 40 if len(e.origines) >= 4 else cfg["importance_min_etat"] if propagande else cfg["importance_min"]
+                if t["importance"] < seuil:
+                    print(f"Écarté à la comparaison ({t['importance']}) : {majeurs.pop(k)[0].titre[:110]}")
             print(f"Après fusion : {len(majeurs)} sujets")
         except (IAErreur, IAIndisponible) as x:
             erreurs.append(f"fusion des doublons ignorée : {x}")
@@ -198,7 +207,7 @@ def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
                     r["niveau"] = "probable"
                     r["raison"] = c.raison if c and c.niveau == "probable" else "aucun article ne confirme clairement le fait"
                 else:
-                    r["raison"] = c.raison
+                    r["raison"] = c.raison if "annonce" in c.raison else "au moins " + c.raison
             contre = [idx[a] for a in f.pop("dementi_par") if a in idx and idx[a].type not in ("inconnu", "reseau", "etat")]
             if contre:
                 r["niveau"], r["raison"] = "démenti", "réfuté par " + ", ".join(sorted({a.source_nom for a in contre}))

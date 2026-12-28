@@ -46,7 +46,8 @@ ia:
 analyse:
   max_candidats: 600
   importance_min: 60
-  lot_tri: 90
+  importance_min_etat: 75     # sujet connu seulement par des médias d'État
+  lot_tri: 60
   lot_fiches: 5
   articles_par_fiche: 10
 
