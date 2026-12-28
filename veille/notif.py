@@ -5,6 +5,7 @@ import os
 import smtplib
 import ssl
 import sys
+import time
 import urllib.error
 import urllib.request
 from email.message import EmailMessage
@@ -29,23 +30,32 @@ def telegram(texte: str, en_html: bool = False) -> str:
         return f"ERREUR {type(e).__name__}"
 
 
-def donner_chat_id() -> int:
+def donner_chat_id(attente_minutes: float = 0) -> int:
     """Répond à chaque personne qui a écrit au bot avec son propre numéro. Rien n'est affiché
     dans le journal, qui est public."""
     jeton = os.getenv("TELEGRAM_BOT_TOKEN")
     if not jeton:
         print("TELEGRAM_BOT_TOKEN absent")
         return 1
+    base, fin, chats = f"https://api.telegram.org/bot{jeton}/", time.monotonic() + attente_minutes * 60, set()
     try:
-        with urllib.request.urlopen(f"https://api.telegram.org/bot{jeton}/getUpdates", timeout=20) as r:
-            maj = json.load(r)["result"]
+        if attente_minutes:
+            with urllib.request.urlopen(base + "getMe", timeout=20) as r:
+                print(f"En attente d'un message pour @{json.load(r)['result']['username']}", flush=True)
+        while True:
+            with urllib.request.urlopen(base + "getUpdates?timeout=25", timeout=40) as r:
+                maj = json.load(r)["result"]
+            chats = {m["message"]["chat"]["id"] for m in maj
+                     if m.get("message", {}).get("chat", {}).get("type") == "private"}
+            if chats or time.monotonic() >= fin:
+                break
+            time.sleep(2)
     except urllib.error.HTTPError as e:
         print(f"Telegram refuse : HTTP {e.code} (jeton incorrect ?)")
         return 1
     except Exception as e:
         print(f"Erreur : {type(e).__name__}")
         return 1
-    chats = {m["message"]["chat"]["id"] for m in maj if m.get("message", {}).get("chat", {}).get("type") == "private"}
     for c in chats:
         os.environ["TELEGRAM_CHAT_ID"] = str(c)
         print("Réponse :", telegram(f"Ton TELEGRAM_CHAT_ID est : {c}"))
@@ -86,7 +96,7 @@ def envoyer(sujet: str, texte: str) -> bool:
 
 if __name__ == "__main__":
     if "--chat-id" in sys.argv:
-        sys.exit(donner_chat_id())
+        sys.exit(donner_chat_id(30))
     test = "--test" in sys.argv
     lien = os.getenv("LIEN_EXECUTION", "")
     if test:
