@@ -123,6 +123,9 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
     majeurs = {k: (codes[k], t) for k, t in tri.items()
                if (t["majeur"] and t["importance"] >= cfg["importance_min"])
                or (len(codes[k].origines) >= 4 and t["importance"] >= 40)}
+    for k, e in codes.items():                 # non trié mais très couvert : on ne le perd pas
+        if tri and k not in tri and len(e.origines) >= 3:
+            majeurs[k] = (e, {"importance": 60, "theme": "autre", "pays": []})
     print(f"Tri : {len(codes)} candidats, {len(majeurs)} retenus")
 
     if len(majeurs) > 1:

@@ -40,14 +40,14 @@ ia:
   leger: [gemini-3.5-flash-lite, gemini-3.1-flash-lite]
   pause_secondes: 13          # 5 demandes par minute au plus
   max_appels: 90              # garde-fou par exécution
-  delai_secondes: 150
-  duree_max_minutes: 35       # au-delà, la veille part avec ce qui est prêt
+  delai_secondes: 120
+  duree_max_minutes: 45       # au-delà, la veille part avec ce qui est prêt
 
 analyse:
   max_candidats: 600
   importance_min: 60
-  lot_tri: 40
-  lot_fiches: 4
+  lot_tri: 90
+  lot_fiches: 5
   articles_par_fiche: 10
 
 suivi:

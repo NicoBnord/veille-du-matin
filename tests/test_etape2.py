@@ -195,3 +195,13 @@ def test_chat_id_envoye_mais_jamais_affiche(monkeypatch, capsys):
     monkeypatch.setattr(notif, "telegram", lambda t, h=False: envoyes.append(t) or "envoyé")
     assert notif.donner_chat_id() == 0 and len(envoyes) == 1 and "987654" in envoyes[0]
     assert "987654" not in capsys.readouterr().out
+
+
+def test_modele_surcharge_est_reessaye(monkeypatch):
+    monkeypatch.setattr(mod_ia.time, "sleep", lambda s: None)
+    ok = {"candidates": [{"content": {"parts": [{"text": '{"groupes": [], "a_ecarter": []}'}]}}]}
+    file, vus = [Rep(503, "")] * 7 + [Rep(200, ok)], []
+    monkeypatch.setattr(mod_ia.requests, "post", lambda url, **k: vus.append(url) or file.pop(0))
+    client = mod_ia.IA("k", {**CFG["ia"], "leger": ["m1", "m2"]})
+    client.demander("leger", "", [], analyse.S_FUSION)
+    assert len(vus) == 8 and not client.epuises and {"/m1:" in v for v in vus} == {True, False}

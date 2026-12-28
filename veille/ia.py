@@ -31,18 +31,25 @@ class IAIndisponible(Exception):
 class IA:
     def __init__(self, cle: str, cfg: dict):
         self.cle, self.cfg = cle, cfg
-        self.epuises: dict[str, str] = {}
+        self.epuises: dict[str, str] = {}      # inutilisables aujourd'hui
+        self.repos: dict[str, float] = {}      # surchargés : à réessayer plus tard
+        self.echecs: dict[str, int] = {}
         self.appels, self.dernier, self.debut = 0, 0.0, time.monotonic()
 
     def demander(self, role: str, consigne: str, donnees, schema: dict):
         if not self.cle:
             raise IAIndisponible("GEMINI_API_KEY absente")
-        for modele in self.cfg[role]:
-            if modele in self.epuises:
-                continue
+        while dispo := [m for m in self.cfg[role] if m not in self.epuises]:
+            # Le premier modèle prêt ; sinon celui dont la pause finit le plus tôt
+            prets = [m for m in dispo if self.repos.get(m, 0) <= time.monotonic()]
+            modele = prets[0] if prets else min(dispo, key=lambda m: self.repos[m])
+            if not prets:
+                time.sleep(max(0, self.repos[modele] - time.monotonic()))
+                self.repos.pop(modele)
             brut = self._appeler(modele, consigne, donnees, schema)
             if brut is None:
                 continue
+            self.echecs.pop(modele, None)
             try:
                 res = json.loads(brut)
                 jsonschema.validate(res, schema)
@@ -58,10 +65,14 @@ class IA:
                     {"text": "DONNÉES (JSON) :\n" + json.dumps(donnees, ensure_ascii=False)}]}],
                 "generationConfig": fmt}
 
+    def _reposer(self, modele: str) -> None:
+        """Modèle surchargé : 30 s de pause, puis 60, 120 et 240 au plus."""
+        n = self.echecs[modele] = self.echecs.get(modele, 0) + 1
+        self.repos[modele] = time.monotonic() + min(30 * 2 ** (n - 1), 240)
+
     def _appeler(self, modele, consigne, donnees, schema) -> str | None:
-        """Texte JSON, ou None si ce modèle n'est plus utilisable."""
-        pannes = 0
-        for essai in range(5):
+        """Texte JSON, ou None s'il faut changer de modèle."""
+        for _ in range(3):
             if time.monotonic() - self.debut > self.cfg["duree_max_minutes"] * 60:
                 raise IAIndisponible(f"durée maximale de {self.cfg['duree_max_minutes']} minutes atteinte")
             if self.appels >= self.cfg["max_appels"]:
@@ -74,11 +85,8 @@ class IA:
                                   json=self._corps(consigne, donnees, schema))
             except requests.RequestException as e:
                 print(f"IA {self.appels} {modele} : {type(e).__name__} après {time.monotonic() - self.dernier:.0f} s", flush=True)
-                pannes += 1
-                if pannes >= 2:                # modèle surchargé : on passe au suivant
-                    self.epuises[modele] = type(e).__name__
-                    return None
-                continue
+                self._reposer(modele)
+                return None
             print(f"IA {self.appels} {modele} : HTTP {r.status_code} en {time.monotonic() - self.dernier:.0f} s"
                   + ("" if r.status_code == 200 else f", {_motif(r)[:160]}"), flush=True)
             if r.status_code == 200:
@@ -96,14 +104,12 @@ class IA:
                 m = re.search(r'"retryDelay":\s*"(\d+)', r.text)
                 time.sleep(min(int(m.group(1)) + 1 if m else 30, 70))
             elif r.status_code >= 500:
-                pannes += 1
-                if pannes >= 3:
-                    break
-                time.sleep(15 * pannes)
+                self._reposer(modele)
+                return None
             elif r.status_code == 400 and "API key" not in r.text:
                 raise IAErreur(f"demande refusée : {_motif(r)}")
             else:
                 self.epuises[modele] = f"HTTP {r.status_code}, {_motif(r)}"
                 return None
-        self.epuises[modele] = "trop d'erreurs passagères"
+        self._reposer(modele)
         return None

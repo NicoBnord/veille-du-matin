@@ -39,7 +39,7 @@ env:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
         with:
