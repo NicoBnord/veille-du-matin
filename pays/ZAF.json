@@ -1,0 +1,86 @@
+{
+ "code": "ZAF",
+ "nom": "Afrique du Sud",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "L'Afrique du Sud fait face à un besoin croissant en eau pour soutenir sa croissance économique.",
+    "source": 2
+   }
+  ],
+  "dependances": [],
+  "allies": [
+   {
+    "fait": "L'Afrique du Sud est membre des Nations Unies, de l'Union africaine et du Commonwealth.",
+    "source": 1
+   }
+  ],
+  "rivaux": [],
+  "priorites": [
+   {
+    "fait": "L'objectif principal de la politique étrangère est de développer de bonnes relations avec tous les pays.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "Le chômage persistant et élevé est considéré comme un problème économique majeur.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [],
+  "reactions_passees": [
+   {
+    "fait": "L'Afrique du Sud a envoyé des troupes aux côtés des Alliés pendant les deux guerres mondiales.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": -13.6384433448102,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=ZAF"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 17.5936481663207,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=ZAF"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 7.25638037922258,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=ZAF"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 57.6005256746224,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=ZAF"
+  },
+  {
+   "nom": "Population",
+   "valeur": 64747319,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ZAF"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of South Africa",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_South_Africa&oldid=1392851389"
+  },
+  {
+   "titre": "Economy of South Africa",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_South_Africa&oldid=1393638286"
+  },
+  {
+   "titre": "Politics of South Africa",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_South_Africa&oldid=1376102526"
+  }
+ ]
+}

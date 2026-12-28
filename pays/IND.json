@@ -1,0 +1,103 @@
+{
+ "code": "IND",
+ "nom": "Inde",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "L'Inde importe une partie de son pétrole brut pour répondre à ses besoins énergétiques.",
+    "source": 1
+   },
+   {
+    "fait": "L'Inde importe du gaz naturel liquéfié pour sa consommation énergétique.",
+    "source": 1
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "L'Inde dépend de la Russie pour une part importante de ses équipements militaires.",
+    "source": 1
+   }
+  ],
+  "allies": [
+   {
+    "fait": "La Russie est l'un des principaux partenaires stratégiques de l'Inde.",
+    "source": 1
+   },
+   {
+    "fait": "Les États-Unis sont un partenaire stratégique important pour l'Inde.",
+    "source": 1
+   }
+  ],
+  "rivaux": [],
+  "priorites": [
+   {
+    "fait": "L'Inde cherche à renforcer ses relations économiques et stratégiques en Asie du Sud-Est via sa politique.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "L'économie indienne supporte une charge de conformité réglementaire et administrative lourde.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [],
+  "reactions_passees": [
+   {
+    "fait": "L'Inde a signé un traité d'amitié et de coopération avec l'Union soviétique en août 1971.",
+    "source": 1
+   },
+   {
+    "fait": "L'Inde a mené des essais nucléaires en 1998, entraînant des sanctions internationales.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": 36.0305276064275,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=IND"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 28.0434367795676,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=IND"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 4.9878229802545,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=IND"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 46.6671285681861,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=IND"
+  },
+  {
+   "nom": "Population",
+   "valeur": 1463865525,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IND"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of India",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_India&oldid=1393636304"
+  },
+  {
+   "titre": "Economy of India",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_India&oldid=1393681111"
+  },
+  {
+   "titre": "Politics of India",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_India&oldid=1393502409"
+  }
+ ]
+}

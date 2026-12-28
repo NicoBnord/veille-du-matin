@@ -1,0 +1,96 @@
+{
+ "code": "UKR",
+ "nom": "Ukraine",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "Le pays a un besoin crucial de financement extérieur massif pour faire face au coût de la guerre.",
+    "source": 2
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "L'économie ukrainienne dépend fortement des donateurs extérieurs comme les États-Unis, le FMI et l'Union européenne.",
+    "source": 2
+   }
+  ],
+  "allies": [
+   {
+    "fait": "De nombreux pays ont signé des accords de sécurité bilatéraux à long terme avec l'Ukraine.",
+    "source": 1
+   }
+  ],
+  "rivaux": [
+   {
+    "fait": "La Russie a mené une invasion militaire en 2022 et occupe des parties du territoire ukrainien.",
+    "source": 2
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "L'intégration euro-atlantique et l'adhésion à l'Union européenne et à l'OTAN constituent des objectifs fondamentaux de politique étrangère.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "La loi interdit les modifications de la Constitution, les élections, les référendum et les grèves sous le régime de la loi martiale.",
+    "source": 3
+   }
+  ],
+  "lignes_rouges": [],
+  "reactions_passees": [
+   {
+    "fait": "L'Ukraine a rompu ses relations diplomatiques avec la Russie en réponse à l'invasion militaire de 2022.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": 23.225570001602,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=UKR"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 12.5781788325658,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=UKR"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 10.4875078767575,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=UKR"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 77.1802739924807,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=UKR"
+  },
+  {
+   "nom": "Population",
+   "valeur": 38980376,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=UKR"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of Ukraine",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Ukraine&oldid=1390535118"
+  },
+  {
+   "titre": "Economy of Ukraine",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Ukraine&oldid=1392534948"
+  },
+  {
+   "titre": "Politics of Ukraine",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Ukraine&oldid=1378204956"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "code": "ISR",
+ "nom": "Israël",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "Israel historically relied on external imports for meeting most of its energy needs.",
+    "source": 2
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "Israel has a close foreign trade relationship with the United States spanning both aid and bilateral investment.",
+    "source": 2
+   }
+  ],
+  "allies": [
+   {
+    "fait": "Israel's close friendship with the United States has been a linchpin of its foreign policy.",
+    "source": 1
+   }
+  ],
+  "rivaux": [
+   {
+    "fait": "Israel's foreign relations are influenced by the conflict with Iran particularly over its nuclear program.",
+    "source": 1
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "Israel's foreign policy goals include overcoming diplomatic isolation and achieving recognition and friendly relations.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "Israeli public finances are sensitive to regional armed conflict due to deficit spending related to its large defense budget.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [],
+  "reactions_passees": [
+   {
+    "fait": "In September 2011, Turkey downgraded ties with Israel to second secretary level and suspended military co-operation.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": 4.7393341765766,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=ISR"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 8.2936369287629,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=ISR"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 11.3037083549054,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=ISR"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 53.6987905905387,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=ISR"
+  },
+  {
+   "nom": "Population",
+   "valeur": 10122800,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=ISR"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of Israel",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Israel&oldid=1390782301"
+  },
+  {
+   "titre": "Economy of Israel",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Israel&oldid=1392684475"
+  },
+  {
+   "titre": "Politics of Israel",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Israel&oldid=1393231975"
+  }
+ ]
+}

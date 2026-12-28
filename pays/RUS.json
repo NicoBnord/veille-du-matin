@@ -1,0 +1,96 @@
+{
+ "code": "RUS",
+ "nom": "Russie",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "L'economie de la Russie depend en grande partie des revenus des exportations de combustibles fossiles.",
+    "source": 1
+   }
+  ],
+  "dependances": [],
+  "allies": [
+   {
+    "fait": "La Russie maintient des relations amicales et des alliances clefs avec des pays comme la Biélorussie et la Chine.",
+    "source": 1
+   }
+  ],
+  "rivaux": [
+   {
+    "fait": "Les relations avec les États-Unis et le monde occidental se sont nettement détériorées en raison de la situation en Ukraine.",
+    "source": 1
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "La Russie cherche à créer un partenariat eurasiatique et à établir un monde multipolaire.",
+    "source": 1
+   }
+  ],
+  "contraintes": [
+   {
+    "fait": "La Russie fait face à des sanctions économiques substantielles imposées par les nations occidentales depuis 2022.",
+    "source": 1
+   }
+  ],
+  "lignes_rouges": [
+   {
+    "fait": "La Russie s'oppose à l'expansion de l'OTAN vers l'Europe de l'Est.",
+    "source": 1
+   }
+  ],
+  "reactions_passees": [
+   {
+    "fait": "En février 2022, la Russie a envahi l'Ukraine après des années de tensions croissantes.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": -70.7306703064017,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=RUS"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 0.775995923832277,
+   "annee": "2021",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=RUS"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 10.8585376848486,
+   "annee": "2021",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=RUS"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 33.7100508676169,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=RUS"
+  },
+  {
+   "nom": "Population",
+   "valeur": 143513328,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=RUS"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of Russia",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Russia&oldid=1390368981"
+  },
+  {
+   "titre": "Economy of Russia",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Russia&oldid=1392583702"
+  },
+  {
+   "titre": "Politics of Russia",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Russia&oldid=1389193836"
+  }
+ ]
+}

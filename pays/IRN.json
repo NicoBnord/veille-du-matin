@@ -1,0 +1,99 @@
+{
+ "code": "IRN",
+ "nom": "Iran",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "L'economie iranienne depend fortement d'un secteur petrolier et gazier subventionne et de ressources naturelles.",
+    "source": 2
+   }
+  ],
+  "dependances": [
+   {
+    "fait": "L'Iran importe une grande partie de sa nourriture depuis la fin des annees 1990.",
+    "source": 2
+   }
+  ],
+  "allies": [
+   {
+    "fait": "La Chine et le Pakistan sont apparus comme des amis de l'Iran apres la guerre.",
+    "source": 1
+   },
+   {
+    "fait": "L'Iran entretient des relations diplomatiques et commerciales regulieres avec la Russie.",
+    "source": 1
+   }
+  ],
+  "rivaux": [
+   {
+    "fait": "Les relations avec les etats du Conseil de cooperation du Golfe sont caracterisees par la rivalite.",
+    "source": 1
+   },
+   {
+    "fait": "Israel a lance des attaques surprise contre des installations militaires et nucleaires iraniennes en juin 2025.",
+    "source": 1
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "La Republique islamique accorde la priorite a ses relations avec les autres etats de la region.",
+    "source": 1
+   }
+  ],
+  "contraintes": [],
+  "lignes_rouges": [],
+  "reactions_passees": [
+   {
+    "fait": "L'Iran a repousse par des tirs de missiles et de drones des villes et sites militaires israeliens.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": -27.7552039134673,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=IRN"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 1.72664523181151,
+   "annee": "2023",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=IRN"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 26.1044425224161,
+   "annee": "2023",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=IRN"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 52.6637572618075,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=IRN"
+  },
+  {
+   "nom": "Population",
+   "valeur": 92417681,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=IRN"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of Iran",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Iran&oldid=1393610055"
+  },
+  {
+   "titre": "Economy of Iran",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Iran&oldid=1392662526"
+  },
+  {
+   "titre": "Politics of Iran",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Iran&oldid=1384845365"
+  }
+ ]
+}

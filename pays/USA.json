@@ -1,0 +1,89 @@
+{
+ "code": "USA",
+ "nom": "États-Unis",
+ "date": "2026-12-28",
+ "faits": {
+  "besoins_vitaux": [
+   {
+    "fait": "Le pays est le plus grand producteur mondial de pétrole et de gaz naturel.",
+    "source": 2
+   }
+  ],
+  "dependances": [],
+  "allies": [
+   {
+    "fait": "La Turquie est un allié des États-Unis en raison de son appartenance à l'OTAN.",
+    "source": 1
+   },
+   {
+    "fait": "Israël et l'Égypte reçoivent d'importantes aides étrangères de la part des États-Unis.",
+    "source": 1
+   },
+   {
+    "fait": "Le Qatar héberge trois mille cinq cents soldats américains sur son territoire.",
+    "source": 1
+   }
+  ],
+  "rivaux": [],
+  "priorites": [],
+  "contraintes": [
+   {
+    "fait": "La dette publique a dépassé cent vingt pour cent du PIB en deux mille vingt-quatre.",
+    "source": 2
+   }
+  ],
+  "lignes_rouges": [],
+  "reactions_passees": [
+   {
+    "fait": "Les États-Unis ont renversé le gouvernement de Saddam Hussein lors de l'invasion de l'Irak en deux mille trois.",
+    "source": 1
+   }
+  ]
+ },
+ "chiffres": [
+  {
+   "nom": "Énergie importée, % de la consommation (négatif = exportateur net)",
+   "valeur": -9.78127421443322,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS?locations=USA"
+  },
+  {
+   "nom": "Carburants, % des importations de marchandises",
+   "valeur": 6.17511676840264,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN?locations=USA"
+  },
+  {
+   "nom": "Alimentation, % des importations de marchandises",
+   "valeur": 6.70420188735133,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN?locations=USA"
+  },
+  {
+   "nom": "Commerce extérieur, % du PIB",
+   "valeur": 25.0160172978284,
+   "annee": "2024",
+   "lien": "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS?locations=USA"
+  },
+  {
+   "nom": "Population",
+   "valeur": 341784857,
+   "annee": "2025",
+   "lien": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=USA"
+  }
+ ],
+ "pages": [
+  {
+   "titre": "Foreign relations of the United States",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_the_United_States&oldid=1389481720"
+  },
+  {
+   "titre": "Economy of the United States",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_the_United_States&oldid=1393689203"
+  },
+  {
+   "titre": "Politics of the United States",
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_United_States&oldid=1391667316"
+  }
+ ]
+}
