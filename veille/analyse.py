@@ -21,7 +21,7 @@ T = {"type": "string"}
 S_TRI = _obj(evenements=_liste(_obj(
     id=T, majeur={"type": "boolean"}, importance={"type": "integer", "minimum": 0, "maximum": 100},
     theme={"type": "string", "enum": THEMES}, pays=_liste(T))))
-S_FUSION = _obj(groupes=_liste(_liste(T)))
+S_FUSION = _obj(groupes=_liste(_liste(T)), a_ecarter=_liste(T))
 S_FICHES = _obj(fiches=_liste(_obj(
     id=T, titre=T, resume=T, pourquoi=T,
     termes=_liste(_obj(anglais=T, francais=T)),
@@ -35,17 +35,23 @@ S_FICHES = _obj(fiches=_liste(_obj(
 S_VERIF = _obj(verifications=_liste(_obj(
     id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
 
-C_TRI = """Trie ces événements. « majeur » = touche beaucoup de monde, change une politique, une économie ou un
-rapport de force, ou marque une vraie avancée. Pas de quota : 3 ou 40 selon le jour. Écarte sport, faits divers,
-people, opinions, conseils pratiques et articles de fond sans fait nouveau. « pays » : noms français des pays concernés.
-Réponds pour chaque id, sans en ajouter."""
-C_FUSION = """Regroupe les id qui décrivent exactement le MÊME événement (même fait, même lieu, même moment).
-Un même conflit ou un même thème ne suffit pas. Ne renvoie que les groupes d'au moins deux id. En cas de doute, ne regroupe pas."""
+C_TRI = """Trie ces événements. « majeur » exige un FAIT NOUVEAU des dernières 24 h et une portée large : il touche
+des centaines de milliers de personnes, change une politique, une économie ou un rapport de force entre États, fait de
+nombreuses victimes, ou marque une vraie avancée scientifique. Dans le doute, ce n'est pas majeur. Écarte : sport, faits
+divers, people, opinions, analyses, portraits, bilans de l'année, appels et déclarations sans décision, annonces d'une
+seule entreprise sans effet sur son secteur, nouvelles locales.
+importance : 90 = bouleversement mondial ; 75 = conséquence internationale ; 60 = conséquence nationale forte ;
+sous 60 = pas majeur. « pays » : noms français des pays directement concernés. Réponds pour chaque id, sans en ajouter."""
+C_FUSION = """Voici tous les sujets retenus aujourd'hui.
+groupes : réunis les id qui racontent le même événement OU ses suites immédiates (réactions, déclarations, bilans,
+manifestations liées). Exemple : une frappe, sa condamnation par d'autres pays et sa justification à l'ONU forment un
+seul groupe. Deux faits distincts dans un même conflit restent séparés. Mets en premier l'id du fait principal.
+a_ecarter : id qui, comparés aux autres, ne sont pas majeurs (portée locale, opinion, article de fond, simple annonce)."""
 C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles.
 - titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
 - termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
 - versions : ce que dit chaque camp, avec les id des articles qui le montrent. N'attribue rien à un camp sans article.
-  Un média d'État reflète souvent son gouvernement : dis-le. Un seul récit disponible = une seule version.
+  Si un média d'État parle de son propre pays ou de son adversaire, signale-le ; sinon, n'en dis rien. Un seul récit disponible = une seule version.
 - probable : version la plus probable et la raison. Si rien ne permet de trancher, confiance = « impossible à trancher ».
 - reactions : réactions PROBABLES des pays concernés (hypothèses). « appui » : fait des fiches pays ou des articles sur
   lequel tu t'appuies ; pas de fait, pas de réaction. Jamais de cliché national.
@@ -112,12 +118,14 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
     tri = _par_lots(ia, "leger", C_TRI, _lots(lignes, cfg["lot_tri"]), S_TRI, "evenements", erreurs)
     if len(tri) < len(codes):
         erreurs.append(f"{len(codes) - len(tri)} événements n'ont pas pu être triés")
-    majeurs = {k: (codes[k], t) for k, t in tri.items() if t["majeur"]}
+    majeurs = {k: (codes[k], t) for k, t in tri.items()
+               if t["majeur"] and t["importance"] >= cfg["importance_min"]}
 
     if len(majeurs) > 1:
         try:
-            r = ia.demander("leger", C_FUSION, [
-                {"id": k, "titres": [a.titre for a in e.articles[:4]]} for k, (e, _) in majeurs.items()], S_FUSION)
+            r = ia.demander("fort", C_FUSION, [
+                {"id": k, "sources": len(e.origines), "titres": [a.titre for a in e.articles[:4]],
+                 "extrait": e.articles[0].extrait[:200]} for k, (e, _) in majeurs.items()], S_FUSION)
             for g in r["groupes"]:
                 g = [k for k in dict.fromkeys(g) if k in majeurs]
                 if len(g) < 2:
@@ -130,6 +138,10 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
                     t["pays"] = list(dict.fromkeys(t["pays"] + t2["pays"]))
                     t["importance"] = max(t["importance"], t2["importance"])
                 fiabilite.classer(e)
+            for k in r["a_ecarter"]:
+                # Un sujet couvert par au moins 3 sources indépendantes n'est jamais écarté ici
+                if k in majeurs and len(majeurs[k][0].origines) < 3:
+                    majeurs.pop(k)
         except (IAErreur, IAIndisponible) as x:
             erreurs.append(f"fusion des doublons ignorée : {x}")
     return sorted(majeurs.values(), key=lambda x: -x[1]["importance"])

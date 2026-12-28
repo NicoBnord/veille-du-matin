@@ -45,6 +45,7 @@ ia:
 
 analyse:
   max_candidats: 600
+  importance_min: 60
   lot_tri: 40
   lot_fiches: 4
   articles_par_fiche: 10
