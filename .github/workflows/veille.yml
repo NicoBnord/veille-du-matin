@@ -12,7 +12,7 @@ on:
       action:
         description: "Que lancer ?"
         type: choice
-        options: [veille, collecter, pays, tester-sources, calibrer, tester-messages, trouver-chat-id]
+        options: [veille, tri, collecter, pays, tester-sources, calibrer, tester-messages, trouver-chat-id]
         default: veille
 
 permissions:

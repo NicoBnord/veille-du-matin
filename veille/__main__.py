@@ -1,4 +1,4 @@
-"""Commandes : veille | collecter | pays | page | tester-sources | calibrer"""
+"""Commandes : veille | tri | collecter | pays | page | tester-sources | calibrer"""
 import argparse
 import json
 import os
@@ -119,6 +119,18 @@ def cmd_pays(racine: Path, maximum: int, ia: IA | None = None) -> int:
     return 0
 
 
+def cmd_tri(racine: Path) -> int:
+    """Essai rapide : collecte, tri et fusion, sans fiches ni envoi."""
+    maintenant, reglages, erreurs = datetime.now(timezone.utc), charger("reglages.yaml", racine), []
+    evenements, _, _ = faire_collecte(racine, reglages, lire_etat(racine), maintenant,
+                                      maintenant.astimezone(PARIS).date().isoformat())
+    ia = IA(os.getenv("GEMINI_API_KEY", ""), reglages["ia"])
+    for e, t in analyse.choisir_majeurs(ia, evenements, reglages["analyse"], erreurs):
+        print(f"MAJEUR {t['importance']} | {len(e.origines)} src | {len(e.articles)} art | {e.titre[:120]}")
+    print("\n".join(erreurs))
+    return 0
+
+
 def cmd_veille(racine: Path, si_pas_fait: bool) -> int:
     maintenant = datetime.now(timezone.utc)
     jour = maintenant.astimezone(PARIS).date().isoformat()
@@ -176,6 +188,7 @@ def main(argv=None, racine: Path = RACINE) -> int:
     s.add_parser("collecter")
     s.add_parser("page")
     s.add_parser("pays")
+    s.add_parser("tri")
     c = s.add_parser("veille")
     c.add_argument("--si-pas-fait", action="store_true", help="ne rien faire si la veille du jour est déjà partie")
     a = p.parse_args(argv)
@@ -190,6 +203,8 @@ def main(argv=None, racine: Path = RACINE) -> int:
             return cmd_page(racine)
         if a.cmd == "pays":
             return cmd_pays(racine, 99)
+        if a.cmd == "tri":
+            return cmd_tri(racine)
         if a.cmd == "veille":
             return cmd_veille(racine, a.si_pas_fait)
         maintenant = datetime.now(timezone.utc)

@@ -35,18 +35,19 @@ S_FICHES = _obj(fiches=_liste(_obj(
 S_VERIF = _obj(verifications=_liste(_obj(
     id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
 
-C_TRI = """Trie ces événements. « majeur » exige un FAIT NOUVEAU des dernières 24 h et une portée large : il touche
-des centaines de milliers de personnes, change une politique, une économie ou un rapport de force entre États, fait de
-nombreuses victimes, ou marque une vraie avancée scientifique. Dans le doute, ce n'est pas majeur. Écarte : sport, faits
-divers, people, opinions, analyses, portraits, bilans de l'année, appels et déclarations sans décision, annonces d'une
-seule entreprise sans effet sur son secteur, nouvelles locales.
+C_TRI = """Trie ces événements. « majeur » = un fait nouveau qui compte au-delà de sa ville : conflit, décision d'un État,
+élection, sanction, économie, énergie, catastrophe avec de nombreuses victimes, épidémie, vraie avancée scientifique ou
+technique. Une journée normale compte 15 à 40 événements majeurs dans le monde, toutes régions confondues ; ce n'est pas
+un quota. Pas majeur : sport, faits divers, people, opinions, analyses de fond, portraits, bilans de l'année, simples
+appels ou déclarations, annonce d'une entreprise sans effet sur son secteur.
 importance : 90 = bouleversement mondial ; 75 = conséquence internationale ; 60 = conséquence nationale forte ;
 sous 60 = pas majeur. « pays » : noms français des pays directement concernés. Réponds pour chaque id, sans en ajouter."""
 C_FUSION = """Voici tous les sujets retenus aujourd'hui.
 groupes : réunis les id qui racontent le même événement OU ses suites immédiates (réactions, déclarations, bilans,
 manifestations liées). Exemple : une frappe, sa condamnation par d'autres pays et sa justification à l'ONU forment un
 seul groupe. Deux faits distincts dans un même conflit restent séparés. Mets en premier l'id du fait principal.
-a_ecarter : id qui, comparés aux autres, ne sont pas majeurs (portée locale, opinion, article de fond, simple annonce)."""
+a_ecarter : seulement les id manifestement mineurs à côté des autres (nouvelle locale, opinion, article de fond).
+Garde les sujets des régions peu couvertes. Liste vide si tous méritent leur place."""
 C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles.
 - titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
 - termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
@@ -118,8 +119,11 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
     tri = _par_lots(ia, "leger", C_TRI, _lots(lignes, cfg["lot_tri"]), S_TRI, "evenements", erreurs)
     if len(tri) < len(codes):
         erreurs.append(f"{len(codes) - len(tri)} événements n'ont pas pu être triés")
+    # Un sujet suivi par 4 sources indépendantes est retenu même si l'IA hésite (sauf note très basse)
     majeurs = {k: (codes[k], t) for k, t in tri.items()
-               if t["majeur"] and t["importance"] >= cfg["importance_min"]}
+               if (t["majeur"] and t["importance"] >= cfg["importance_min"])
+               or (len(codes[k].origines) >= 4 and t["importance"] >= 40)}
+    print(f"Tri : {len(codes)} candidats, {len(majeurs)} retenus")
 
     if len(majeurs) > 1:
         try:
@@ -140,8 +144,9 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
                 fiabilite.classer(e)
             for k in r["a_ecarter"]:
                 # Un sujet couvert par au moins 3 sources indépendantes n'est jamais écarté ici
-                if k in majeurs and len(majeurs[k][0].origines) < 3:
-                    majeurs.pop(k)
+                if k in majeurs and len(majeurs[k][0].origines) < 3 and majeurs[k][1]["importance"] < 70:
+                    print("Écarté à la comparaison :", majeurs.pop(k)[0].titre[:110])
+            print(f"Après fusion : {len(majeurs)} sujets")
         except (IAErreur, IAIndisponible) as x:
             erreurs.append(f"fusion des doublons ignorée : {x}")
     return sorted(majeurs.values(), key=lambda x: -x[1]["importance"])
