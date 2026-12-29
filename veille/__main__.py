@@ -139,7 +139,7 @@ def cmd_tri(racine: Path) -> int:
     return 0
 
 
-def cmd_veille(racine: Path, si_pas_fait: bool) -> int:
+def cmd_veille(racine: Path, si_pas_fait: bool, essai: bool = False) -> int:
     maintenant = datetime.now(timezone.utc)
     jour = maintenant.astimezone(PARIS).date().isoformat()
     etat = lire_etat(racine)
@@ -166,6 +166,12 @@ def cmd_veille(racine: Path, si_pas_fait: bool) -> int:
     memoire, silencieux = suivi.comparer(fiches, etat.get("evenements", []), jour, reglages["suivi"]["jours"],
                                          lambda t: regroupement.vectoriser(t, reglages["regroupement"]),
                                          lambda f, a: analyse.rapprocher(ia, f, a))
+    if essai:                                  # rien n'est envoyé ni enregistré
+        for f in fiches:
+            print(f"FICHE {f['importance']} | {f['theme']} | {f['statut']} depuis {f['depuis']} | {f['niveau']} ({f['raison']})"
+                  f" | {f['titre']} | {f['phrase']}")
+        print("SANS NOUVELLES :", " ; ".join(silencieux), "\nAVIS :", " ".join(avis))
+        return 0
     etat["evenements"] = memoire
     edition = {"date": jour, "avis": avis, "fiches": fiches, "silencieux": silencieux,
                "sources_ok": sum(s.ok for s in etats), "sources_total": len(etats)}
@@ -204,6 +210,7 @@ def main(argv=None, racine: Path = RACINE) -> int:
     s.add_parser("pays")
     s.add_parser("tri")
     s.add_parser("renvoyer-fichier")
+    s.add_parser("essai")
     c = s.add_parser("veille")
     c.add_argument("--si-pas-fait", action="store_true", help="ne rien faire si la veille du jour est déjà partie")
     a = p.parse_args(argv)
@@ -222,6 +229,8 @@ def main(argv=None, racine: Path = RACINE) -> int:
             return cmd_renvoyer(racine)
         if a.cmd == "tri":
             return cmd_tri(racine)
+        if a.cmd == "essai":
+            return cmd_veille(racine, False, True)
         if a.cmd == "veille":
             return cmd_veille(racine, a.si_pas_fait)
         maintenant = datetime.now(timezone.utc)

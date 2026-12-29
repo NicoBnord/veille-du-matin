@@ -5,7 +5,7 @@ from datetime import date
 def _par_titres(fiches, recents, vectoriser) -> dict[int, list[int]]:
     if not fiches or not recents:
         return {}
-    v, seuil, _ = vectoriser([f["titre_source"] for f in fiches] + [m["titre_source"] for m in recents])
+    v, seuil, _ = vectoriser([f["titre"] for f in fiches] + [m["titre"] for m in recents])
     sim = v[:len(fiches)] @ v[len(fiches):].T
     couples = sorted(((float(sim[i, j]), i, j) for i in range(len(fiches)) for j in range(len(recents))
                       if sim[i, j] >= seuil), reverse=True)
@@ -32,8 +32,12 @@ def comparer(fiches: list[dict], memoire: list[dict], jour: str, jours_max: int,
             liens = rapprocher(fiches, recents)
         except Exception as e:
             print(f"Suivi par l'IA impossible ({type(e).__name__}), comparaison des titres")
-    if liens is None:
-        liens = _par_titres(fiches, recents, vectoriser)
+    liens = liens or {}
+    # Complément par la ressemblance des titres français, pour ce que l'IA n'a pas relié
+    pris = {j for l in liens.values() for j in l}
+    for i, l in _par_titres(fiches, recents, vectoriser).items():
+        if i not in liens and not pris & set(l):
+            liens[i] = l
     nouvelle = []
     for i, f in enumerate(fiches):
         lies = [recents[j] for j in liens.get(i, [])]

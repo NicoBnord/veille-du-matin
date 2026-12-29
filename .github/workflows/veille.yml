@@ -13,7 +13,7 @@ on:
       action:
         description: "Que lancer ?"
         type: choice
-        options: [veille, renvoyer-fichier, tri, collecter, pays, tester-sources, calibrer, tester-messages, trouver-chat-id]
+        options: [veille, essai, renvoyer-fichier, tri, collecter, pays, tester-sources, calibrer, tester-messages, trouver-chat-id]
         default: veille
 
 permissions:
@@ -87,6 +87,7 @@ jobs:
           git config user.name "veille-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p donnees pays
+          if [ "$ACTION" = essai ]; then git checkout -- etat; fi
           git add etat donnees pays
           git diff --cached --quiet || { git commit -m "Veille du $(TZ=Europe/Paris date +%F)"; git pull --rebase; git push; }
       - name: Préparer la page

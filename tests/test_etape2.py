@@ -269,7 +269,7 @@ def test_hors_sujet_retire_et_fond_ecarte():
     f = _un(_avec(hors_sujet=["M1.A3"]), *[art(i, titre=f"Titre {i}") for i in "abc"])[0]
     assert len(f["sources"]) == 2
     assert _un(_avec(fait_nouveau=False), art("a")) == []
-    assert len(_un(_avec(fait_nouveau=False), art("a"), morts=52)) == 1
+    assert _un(_avec(fait_nouveau=False), art("a"), morts=52) == []           # bilan annuel
 
 
 def test_evenement_meurtrier_garde():
@@ -291,7 +291,7 @@ def test_suivi_par_ia_plusieurs_liens():
 
     class X:
         def demander(self, *a):
-            return {"liens": [{"aujourdhui": "F0", "avant": ["H0", "H1", "H9"]}, {"aujourdhui": "F7", "avant": ["H2"]}]}
-    m, sil = suivi.comparer(f, mem, "2026-01-02", 4, None, lambda a, b: analyse.rapprocher(X(), a, b))
+            return {"liens": [{"avant": h, "aujourdhui": f} for h, f in (("H0", "F0"), ("H1", "F0"), ("H9", "F0"), ("H2", "aucun"))]}
+    m, sil = suivi.comparer(f, mem, "2026-01-02", 4, lambda t: (np.eye(len(t)), .6, ""), lambda a, b: analyse.rapprocher(X(), a, b))
     assert (f[0]["statut"], f[0]["depuis"]) == ("évolution", "2025-12-30") and sil == ["autre"]
     assert {x["suivi"] for x in m} == {"frappe", "autre"}

@@ -33,7 +33,7 @@ S_FICHES = _obj(fiches=_liste(_obj(
     entreprises=_liste(_obj(nom=T, effet={"type": "string", "enum": ["positif", "négatif", "incertain"]}, pourquoi=T)),
     scenarios=_liste(_obj(scenario=T, echeance=T, signal=T)),
     termine={"type": "boolean"}, confirment=_liste(T), dementi_par=_liste(T))))
-S_SUIVI = _obj(liens=_liste(_obj(aujourdhui=T, avant=_liste(T))))
+S_SUIVI = _obj(liens=_liste(_obj(avant=T, aujourdhui=T)))
 S_VERIF = _obj(verifications=_liste(_obj(
     id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
 
@@ -44,7 +44,8 @@ un quota. Pas majeur : sport, faits divers, people, opinions, analyses de fond, 
 appels ou déclarations, annonce d'une entreprise sans effet sur son secteur.
 importance : 90 = bouleversement mondial ; 75 = conséquence internationale ; 60 = conséquence nationale forte ;
 sous 60 = pas majeur. « pays » : noms français des pays directement concernés.
-morts : nombre de morts annoncé dans le titre ou l'extrait pour cet événement précis, 0 si rien n'est dit. Réponds pour chaque id, sans en ajouter."""
+morts : morts causés par un événement unique et récent, selon le titre ou l'extrait. 0 si rien n'est dit, ou si le chiffre est
+un cumul (total d'une guerre, bilan annuel, statistique). Réponds pour chaque id, sans en ajouter."""
 C_FUSION = """Voici tous les sujets retenus aujourd'hui.
 groupes : réunis les id qui racontent le même événement OU ses suites immédiates (réactions, déclarations, bilans,
 manifestations liées). Exemple : une frappe, sa condamnation par d'autres pays et sa justification à l'ONU forment un
@@ -58,7 +59,7 @@ C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles
   plus lourd de conséquences (rupture de relations, riposte, accord, bilan qui monte) doit être dans le titre ou le début du résumé.
 - hors_sujet : id des articles qui parlent d'autre chose. Une page « en direct » ou une revue de presse mêle plusieurs
   sujets : n'en garde que ce qui concerne le titre. Ne mélange jamais deux événements dans une fiche.
-- fait_nouveau : faux si les articles ne sont qu'une analyse, une tribune, un bilan annuel ou une prévision générale.
+- fait_nouveau : faux si les articles ne sont qu'une analyse, une tribune, un bilan annuel, une statistique cumulée, un rapport ou un conseil général, ou une prévision.
 - phrase : LE fait du jour en une phrase de 25 mots au plus, lisible seule.
 - titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
 - termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
@@ -81,7 +82,8 @@ a disparu. Lis aussi tous les titres : si un fait majeur et récent y figure et 
 dans le résumé, c'est un problème. Liste les problèmes. resume_corrige : résumé corrigé, fidèle aux articles (recopie le résumé s'il est bon)."""
 C_SUIVI = """Relie les sujets d'aujourd'hui à ceux des jours précédents quand ils concernent la même affaire en cours :
 même conflit entre les mêmes acteurs, même élection, même loi, même catastrophe. Un sujet d'aujourd'hui peut prolonger
-plusieurs sujets passés. Deux affaires différentes dans un même pays ne sont pas liées. N'écris que les liens certains."""
+plusieurs sujets passés. Deux affaires différentes dans un même pays ne sont pas liées. Donne une ligne pour CHAQUE id de « avant » :
+l'id du sujet d'aujourd'hui qui le prolonge, ou « aucun »."""
 
 
 TITRES_MAX = 45
@@ -176,7 +178,10 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
             notes = {n["id"]: n["importance"] for n in r["notes"]}
             for k in list(majeurs):
                 e, t = majeurs[k]
-                t["importance"] = notes.get(k, t["importance"])
+                # Moyenne des deux avis de l'IA, plus un bonus si beaucoup de sources indépendantes en parlent
+                t["importance"] = round((notes.get(k, t["importance"]) + t["importance"]) / 2
+                                        + min(15, 5 * max(0, len(e.origines) - 1)))
+                t["importance"] = min(100, t["importance"])
                 propagande = bool(e.origines) and all(o.startswith("etat:") for o in e.origines)
                 seuil = 40 if len(e.origines) >= 4 else cfg["importance_min_etat"] if propagande else cfg["importance_min"]
                 if t["morts"] >= cfg["morts_min"]:      # événement très meurtrier : toujours gardé
@@ -295,7 +300,8 @@ def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
     for i, (e, t) in enumerate(majeurs, 1):
         code = f"M{i}"
         f = fiches.get(code)
-        if fiches and len(e.origines) < 4 and (f is None or not f["fait_nouveau"]) and t.get("morts", 0) < cfg["morts_min"]:
+        fond = f is not None and not f["fait_nouveau"]
+        if fiches and len(e.origines) < 4 and (fond or (f is None and t.get("morts", 0) < cfg["morts_min"])):
             print(f"Écarté ({'pas de fait nouveau' if f else 'analyse impossible'}) : {e.titre[:110]}")
             continue
         sortie.append(_composer(e, t, index[code], f, verifs.get(code)))
@@ -309,10 +315,9 @@ def rapprocher(ia: IA, fiches: list[dict], anciens: list[dict]) -> dict[int, lis
         "avant": [{"id": f"H{j}", "titre": m["titre"]} for j, m in enumerate(anciens)]}, S_SUIVI)
     liens, pris = {}, set()
     for x in r["liens"]:
-        if not re.fullmatch(r"F\d+", x["aujourdhui"]) or int(x["aujourdhui"][1:]) >= len(fiches):
-            continue
-        for h in x["avant"]:
-            if re.fullmatch(r"H\d+", h) and int(h[1:]) < len(anciens) and int(h[1:]) not in pris:
-                pris.add(int(h[1:]))
-                liens.setdefault(int(x["aujourdhui"][1:]), []).append(int(h[1:]))
+        f, h = re.fullmatch(r"F(\d+)", x["aujourdhui"]), re.fullmatch(r"H(\d+)", x["avant"])
+        if f and h and int(f[1]) < len(fiches) and int(h[1]) < len(anciens) and int(h[1]) not in pris:
+            pris.add(int(h[1]))
+            liens.setdefault(int(f[1]), []).append(int(h[1]))
+    print(f"Suivi : {len(anciens)} sujets passés, {len(pris)} reliés par l'IA")
     return liens
