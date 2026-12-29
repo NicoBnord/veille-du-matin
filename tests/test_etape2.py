@@ -295,3 +295,9 @@ def test_suivi_par_ia_plusieurs_liens():
     m, sil = suivi.comparer(f, mem, "2026-01-02", 4, lambda t: (np.eye(len(t)), .6, ""), lambda a, b: analyse.rapprocher(X(), a, b))
     assert (f[0]["statut"], f[0]["depuis"]) == ("évolution", "2025-12-30") and sil == ["autre"]
     assert {x["suivi"] for x in m} == {"frappe", "autre"}
+
+
+def test_lien_principal_rapporte_le_fait():
+    v = [{"camp": "A", "recit": "r", "articles": ["M1.A2"]}]
+    f = _un(_avec(versions=v, confirment=["M1.A2"]), *[art(i, titre=f"Titre {i}") for i in "abc"])[0]
+    assert f["sources"][0]["nom"] == "b" and len(f["sources"]) == 3

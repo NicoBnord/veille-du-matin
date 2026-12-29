@@ -234,12 +234,14 @@ def _composer(e: Evenement, t: dict, idx: dict, f: dict | None, v: dict | None) 
     r = {"id": e.id, "titre_source": e.titre, "titre": e.titre, "phrase": "", "niveau": e.niveau, "raison": e.raison,
          "importance": t["importance"], "theme": t["theme"], "pays": t["pays"], "zones": e.zones,
          "analyse": None, "controle": "analyse indisponible", "problemes": [], "nb_articles": len(e.articles)}
-    ecartes = set()
+    ecartes, rang = set(), {}
     if f:
         f = {k: x for k, x in f.items() if k not in ("id", "fait_nouveau")}
         r["titre"], r["phrase"] = _sans_codes(f.pop("titre"), idx), _sans_codes(f.pop("phrase"), idx)
         confirment = [a for a in f.pop("confirment") if a in idx]
         cites = [a for ver in f["versions"] for a in ver["articles"] if a in idx]
+        # Les articles qui confirment ET sont cités passent devant : le premier sert de lien principal
+        rang = {a: (a not in confirment) + (a not in cites) for a in idx}
         ecartes = {a for a in f.pop("hors_sujet") if a in idx} - set(confirment) - set(cites)
         # Une version sans article réel derrière elle est supprimée
         for ver in f["versions"]:
@@ -276,7 +278,7 @@ def _composer(e: Evenement, t: dict, idx: dict, f: dict | None, v: dict | None) 
             r["problemes"].append("Chiffre non retrouvé tel quel dans les extraits : " + ", ".join(absents))
         r["analyse"] = _sans_codes(f, idx)
     r["sources"] = [{"nom": a.source_nom, "type": a.type, "etat": a.etat, "titre": a.titre, "lien": a.lien}
-                    for k, a in idx.items() if k not in ecartes][:15]
+                    for k, a in sorted(idx.items(), key=lambda x: rang.get(x[0], 2)) if k not in ecartes][:15]
     return r
 
 
