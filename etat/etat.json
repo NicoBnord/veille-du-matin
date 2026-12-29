@@ -19,276 +19,148 @@
  },
  "evenements": [
   {
-   "suivi": "8f7073d457",
-   "depuis": "2026-12-28",
+   "suivi": "ba0e9bf42c",
+   "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Frappes américaines sur Cuba",
-   "titre_source": "Frappes américaines sur Cuba: «Le gouvernement cubain est prêt à tout négocier sauf sur sa domination politique»"
+   "titre": "Frappes américaines sur Cuba et rupture des relations diplomatiques",
+   "titre_source": "U.S. launches military strike on Cuba, warns against retaliation"
   },
   {
    "suivi": "6b2934fdf7",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": true,
-   "titre": "Incursion d'un missile russe en Finlande",
-   "titre_source": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie et «présente ses excuses»"
-  },
-  {
-   "suivi": "1eb2a4da9e",
-   "depuis": "2026-12-28",
+   "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Bilan des morts du conflit à Gaza",
+   "titre": "Poutine admet qu'un missile russe a pénétré dans l'espace aérien de la Finlande",
+   "titre_source": "Putin admits responsibility for missile entering Finland, blames ‘technical malfunction’"
+  },
+  {
+   "suivi": "20296f737c",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Le bilan des morts à Gaza atteint 75 000 personnes selon le ministère de la Santé",
    "titre_source": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas"
   },
   {
-   "suivi": "bed0d362b1",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Tensions frontalières et accusations entre le Soudan et l'Éthiopie",
-   "titre_source": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting"
-  },
-  {
-   "suivi": "27e789bef4",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Déclarations de Donald Trump sur Taïwan",
-   "titre_source": "Las palabras de Trump sobre Taiwán provocan rechazo y levantan suspicacias en la isla"
-  },
-  {
-   "suivi": "b6e8b4911c",
+   "suivi": "957ea4de5a",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Loi américaine sur le contrôle des exportations de puces",
-   "titre_source": "US chip bill poised to test China ties, with or without Trump’s signature: analysts"
+   "titre": "Nouvelles attaques de pétroliers et de transporteurs de gaz dans le détroit d'Ormuz",
+   "titre_source": "Another Qatari LNG Carrier Hit in the Strait of Hormuz"
   },
   {
-   "suivi": "45927b58c2",
+   "suivi": "9b31dc8547",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Persistance des combats en Ukraine",
-   "titre_source": "EN DIRECT, guerre en Ukraine : Kiev et Moscou annoncent un échange de 700 prisonniers cette semaine"
+   "titre": "Frappes russes meurtrières en Ukraine et préparation d'un échange de prisonniers",
+   "titre_source": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts"
   },
   {
-   "suivi": "e1d4e5ae83",
+   "suivi": "3c7ecbbeb9",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn.",
-   "titre_source": "The Wall Street Journal analyzed 43 explosions and fires in Europe that officials link to Russia. More than a third happened in the same 90-minute window before dawn."
-  },
-  {
-   "suivi": "0918727ddd",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Tentative de retour avortée de Sheikh Hasina au Bangladesh",
-   "titre_source": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
-  },
-  {
-   "suivi": "8657f2e476",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Rencontre diplomatique entre Poutine et Fico",
-   "titre_source": "Putin 'apologizes' to Finland for Russian missile incursion"
+   "titre": "Critique virulente de Donald Trump contre la Réserve fédérale",
+   "titre_source": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts"
   },
   {
    "suivi": "d6900843c4",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Élection présidentielle en Serbie",
+   "titre": "Victoire de Radomir Saičić au premier tour de la présidentielle serbe",
    "titre_source": "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia."
   },
   {
-   "suivi": "5854852f72",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Reprise des hostilités entre Israël et le Hezbollah",
-   "titre_source": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation"
-  },
-  {
-   "suivi": "1528127f41",
+   "suivi": "63c2acc6c9",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Tensions diplomatiques et militaires entre les États-Unis et l'Iran",
-   "titre_source": "Iran dismisses leaked US talks proposal as spin before ‘another attack’"
-  },
-  {
-   "suivi": "c61f6db2c1",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Rencontre trilatérale Chine-Russie-États-Unis",
-   "titre_source": "China-Russia-US meeting significant for history of international relations — Wang Yi"
-  },
-  {
-   "suivi": "84bd688812",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": true,
-   "titre": "Bilan climatique extrême de l'année 2026",
-   "titre_source": "Davantage que le « super El Niño », le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026"
-  },
-  {
-   "suivi": "39018ef03c",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Saddam Haftar nommé chef de l'ANL",
-   "titre_source": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye"
+   "titre": "Bilan annuel des violences de genre en 2026",
+   "titre_source": "2026 cierra como uno de los peores años en violencia de género de la última década, con 52 mujeres asesinadas"
   },
   {
    "suivi": "0d4f1f04bd",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Mouvements de foule mortels au Nigeria",
+   "titre": "Bousculade mortelle au Stade militaire de Yaoundé",
    "titre_source": "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition"
   },
   {
-   "suivi": "7beeceff18",
+   "suivi": "f2bd40e1fb",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Afghanistan faces deepening humanitarian crisis in 2027",
-   "titre_source": "Afghanistan faces deepening humanitarian crisis in 2027"
+   "titre": "Morts de migrants en tentant de rejoindre l'Espagne en 2026",
+   "titre_source": "5.735 personas perdieron la vida en 2026 intentando llegar a España; 510 eran menores"
   },
   {
-   "suivi": "223cf27e3b",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Consultations pour la formation du gouvernement en Espagne",
-   "titre_source": "Spain’s king begins talks on forming new government after election defeat of Socialists"
-  },
-  {
-   "suivi": "78d74177e1",
+   "suivi": "4dfa1fc05b",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Risques sanitaires à Kinshasa après les inondations",
-   "titre_source": "RDC: après les inondations à Kinshasa, le risque sanitaire s’ajoute au lourd bilan humain"
+   "titre": "Attaque armée dans le nord-ouest du Nigeria",
+   "titre_source": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally"
   },
   {
-   "suivi": "ca7e9db8b3",
+   "suivi": "cd7e53c7a3",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Menace d'interdiction des transferts de fonds vers la Somalie",
-   "titre_source": "Somalis ‘deeply concerned’ by Trump plan to ban money transfers from US"
+   "titre": "Attaques croisées entre les Houthis et l'Arabie saoudite",
+   "titre_source": "Houthi Attack Kills 2, Injures Dozens in Riyadh"
   },
   {
-   "suivi": "607519341b",
+   "suivi": "06feaa489e",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Tempête meurtrière sur la côte est américaine",
-   "titre_source": "Storm kills at least three on US East Coast, strands drivers in heavy snow"
+   "titre": "Alerte de l'OMS sur les risques de la pollution de l'air intérieur",
+   "titre_source": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk"
   },
   {
-   "suivi": "52e5775be2",
+   "suivi": "4ee68949cb",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Risque extrême d'incendies en Australie",
-   "titre_source": "Southern Australia warned of ‘catastrophic’ bushfire risk"
+   "titre": "Violences au Bangladesh et refus d'entrée de Sheikh Hasina",
+   "titre_source": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»"
   },
   {
-   "suivi": "0255ef124b",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": true,
-   "titre": "Retrait du fabricant de puces CXMT de la liste noire du Pentagone",
-   "titre_source": "El Pentágono retira al fabricante chino de chips CXMT de su lista de empresas militares que operan en EEUU"
-  },
-  {
-   "suivi": "b084c8dcef",
+   "suivi": "21b8e0bfd9",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Remaniement politique en Malaisie suite à une tentative de rébellion",
-   "titre_source": "Malaysia’s PM offers ousted deputy Zahid a demoted role after failed revolt"
+   "titre": "Crash d'un avion d'XEJet près d'Owerri au Nigeria",
+   "titre_source": "Nigeria: Owerri Plane Crash - Four Dead, One Survivor As Faan Confirms Xejet Aircraft Accident"
   },
   {
-   "suivi": "afac6e22a7",
+   "suivi": "2d89cd1ef1",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Contestations politiques en Israël contre le gouvernement Eisenkot",
-   "titre_source": "Netanyahu calls for more protests against Israel’s new government"
+   "titre": "Fusillade dans un temple sikh en Californie",
+   "titre_source": "Shooting at California Sikh temple leaves 1 dead, 5 wounded"
   },
   {
-   "suivi": "31945b441f",
+   "suivi": "bed0d362b1",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Recul de l'influence kurde au Moyen-Orient",
-   "titre_source": "Are Kurdish gains unraveling across the Middle East?"
+   "titre": "Tensions frontalières et afflux de réfugiés entre le Soudan et l'Éthiopie",
+   "titre_source": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
   },
   {
-   "suivi": "41c20b6d30",
+   "suivi": "5dfa968fe7",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
-   "titre": "Rivalités accrues au sein de la gouvernance économique mondiale",
-   "titre_source": "Can the G7, Brics and G20 keep the world economy together?"
-  },
-  {
-   "suivi": "a02cc30885",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Mise en cause de la sécurité de l'IA chez OpenAI, Anthropic et Meta",
-   "titre_source": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show"
-  },
-  {
-   "suivi": "111c45b35d",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Hausse record des exportations d'armes allemandes en 2026",
-   "titre_source": "Germany news: Arms exports hit record high in 2026"
-  },
-  {
-   "suivi": "c70d5aab88",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Déploiement de militaires ivoiriens en Haïti",
-   "titre_source": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs"
-  },
-  {
-   "suivi": "0b5f2a0e8b",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Le Japon prépare le lancement de son premier satellite militaire de surveillance spatiale",
-   "titre_source": "Japan to launch first military satellite to detect threats in space"
-  },
-  {
-   "suivi": "a2498eacd7",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Nouvelle action judiciaire de Donald Trump contre Nicolás Maduro",
-   "titre_source": "Trump anuncia nova ação judicial contra Maduro e o acusa de enviar presos venezuelanos aos EUA"
-  },
-  {
-   "suivi": "76127b905d",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Mort d'un général yéménite et raids aériens de la coalition saoudienne à Taïz",
-   "titre_source": "Yemeni army commander leading troops against Houthis killed in Taiz"
+   "titre": "Dernières livraisons de GNL russe vers l'Union européenne avant l'interdiction",
+   "titre_source": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
   },
   {
    "suivi": "b7ce622398",
@@ -297,14 +169,6 @@
    "fini": false,
    "titre": "Condamnations internationales de la frappe américaine sur Cuba",
    "titre_source": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA"
-  },
-  {
-   "suivi": "9b31dc8547",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-28",
-   "fini": false,
-   "titre": "Frappes mutuelles de missiles et drones entre l'Ukraine et la Russie",
-   "titre_source": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
   },
   {
    "suivi": "57d262d0bd",
@@ -321,6 +185,62 @@
    "fini": false,
    "titre": "Accusations contre Megaspeed à Singapour et nouvelle loi américaine sur les puces",
    "titre_source": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
+  },
+  {
+   "suivi": "8f7073d457",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Frappes américaines sur Cuba",
+   "titre_source": "Frappes américaines sur Cuba: «Le gouvernement cubain est prêt à tout négocier sauf sur sa domination politique»"
+  },
+  {
+   "suivi": "1eb2a4da9e",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Bilan des morts du conflit à Gaza",
+   "titre_source": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas"
+  },
+  {
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Déclarations de Donald Trump sur Taïwan",
+   "titre_source": "Las palabras de Trump sobre Taiwán provocan rechazo y levantan suspicacias en la isla"
+  },
+  {
+   "suivi": "0918727ddd",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Tentative de retour avortée de Sheikh Hasina au Bangladesh",
+   "titre_source": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
+  },
+  {
+   "suivi": "5854852f72",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Reprise des hostilités entre Israël et le Hezbollah",
+   "titre_source": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation"
+  },
+  {
+   "suivi": "c61f6db2c1",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Rencontre trilatérale Chine-Russie-États-Unis",
+   "titre_source": "China-Russia-US meeting significant for history of international relations — Wang Yi"
+  },
+  {
+   "suivi": "223cf27e3b",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Consultations pour la formation du gouvernement en Espagne",
+   "titre_source": "Spain’s king begins talks on forming new government after election defeat of Socialists"
   }
  ],
  "dernier_envoi": "2026-12-29"
