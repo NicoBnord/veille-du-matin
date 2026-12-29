@@ -20,7 +20,7 @@
  "evenements": [
   {
    "suivi": "ba0e9bf42c",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Frappes américaines sur Cuba et rupture des relations diplomatiques",
@@ -28,7 +28,7 @@
   },
   {
    "suivi": "6b2934fdf7",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Poutine admet qu'un missile russe a pénétré dans l'espace aérien de la Finlande",
@@ -36,7 +36,7 @@
   },
   {
    "suivi": "20296f737c",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Le bilan des morts à Gaza atteint 75 000 personnes selon le ministère de la Santé",
@@ -52,7 +52,7 @@
   },
   {
    "suivi": "9b31dc8547",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Frappes russes meurtrières en Ukraine et préparation d'un échange de prisonniers",
@@ -68,7 +68,7 @@
   },
   {
    "suivi": "d6900843c4",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Victoire de Radomir Saičić au premier tour de la présidentielle serbe",
@@ -124,7 +124,7 @@
   },
   {
    "suivi": "4ee68949cb",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Violences au Bangladesh et refus d'entrée de Sheikh Hasina",
@@ -148,7 +148,7 @@
   },
   {
    "suivi": "bed0d362b1",
-   "depuis": "2026-12-29",
+   "depuis": "2026-12-28",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Tensions frontalières et afflux de réfugiés entre le Soudan et l'Éthiopie",
@@ -163,28 +163,12 @@
    "titre_source": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
   },
   {
-   "suivi": "b7ce622398",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-28",
-   "fini": false,
-   "titre": "Condamnations internationales de la frappe américaine sur Cuba",
-   "titre_source": "Rússia chama ataque a Cuba de pretexto para derrubar regime, e China condena ofensiva dos EUA"
-  },
-  {
    "suivi": "57d262d0bd",
    "depuis": "2026-12-28",
    "vu": "2026-12-28",
    "fini": false,
    "titre": "Attaque meurtrière contre l'armée tchadienne et médiation algérienne",
    "titre_source": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad"
-  },
-  {
-   "suivi": "db26aef084",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-28",
-   "fini": false,
-   "titre": "Accusations contre Megaspeed à Singapour et nouvelle loi américaine sur les puces",
-   "titre_source": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
   },
   {
    "suivi": "8f7073d457",
@@ -241,6 +225,38 @@
    "fini": false,
    "titre": "Consultations pour la formation du gouvernement en Espagne",
    "titre_source": "Spain’s king begins talks on forming new government after election defeat of Socialists"
+  },
+  {
+   "suivi": "b6e8b4911c",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Loi américaine sur le contrôle des exportations de puces",
+   "titre_source": "US chip bill poised to test China ties, with or without Trump’s signature: analysts"
+  },
+  {
+   "suivi": "1528127f41",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Tensions diplomatiques et militaires entre les États-Unis et l'Iran",
+   "titre_source": "Iran dismisses leaked US talks proposal as spin before ‘another attack’"
+  },
+  {
+   "suivi": "39018ef03c",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Saddam Haftar nommé chef de l'ANL",
+   "titre_source": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye"
+  },
+  {
+   "suivi": "c70d5aab88",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-29",
+   "fini": false,
+   "titre": "Déploiement de militaires ivoiriens en Haïti",
+   "titre_source": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs"
   }
  ],
  "dernier_envoi": "2026-12-29"
