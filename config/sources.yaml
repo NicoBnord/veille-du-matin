@@ -33,6 +33,20 @@ sources:
   - {id: onu, nom: ONU Info, url: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", type: institution, zone: Monde, langue: en, verif: "2026-12-28", ajout: true, age_max_jours: 7}
   - {id: fed, nom: Réserve fédérale, url: "https://www.federalreserve.gov/feeds/press_all.xml", type: institution, zone: États-Unis, langue: en, preuve_directe: true, age_max_jours: 30, verif: "2026-12-28", ajout: true}
 
+  # ---------- Énergie, marchés, maritime, matières premières, santé, cyber (ajout du 29/12) ----------
+  - {id: oilprice, nom: OilPrice, url: "https://oilprice.com/rss/main", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true}
+  - {id: rigzone, nom: Rigzone, url: "https://www.rigzone.com/news/rss/rigzone_latest.aspx", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 5}
+  - {id: gcaptain, nom: gCaptain, url: "https://gcaptain.com/feed/", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true}
+  - {id: cnbc, nom: CNBC, url: "https://www.cnbc.com/id/100003114/device/rss/rss.html", type: prive, zone: États-Unis, langue: en, verif: a_tester, ajout: true}
+  - {id: ftenergie, nom: Financial Times, url: "https://www.ft.com/energy?format=rss", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 7}
+  - {id: eia, nom: EIA, url: "https://www.eia.gov/rss/todayinenergy.xml", type: institution, zone: États-Unis, langue: en, verif: a_tester, ajout: true, age_max_jours: 20}
+  - {id: fao, nom: FAO, url: "https://www.fao.org/feeds/fao-newsroom-rss", type: institution, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 30}
+  - {id: mining, nom: Mining.com, url: "https://www.mining.com/feed/", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 5}
+  - {id: cidrap, nom: CIDRAP, url: "https://www.cidrap.umn.edu/news/88/rss", type: institution, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 14}
+  - {id: bleeping, nom: BleepingComputer, url: "https://www.bleepingcomputer.com/feed/", type: prive, zone: Monde, langue: en, verif: a_tester, ajout: true, age_max_jours: 5}
+  - {id: euronews, nom: Euronews, url: "https://www.euronews.com/rss?format=xml", type: prive, zone: France et UE, langue: en, verif: a_tester, ajout: true}
+  - {id: cbs, nom: CBS News, url: "https://www.cbsnews.com/latest/rss/main", type: prive, zone: États-Unis, langue: en, verif: a_tester, ajout: true}
+
   # ---------- Écartés, avec la raison ----------
   - {id: reuters, nom: Reuters, type: prive, statut: ecarte, raison: "Flux RSS publics fermés en 2020 ; ses dépêches sont repérées via les médias qui les reprennent"}
   - {id: ap, nom: AP, type: prive, statut: ecarte, raison: "Pas de flux officiel gratuit trouvé"}

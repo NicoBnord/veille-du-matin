@@ -1,11 +1,12 @@
 name: Veille du matin
 on:
   schedule:
-    # Minutes décalées : GitHub est surchargé au début de chaque heure.
-    - cron: "17 5 * * *"
+    # GitHub peut démarrer avec près de 2 h de retard : trois départs, le premier qui réussit suffit.
+    - cron: "41 3 * * *"
       timezone: "Europe/Paris"
-    # Filet de sécurité : ne fait rien si la première a réussi.
-    - cron: "37 6 * * *"
+    - cron: "37 4 * * *"
+      timezone: "Europe/Paris"
+    - cron: "33 5 * * *"
       timezone: "Europe/Paris"
   workflow_dispatch:
     inputs:

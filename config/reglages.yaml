@@ -49,7 +49,8 @@ analyse:
   importance_min_etat: 75     # sujet connu seulement par des médias d'État
   lot_tri: 60
   lot_fiches: 5
-  articles_par_fiche: 10
+  articles_par_fiche: 12       # avec extrait ; jusqu'à 45 titres en plus
+  morts_min: 15                # un événement aussi meurtrier est toujours gardé
 
 suivi:
   jours: 4                    # au-delà, un sujet revenu est considéré comme nouveau

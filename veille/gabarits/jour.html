@@ -12,11 +12,13 @@
 </nav>{% endif %}
 </header>
 <main>
-{% if e.avis %}<div class="avis">{% for a in e.avis %}<p>{{ a }}</p>{% endfor %}</div>{% endif %}
-{% for f in e.fiches %}{% set a = f.analyse %}
-<article data-theme="{{ f.theme }}" data-statut="{{ f.statut }}">
+{% set une, themes = ranger(e.fiches) %}
+{% if une %}<section class="une"><h2>L’essentiel</h2><ol>{% for f in une %}<li><a href="#f{{ f.id }}">{{ f.titre }}</a>. {{ accroche(f) }}</li>{% endfor %}</ol></section>{% endif %}
+{% for nom, fiches in [("À la une", une)] + themes %}{% if fiches %}<section class="groupe"><h2 class="theme">{{ nom|capitalize }}</h2>
+{% for f in fiches %}{% set a = f.analyse %}
+<article id="f{{ f.id }}" data-theme="{{ f.theme }}" data-statut="{{ f.statut }}">
 <div class="meta"><span class="{{ f.niveau.split()|last }}">{{ f.niveau|capitalize }}</span><span>{{ f.statut|capitalize }}{% if f.depuis != e.date %}, suivi depuis le {{ f.depuis|date_fr }}{% endif %}</span><span>{{ f.theme|capitalize }}</span></div>
-<h2>{{ f.titre }}</h2>
+<h3 class="sujet">{{ f.titre }}</h3>
 {% if a %}
 <p>{{ a.resume }}</p>
 <p><strong>Pourquoi c’est important.</strong> {{ a.pourquoi }}</p>
@@ -30,13 +32,15 @@
 {% if a.termes %}<h3>Termes anglais</h3><ul>{% for t in a.termes %}<li><span lang="en">{{ t.anglais }}</span> : {{ t.francais }}</li>{% endfor %}</ul>{% endif %}
 </details>
 {% else %}<p class="doux">Analyse indisponible aujourd’hui. Les sources ci-dessous restent consultables.</p>{% endif %}
-<details><summary>Sources ({{ f.sources|length }})</summary>
+<details><summary>Sources ({{ f.nb_articles or f.sources|length }}{% if f.nb_articles and f.nb_articles > f.sources|length %}, dont {{ f.sources|length }} affichées{% endif %})</summary>
 <p class="doux">{{ f.niveau|capitalize }} : {{ f.raison }}. Contrôle : {{ f.controle }}.</p>
 {% for p in f.problemes %}<p class="doux">{{ p }}</p>{% endfor %}
 <ul>{% for s in f.sources %}<li><a href="{{ s.lien }}">{{ s.titre }}</a> <span class="doux">{{ s.nom }}, {{ s|type_source }}</span></li>{% endfor %}</ul></details>
 </article>
-{% else %}<p>Aucun événement majeur retenu aujourd’hui.</p>{% endfor %}
+{% endfor %}</section>{% endif %}{% endfor %}
+{% if not e.fiches %}<p>Aucun événement majeur retenu aujourd’hui.</p>{% endif %}
 {% if e.silencieux %}<h2>Sans nouvelles depuis hier</h2><ul>{% for t in e.silencieux %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+{% if e.avis %}<div class="avis">{% for a in e.avis %}<p>{{ a }}</p>{% endfor %}</div>{% endif %}
 </main>
 <footer class="doux"><p>Résumés écrits par une IA à partir des titres et extraits des médias cités. Réactions, impacts et scénarios sont des hypothèses, pas des conseils d’investissement.</p></footer>
 {% if not autonome %}<script>
@@ -44,6 +48,6 @@ const $=i=>document.getElementById(i);
 $("jour").onchange=e=>location.href=e.target.value;
 const filtrer=()=>document.querySelectorAll("article").forEach(a=>a.hidden=
  ($("theme").value&&a.dataset.theme!==$("theme").value)||($("statut").value&&a.dataset.statut!==$("statut").value)||false);
-$("theme").onchange=$("statut").onchange=filtrer;
+$("theme").onchange=$("statut").onchange=()=>{filtrer();document.querySelectorAll(".groupe").forEach(g=>g.hidden=!g.querySelector("article:not([hidden])"))};
 </script>{% endif %}
 {% endblock %}

@@ -10,12 +10,13 @@ from veille.modeles import Evenement
 
 
 def fiche(id, **k):
-    f = {"id": id, "titre": "Séisme <b>fort</b>", "resume": "Un séisme a fait 12 blessés.", "pourquoi": "Port touché.",
+    f = {"id": id, "titre": "Séisme <b>fort</b>", "resume": "Un séisme a fait 12 blessés.", "pourquoi": "Port touché.", "phrase": "Séisme <b>fort</b> au Pérou.",
+         "fait_nouveau": True, "hors_sujet": [],
          "termes": [{"anglais": "earthquake", "francais": "séisme"}],
          "versions": [{"camp": "Autorités", "recit": "12 blessés", "articles": [id + ".A1"]},
                       {"camp": "Inventé", "recit": "x", "articles": ["M9.A9"]}],
-         "probable": {"texte": "12 blessés.", "raison": "Sources concordantes.", "confiance": "moyenne"},
-         "reactions": [{"pays": "Pérou", "reaction": "Aide", "appui": "Déclaration citée"},
+         "probable": {"texte": "12 blessés.", "raison": "Sources concordantes.", "confiance": "élevée", "porte_sur": "fait établi"},
+         "reactions": [{"pays": "Pérou", "reaction": "Aide", "appui": "Le Pérou a déjà envoyé une aide en 2020"},
                        {"pays": "Chili", "reaction": "?", "appui": " "}],
          "chaine": ["Séisme", "Port fermé"], "entreprises": [{"nom": "PortCo", "effet": "négatif", "pourquoi": "fermeture"}],
          "scenarios": [{"scenario": "Répliques", "echeance": "7 jours", "signal": "Bulletin"}],
@@ -32,7 +33,7 @@ class FausseIA:
     def demander(self, role, consigne, d, schema):
         if schema is analyse.S_TRI:
             return {"evenements": [{"id": x["id"], "majeur": "Séisme" in x["titre"], "importance": 80,
-                                    "theme": "catastrophes", "pays": ["Pérou"]} for x in d]}
+                                    "theme": "catastrophes", "pays": ["Pérou"], "morts": 0} for x in d]}
         if schema is analyse.S_FUSION:
             return {"groupes": [], "notes": []}
         if schema is analyse.S_FICHES:
@@ -180,10 +181,12 @@ def test_veille_complete(serveur, tmp_path, monkeypatch, avec_ia):  # noqa: F811
 
 
 def test_telegram_decoupe():
-    f = {"titre": "T" * 200, "statut": "nouveau", "niveau": "probable", "analyse": {"pourquoi": "p" * 400},
+    f = {"titre": "T" * 200, "statut": "nouveau", "niveau": "probable", "theme": "autre", "phrase": "p" * 300,
+         "analyse": {"pourquoi": "q"},
          "sources": [{"lien": "https://x.test/?a=1&b=2"}]}
     m = page.messages_telegram({"date": "2026-01-01", "fiches": [f] * 40, "avis": [], "silencieux": []}, "https://p.test")
-    assert len(m) > 1 and all(len(x) <= 4096 for x in m) and sum(x.count("p" * 400) for x in m) == 40
+    assert len(m) > 1 and all(len(x) <= 4096 for x in m) and sum(x.count("p" * 300) for x in m) == 5
+    assert sum(x.count("T" * 200) for x in m) == 40 and "L'ESSENTIEL" in m[0]
 
 
 def test_chat_id_envoye_mais_jamais_affiche(monkeypatch, capsys):
@@ -230,3 +233,65 @@ def test_fichier_autonome_telegram(monkeypatch):
     vus = []
     monkeypatch.setattr(notif.urllib.request, "urlopen", lambda r, **k: vus.append(r) or io.BytesIO(b"{}"))
     assert notif.telegram_fichier(nom, corps, legende) == "envoyé" and corps in vus[0].data
+
+
+def _un(X, *arts, **t):
+    e = fiabilite.classer(Evenement("x", "T", list(arts)))
+    return analyse.rediger(X(), [(e, {"importance": 1, "theme": "autre", "pays": [], "morts": 0, **t})], {}, CFG["analyse"], [])
+
+
+def _avec(**k):
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            return {"fiches": [fiche("M1", **k)]} if s is analyse.S_FICHES else super().demander(role, c, d, s)
+    return X
+
+
+def test_article_recent_toujours_transmis():
+    vieux = [art("folha", titre=f"Vieux {i}", date=f"2026-01-01T0{i % 10}:00:00+00:00", extrait="x") for i in range(30)]
+    neuf = art("folha", titre="Rupture des relations", date="2026-01-02T00:00:00+00:00", extrait="y")
+    d, idx = analyse._donnees(Evenement("x", "T", vieux + [neuf]), "M1", 12)
+    assert d["articles"][0]["titre"] == "Rupture des relations" and "extrait" in d["articles"][0]
+    assert len(d["articles"]) == 31 and sum("extrait" in a for a in d["articles"]) == 12
+
+
+def test_appuis_lisibles_et_confiance_plafonnee():
+    r = [{"pays": "Chine", "reaction": "r", "appui": "M1.A1"}, {"pays": "Russie", "reaction": "r", "appui": "Russie"}]
+    f = _un(_avec(reactions=r), art("a", titre="Pékin condamne la frappe"))[0]
+    assert [x["appui"] for x in f["analyse"]["reactions"]] == ["a : « Pékin condamne la frappe »"]
+    assert f["analyse"]["probable"]["confiance"] == "moyenne"             # une seule source
+    trois = [art(i, titre=f"Titre {i}") for i in "abc"]
+    ok = _un(_avec(confirment=["M1.A1", "M1.A2", "M1.A3"]), *trois)[0]
+    assert ok["analyse"]["probable"]["confiance"] == "élevée" and ok["raison"] == "3 sources indépendantes"
+
+
+def test_hors_sujet_retire_et_fond_ecarte():
+    f = _un(_avec(hors_sujet=["M1.A3"]), *[art(i, titre=f"Titre {i}") for i in "abc"])[0]
+    assert len(f["sources"]) == 2
+    assert _un(_avec(fait_nouveau=False), art("a")) == []
+    assert len(_un(_avec(fait_nouveau=False), art("a"), morts=52)) == 1
+
+
+def test_evenement_meurtrier_garde():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            if s is analyse.S_TRI:
+                return {"evenements": [{"id": x["id"], "majeur": False, "importance": 45, "theme": "catastrophes",
+                                        "pays": [], "morts": 21 if "Bousculade" in x["titre"] else 2} for x in d]}
+            if s is analyse.S_FUSION:
+                return {"groupes": [], "notes": [{"id": x["id"], "importance": 45} for x in d]}
+    evs = [fiabilite.classer(Evenement(t, t, [art("a", titre=t)])) for t in ("Bousculade A", "Bousculade B", "Accident")]
+    assert [e.titre for e, _ in analyse.choisir_majeurs(X(), evs, CFG["analyse"], [])] == ["Bousculade A", "Bousculade B"]
+
+
+def test_suivi_par_ia_plusieurs_liens():
+    f = [{"id": "x", "titre": "Cuba rompt", "phrase": "", "titre_source": "x", "analyse": {"termine": False}}]
+    mem = [{"suivi": s, "depuis": d, "vu": "2026-01-01", "fini": False, "titre": s, "titre_source": s}
+           for s, d in (("frappe", "2025-12-30"), ("condamnations", "2026-01-01"), ("autre", "2026-01-01"))]
+
+    class X:
+        def demander(self, *a):
+            return {"liens": [{"aujourdhui": "F0", "avant": ["H0", "H1", "H9"]}, {"aujourdhui": "F7", "avant": ["H2"]}]}
+    m, sil = suivi.comparer(f, mem, "2026-01-02", 4, None, lambda a, b: analyse.rapprocher(X(), a, b))
+    assert (f[0]["statut"], f[0]["depuis"]) == ("évolution", "2025-12-30") and sil == ["autre"]
+    assert {x["suivi"] for x in m} == {"frappe", "autre"}

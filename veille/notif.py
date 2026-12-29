@@ -11,11 +11,19 @@ import urllib.request
 from email.message import EmailMessage
 
 
+def _discret() -> bool:
+    """Pas de sonnerie la nuit : la veille peut partir vers 4 h."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Paris")).hour < 7
+
+
 def telegram(texte: str, en_html: bool = False) -> str:
     jeton, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if not jeton or not chat:
         return "non configuré"
-    message = {"chat_id": chat, "text": texte[:4096], "link_preview_options": {"is_disabled": True}}
+    message = {"chat_id": chat, "text": texte[:4096], "link_preview_options": {"is_disabled": True},
+               "disable_notification": _discret()}
     if en_html:
         message["parse_mode"] = "HTML"
     corps = json.dumps(message).encode()
@@ -36,7 +44,8 @@ def telegram_fichier(nom: str, contenu: bytes, legende: str) -> str:
         return "non configuré"
     lim = "veille" + os.urandom(12).hex()
     corps = b"".join(f'--{lim}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
-                     for k, v in (("chat_id", chat), ("caption", legende[:1000])))
+                     for k, v in (("chat_id", chat), ("caption", legende[:1000]),
+                                  ("disable_notification", str(_discret()).lower())))
     corps += (f'--{lim}\r\nContent-Disposition: form-data; name="document"; filename="{nom}"\r\n'
               "Content-Type: text/html\r\n\r\n").encode() + contenu + f"\r\n--{lim}--\r\n".encode()
     req = urllib.request.Request(f"https://api.telegram.org/bot{jeton}/sendDocument", corps,

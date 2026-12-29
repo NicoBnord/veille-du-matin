@@ -3,6 +3,7 @@
 <h1 style="font-size:22px;margin:0 0 6px">Veille du {{ e.date|date_fr }}</h1>
 <p style="margin:0 0 18px">{{ e.fiches|length }} événements majeurs.{% if url %} <a href="{{ url }}">Lire les analyses complètes</a>{% endif %}</p>
 {% for a in e.avis %}<p style="border:1px solid #b07a1c;border-radius:6px;padding:8px">{{ a }}</p>{% endfor %}
+{% if e.fiches %}<h2 style="font-size:19px;margin:0 0 4px">L’essentiel</h2><ol style="margin:0 0 18px;padding-left:20px">{% for f in ranger(e.fiches)[0] %}<li style="margin:6px 0"><strong>{{ f.titre }}.</strong> {{ accroche(f) }}</li>{% endfor %}</ol>{% endif %}
 {% for f in e.fiches %}
 <h2 style="font-size:18px;margin:22px 0 2px">{{ f.titre }}</h2>
 <p style="margin:0 0 6px;font-size:14px">{{ f.niveau|capitalize }}, {{ f.statut }}, {{ f.theme }}</p>

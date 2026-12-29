@@ -37,7 +37,7 @@ def maj_pannes(etat: dict, etats, jours_alerte: int, jour: str) -> list[str]:
         if p["dernier_jour"] != jour:
             p.update(jours=p["jours"] + 1, dernier_jour=jour)
             if p["jours"] == jours_alerte:
-                a_signaler.append(f"{s.nom} : {s.erreur}")
+                a_signaler.append(s.nom)
     return a_signaler
 
 
@@ -89,7 +89,7 @@ def faire_collecte(racine: Path, reglages: dict, etat: dict, maintenant: datetim
     avis = [avis] if avis else []
     en_panne = maj_pannes(etat, etats + ([gdelt] if gdelt else []), lim["jours_panne_avant_alerte"], jour)
     if en_panne:
-        avis.append("Sources en panne : " + " ; ".join(en_panne))
+        avis.append("Sources muettes depuis plusieurs jours : " + ", ".join(en_panne) + ".")
     ecartees = [s for s in sources if s.get("statut") == "ecarte"]
     rapport.ecrire(sortie, jour, evenements, etats, gdelt, ecartees, doutes, avis)
 
@@ -154,13 +154,18 @@ def cmd_veille(racine: Path, si_pas_fait: bool) -> int:
     if not majeurs and any("IA indisponible" in x for x in erreurs):
         # Sans IA : les événements les plus couverts, sans analyse, plutôt que rien
         avis.append("L'IA est indisponible : voici les 25 événements les plus couverts, sans tri ni analyse.")
-        fiches = analyse.rediger(ia, [(e, {"importance": 0, "theme": "autre", "pays": []})
+        fiches = analyse.rediger(ia, [(e, {"importance": 0, "theme": "autre", "pays": [], "morts": 0})
                                       for e in analyse.candidats(evenements, 25)], {}, cfg, [])
     else:
         fiches = analyse.rediger(ia, majeurs, pays.pour_ia(pays.lire(racine / "pays")), cfg, erreurs)
-    avis += erreurs
+    if erreurs:
+        print("Détail des erreurs de l'IA :", *erreurs, sep="\n  ")
+    sans = sum(f["analyse"] is None for f in fiches)
+    if sans and len(fiches) > sans:
+        avis.append(f"{sans} sujet{'s' if sans > 1 else ''} sans analyse : l'IA était surchargée.")
     memoire, silencieux = suivi.comparer(fiches, etat.get("evenements", []), jour, reglages["suivi"]["jours"],
-                                         lambda t: regroupement.vectoriser(t, reglages["regroupement"]))
+                                         lambda t: regroupement.vectoriser(t, reglages["regroupement"]),
+                                         lambda f, a: analyse.rapprocher(ia, f, a))
     etat["evenements"] = memoire
     edition = {"date": jour, "avis": avis, "fiches": fiches, "silencieux": silencieux,
                "sources_ok": sum(s.ok for s in etats), "sources_total": len(etats)}

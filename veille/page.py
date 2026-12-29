@@ -23,6 +23,22 @@ ENV.filters["date_fr"] = date_fr
 ENV.filters["type_source"] = lambda s: ETIQUETTES.get(s["type"], "?") + (f" ({s['etat']})" if s.get("etat") else "")
 
 
+def accroche(f: dict) -> str:
+    """Le fait du jour en une phrase."""
+    return f.get("phrase") or (f["analyse"]["pourquoi"] if f["analyse"] else "Analyse indisponible.")
+
+
+def ranger(fiches: list[dict], nb: int = 5) -> tuple[list[dict], list[tuple[str, list[dict]]]]:
+    """Les sujets les plus importants, puis le reste par thème."""
+    themes = {}
+    for f in fiches[nb:]:
+        themes.setdefault(f["theme"], []).append(f)
+    return fiches[:nb], sorted(themes.items(), key=lambda t: (t[0] == "autre", -len(t[1])))
+
+
+ENV.globals.update(ranger=ranger, accroche=accroche)
+
+
 def generer(dossier: Path, editions: list[dict], fiches_pays: list[dict]) -> None:
     """editions : de la plus récente à la plus ancienne."""
     (dossier / "jours").mkdir(parents=True, exist_ok=True)
@@ -54,19 +70,26 @@ def courriel(e: dict, url: str) -> tuple[str, str, str]:
 
 def messages_telegram(e: dict, url: str, limite: int = 3900) -> list[str]:
     x = html.escape
+    lien = lambda f: f"<a href=\"{x(f['sources'][0]['lien'])}\">{x(f['titre'][:200])}</a>"
+    etat = lambda f: f"{f['statut']} · {f['niveau']}"
+    une, themes = ranger(e["fiches"])
     blocs = [f"<b>Veille du {date_fr(e['date'])}</b>\n{len(e['fiches'])} événements majeurs"]
-    blocs += [f"⚠️ {x(a[:300])}" for a in e["avis"][:4]]
-    for f in e["fiches"]:
-        texte = f["analyse"]["pourquoi"] if f["analyse"] else "Analyse indisponible."
-        blocs.append(f"<b><a href=\"{x(f['sources'][0]['lien'])}\">{x(f['titre'][:250])}</a></b>\n"
-                     f"<i>{f['statut']} · {f['niveau']}</i>\n{x(texte[:500])}")
+    if une:
+        blocs.append("<b>L'ESSENTIEL</b>")
+        blocs += [f"{i}. <b>{lien(f)}</b>\n{x(accroche(f)[:350])}\n<i>{etat(f)}</i>" for i, f in enumerate(une, 1)]
+    for t, fiches in themes:
+        lignes = [f"• {lien(f)} <i>({etat(f)})</i>" for f in fiches]
+        blocs.append(f"<b>{x(t.upper())}</b>\n" + lignes[0])
+        blocs += lignes[1:]
     if e["silencieux"]:
-        blocs.append("<b>Sans nouvelles depuis hier</b>\n" + "\n".join(f"– {x(t[:200])}" for t in e["silencieux"][:8]))
+        blocs.append("<b>SANS NOUVELLES DEPUIS HIER</b>\n" + "\n".join(f"– {x(t[:200])}" for t in e["silencieux"][:8]))
+    if e["avis"]:
+        blocs.append("⚠️ " + x(" ".join(e["avis"])[:600]))
     if url:
         blocs.append(f"<a href=\"{x(url)}\">Lire les analyses complètes</a>")
     res = [""]
     for b in blocs:
         if len(res[-1]) + len(b) + 2 > limite:
             res.append("")
-        res[-1] += ("\n\n" if res[-1] else "") + b
+        res[-1] += ("\n\n" if res[-1] and not b.startswith("•") else "\n" if res[-1] else "") + b
     return res

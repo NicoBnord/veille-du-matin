@@ -1,7 +1,7 @@
 # Veille du matin
 
 Étapes 1 et 2 sur 4 : collecte, doublons, fiabilité, analyse par IA, fiches pays, « depuis hier »,
-page web, e-mail et Telegram. Lancement chaque jour à 5 h 17 (Paris), second essai à 6 h 37.
+page web, e-mail et Telegram. Départs prévus à 3 h 41, 4 h 37 et 5 h 33 (Paris) : le premier qui réussit suffit.
 
 ## Installer sur GitHub
 
