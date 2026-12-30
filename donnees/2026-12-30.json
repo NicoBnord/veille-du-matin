@@ -1,0 +1,3857 @@
+{
+ "date": "2026-12-30",
+ "avis": [],
+ "fiches": [
+  {
+   "id": "c2c5bc0222",
+   "titre_source": "US strikes on Havana unjustified, unprovoked — Cuban UN envoy",
+   "titre": "Assouplissement des restrictions aériennes américaines sur Cuba",
+   "phrase": "Les États-Unis ont assoupli les restrictions de vol au-dessus de Cuba tout en maintenant des limites près de Guantánamo après leurs frappes militaires.",
+   "niveau": "confirmé",
+   "raison": "5 sources indépendantes",
+   "importance": 92,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Cuba",
+    "Corée du Nord",
+    "Chine",
+    "Royaume-Uni",
+    "Russie",
+    "Mexique",
+    "Iran",
+    "Ukraine",
+    "Venezuela"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "La FAA a assoupli les règles de survol du territoire cubain pour les compagnies aériennes, à l'exception des zones proches de Santiago de Cuba et de la base de Guantánamo. Cette décision survient alors que Donald Trump maintient une pression diplomatique et militaire élevée sur le gouvernement cubain. Des discussions sont en cours entre les deux pays via le secrétaire d'État Marco Rubio.",
+    "pourquoi": "Ces mesures visent à réajuster la logistique aérienne suite aux frappes américaines tout en maintenant une posture de fermeté face au gouvernement cubain.",
+    "termes": [
+     {
+      "anglais": "airstrikes",
+      "francais": "frappes aériennes"
+     },
+     {
+      "anglais": "flight restrictions",
+      "francais": "restrictions aériennes"
+     },
+     {
+      "anglais": "diplomatic leverage",
+      "francais": "levier diplomatique"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les frappes étaient nécessaires pour contrer une menace mortelle, mais des discussions sont en cours pour rétablir une stabilité selon les conditions américaines.",
+      "sources": [
+       {
+        "nom": "Infobae",
+        "lien": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+       },
+       {
+        "nom": "CBS News",
+        "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece"
+       },
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La gestion de l'espace aérien est réajustée pour permettre une activité normale hors des zones de sécurité militaire imposées par Washington.",
+     "raison": "La publication officielle de la FAA confirme l'assouplissement technique des zones de survol.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Cuba",
+      "reaction": "Condamnation de l'agression américaine.",
+      "appui": "Le gouvernement cubain dénonce la violation de sa souveraineté aux Nations unies."
+     },
+     {
+      "pays": "Russie",
+      "reaction": "Critique de l'intervention américaine.",
+      "appui": "La diplomatie russe a exprimé sa désapprobation lors de la réunion d'urgence du Conseil de sécurité."
+     }
+    ],
+    "chaine": [
+     "Frappes américaines sur Cuba",
+     "Restrictions de l'espace aérien",
+     "Perturbations du trafic aérien commercial",
+     "Assouplissement partiel des restrictions"
+    ],
+    "entreprises": [
+     {
+      "nom": "Copa Airlines",
+      "effet": "positif",
+      "pourquoi": "Reprise progressive des liaisons aériennes avec Cuba."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Rétablissement complet du trafic aérien commercial.",
+      "echeance": "1 à 2 semaines",
+      "signal": "Levée des restrictions sur les zones proches de Guantánamo."
+     },
+     {
+      "scenario": "Nouvelle escalade militaire.",
+      "echeance": "Immédiat",
+      "signal": "Rupture totale des discussions entre Washington et La Havane."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 92,
+   "sources": [
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla",
+     "lien": "https://www.infobae.com/estados-unidos/2026/12/30/estados-unidos-flexibilizo-las-restricciones-aereas-sobre-cuba-pero-mantiene-limitaciones-en-el-este-de-la-isla/"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "EN VIVO: Estados Unidos flexibilizó las restricciones aéreas sobre Cuba, pero mantiene limitaciones en el este de la isla",
+     "lien": "https://www.infobae.com/estados-unidos/2026/12/29/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba/"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+     "lien": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Trump says Rubio holding daily talks with Cuba after US strikes",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss"
+    },
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+     "lien": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
+     "lien": "https://www.thehindu.com/news/international/us-strikes-on-cuba-donald-trump-marco-rubio/article71871118.ece"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "EN DIRECT, Cuba : Donald Trump qualifie d’« extrêmement bonnes » les discussions que mène Marco Rubio avec La Havane",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-cuba-donald-trump-qualifie-d-extremement-bonnes-les-discussions-que-mene-marco-rubio-avec-la-havane_6826037_3210.html"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+     "lien": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "EE. UU. y Cuba se enfrentan en el Consejo de Seguridad por el ataque estadounidense",
+     "lien": "https://www.infobae.com/america/the-new-york-times/2026/12/30/ee-uu-y-cuba-se-enfrentan-en-el-consejo-de-seguridad-por-el-ataque-estadounidense/"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+     "lien": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+    }
+   ],
+   "suivi": "ba0e9bf42c",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "047f01add4",
+   "titre_source": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+   "titre": "Attaque massive de missiles russes sur Kiev avant la trêve",
+   "phrase": "La Russie a lancé des missiles sur Kiev quelques heures avant le début d'une trêve du Nouvel An négociée par les États-Unis.",
+   "niveau": "confirmé",
+   "raison": "6 sources indépendantes",
+   "importance": 90,
+   "theme": "conflits",
+   "pays": [
+    "Russie",
+    "Ukraine",
+    "États-Unis",
+    "Biélorussie",
+    "Union européenne"
+   ],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Moyen-Orient",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "La capitale ukrainienne a été visée par des frappes de missiles russes tôt mercredi matin. Cette attaque a lieu juste avant l'entrée en vigueur prévue d'un cessez-le-feu de 48 heures, le deuxième d'une série de trêves festives négociées par Washington. Le président Zelensky avait mis en garde contre une telle offensive massive en amont de la pause humanitaire.",
+    "pourquoi": "Cette offensive semble destinée à maintenir une pression militaire intense sur l'Ukraine malgré les négociations en cours pour une trêve de courte durée.",
+    "termes": [
+     {
+      "anglais": "ceasefire",
+      "francais": "cessez-le-feu"
+     },
+     {
+      "anglais": "missile attack",
+      "francais": "attaque de missiles"
+     },
+     {
+      "anglais": "truce",
+      "francais": "trêve"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Ukraine",
+      "recit": "La Russie multiplie les attaques sur les infrastructures et les civils en violation de l'esprit des trêves négociées.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+       }
+      ]
+     },
+     {
+      "camp": "Russie",
+      "recit": "La Russie mène des opérations militaires régulières contre des cibles ukrainiennes dans le cadre de son opération spéciale.",
+      "sources": [
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece"
+       },
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les frappes russes ont bien eu lieu et ont visé Kiev avant la trêve.",
+     "raison": "Les rapports de presse locaux et les journalistes sur place confirment les explosions à Kiev.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Union européenne",
+      "reaction": "Indignation face à l'intensification des attaques.",
+      "appui": "La Commission européenne a regretté que la Russie agisse à l'inverse des objectifs de désescalade des trêves."
+     }
+    ],
+    "chaine": [
+     "Négociation de trêves",
+     "Intensification des frappes russes",
+     "Entrée en vigueur théorique de la trêve"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Respect effectif de la trêve par les deux camps.",
+      "echeance": "48 heures",
+      "signal": "Absence de tirs de missiles signalée par l'armée de l'air ukrainienne."
+     },
+     {
+      "scenario": "Poursuite des frappes malgré la trêve.",
+      "echeance": "Fin de semaine",
+      "signal": "Nouvelles explosions à Kiev après 21h01 GMT le 30 décembre."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 21,
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Russia fires missiles on Kyiv, hours before New Year truce",
+     "lien": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "DIRECT - Guerre en Ukraine: des explosions retentissent à Kiev après une alerte aux missiles russes",
+     "lien": "https://www.rfi.fr/fr/europe/20261229-direct-guerre-en-ukraine-des-explosions-retentissent-%C3%A0-kiev-apr%C3%A8s-une-alerte-aux-missiles-russes"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Ukraine capital comes under missile attack hours before New Year truce",
+     "lien": "https://www.scmp.com/news/world/russia-central-asia/article/3379724/russia-and-ukraine-swap-pows-kyiv-warns-major-missile-strike-ceasefire"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Russia planning massive attack before New Year truce, Zelenskyy warns",
+     "lien": "https://www.euronews.com/2026/12/29/russia-planning-massive-attack-before-new-year-truce-zelenskyy-warns"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+     "lien": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "EN DIRECT, guerre en Ukraine : l’UE s’indigne de l’intensification des bombardements russes entre « les cessez-le-feu de fin d’année »",
+     "lien": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-la-pologne-craint-un-desinteret-de-la-part-des-etats-unis-apres-leur-attaque-sur-cuba_6825724_3210.html"
+    }
+   ],
+   "suivi": "9b31dc8547",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "20296f737c",
+   "titre_source": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas",
+   "titre": "Bilan des victimes à Gaza atteint 75 000 morts",
+   "phrase": "Le nombre de Palestiniens tués dans la bande de Gaza depuis octobre 2023 a dépassé les 75 000 personnes.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 90,
+   "theme": "conflits",
+   "pays": [
+    "Israël",
+    "Palestine"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Selon le ministère de la Santé de Gaza, le bilan des décès a franchi le seuil des 75 000 victimes depuis le début du conflit. Ce chiffre inclut les personnes tuées dans les frappes aériennes, les bombardements et les tirs. Les autorités locales précisent que ce décompte ne prend pas en compte les décès liés à la malnutrition, aux maladies ou au froid.",
+    "pourquoi": "Ce bilan illustre l'ampleur croissante des pertes humaines dans le contexte de poursuite des opérations militaires israéliennes.",
+    "termes": [
+     {
+      "anglais": "death toll",
+      "francais": "bilan des morts"
+     },
+     {
+      "anglais": "airstrikes",
+      "francais": "frappes aériennes"
+     },
+     {
+      "anglais": "humanitarian crisis",
+      "francais": "crise humanitaire"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorité de santé de Gaza",
+      "recit": "Le bilan des victimes est de 75 000 morts causées directement par les opérations militaires.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mortes-em-gaza-chegam-a-75-mil-desde-inicio-da-guerra-com-israel-diz-hamas.shtml"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le nombre de décès rapporté par les autorités locales de Gaza est une estimation comptabilisant les victimes directes des combats.",
+     "raison": "Les données sont relayées par plusieurs sources internationales citant le ministère de la Santé local.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Nations unies",
+      "reaction": "Considère le bilan comme crédible.",
+      "appui": "Les instances internationales utilisent régulièrement les données du ministère de la Santé de Gaza dans leurs rapports."
+     }
+    ],
+    "chaine": [
+     "Poursuite des opérations militaires",
+     "Accumulation des victimes",
+     "Bilan humain mis à jour"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Poursuite de l'augmentation du bilan humain.",
+      "echeance": "Continue",
+      "signal": "Déclarations hebdomadaires du ministère de la Santé de Gaza."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+     "lien": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
+     "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Death toll reaches 75,000 in Gaza, Hamas-run health authority says",
+     "lien": "https://www.euronews.com/2026/12/29/death-toll-reaches-75000-in-gaza-hamas-run-health-authority"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/mortes-em-gaza-chegam-a-75-mil-desde-inicio-da-guerra-com-israel-diz-hamas.shtml"
+    }
+   ],
+   "suivi": "20296f737c",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "a090066944",
+   "titre_source": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+   "titre": "Tensions persistantes dans le détroit d'Ormuz",
+   "phrase": "Le trafic maritime dans le détroit d'Ormuz reste risqué en raison d'attaques répétées contre des navires commerciaux.",
+   "niveau": "confirmé",
+   "raison": "6 sources indépendantes",
+   "importance": 88,
+   "theme": "conflits",
+   "pays": [
+    "États-Unis",
+    "Iran",
+    "Inde",
+    "Cuba",
+    "Corée du Sud",
+    "Qatar",
+    "Émirats arabes unis",
+    "Irak",
+    "Monde",
+    "Russie"
+   ],
+   "zones": [
+    "France et UE",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "La situation sécuritaire dans le détroit d'Ormuz demeure critique après plusieurs attaques par mines et drones contre des pétroliers et des transporteurs de GNL qataris. Malgré les efforts de médiation du Qatar et du Pakistan, aucune percée diplomatique n'est constatée entre les États-Unis et l'Iran. Le coût des importations énergétiques mondiales a été fortement impacté par ces tensions.",
+    "pourquoi": "Le contrôle et la sécurisation du détroit sont au cœur d'une rivalité intense, affectant directement la sécurité de l'approvisionnement énergétique mondial.",
+    "termes": [
+     {
+      "anglais": "shipping route",
+      "francais": "voie maritime"
+     },
+     {
+      "anglais": "drone attack",
+      "francais": "attaque de drone"
+     },
+     {
+      "anglais": "energy security",
+      "francais": "sécurité énergétique"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les États-Unis affirment avoir un contrôle total sur la zone et tiennent l'Iran pour responsable des attaques, tout en cherchant une issue diplomatique.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2243019"
+       },
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+       }
+      ]
+     },
+     {
+      "camp": "Iran",
+      "recit": "L'Iran exige que Washington respecte ses demandes pour progresser dans les négociations et dénonce l'expansion des opérations navales étrangères.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats"
+       },
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La navigation dans le détroit d'Ormuz est gravement perturbée par des attaques asymétriques.",
+     "raison": "Les rapports concordants des centres de sécurité maritime et les incidents rapportés le confirment.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Inde",
+      "reaction": "Inquiétude après la mort d'un marin indien.",
+      "appui": "L'Inde a confirmé la mort d'un membre d'équipage lors d'une attaque par drone contre un navire dans le détroit."
+     },
+     {
+      "pays": "Qatar",
+      "reaction": "Efforts de médiation diplomatique.",
+      "appui": "Le Qatar tente de négocier entre les parties pour assurer la continuité de ses expéditions de GNL."
+     }
+    ],
+    "chaine": [
+     "Attaques contre navires",
+     "Augmentation des primes d'assurance maritime",
+     "Hausse des prix des combustibles fossiles"
+    ],
+    "entreprises": [
+     {
+      "nom": "Nakilat",
+      "effet": "négatif",
+      "pourquoi": "Sa flotte de GNL est régulièrement ciblée par des attaques dans le détroit."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Blocage total du détroit.",
+      "echeance": "Incertaine",
+      "signal": "Arrêt complet du trafic maritime commercial dans la zone."
+     },
+     {
+      "scenario": "Accord de désescalade.",
+      "echeance": "Incertaine",
+      "signal": "Arrêt durable des attaques de drones et de mines."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 14,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "La médiation entre l'Iran et les États-Unis peine à produire des résultats",
+     "lien": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+     "lien": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+     "lien": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+     "lien": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+    },
+    {
+     "nom": "gCaptain",
+     "type": "prive",
+     "etat": "",
+     "titre": "Drone Attack Kills Indian Seafarer in Strait of Hormuz",
+     "lien": "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/"
+    },
+    {
+     "nom": "gCaptain",
+     "type": "prive",
+     "etat": "",
+     "titre": "Qatar’s LNG Fleet Comes Under Mounting Attack as Hormuz Shipping Crisis Deepens",
+     "lien": "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Trump blames partisan infighting for lack of deal on Iran",
+     "lien": "https://tass.com/world/2243019"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+     "lien": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Trump eyes new military operation against Iran soon — Israeli TV",
+     "lien": "https://tass.com/world/2243143"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+     "lien": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "UK maritime center reports projectile exploding near tanker off Iraq",
+     "lien": "https://tass.com/world/2242947"
+    },
+    {
+     "nom": "Financial Times",
+     "type": "prive",
+     "etat": "",
+     "titre": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+     "lien": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1"
+    }
+   ],
+   "suivi": "957ea4de5a",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "5766f4c12a",
+   "titre_source": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "titre": "Vol de secrets de fabrication des modèles d'IA Gemini de Google",
+   "phrase": "Google a confirmé le vol de codes sources de ses modèles d'IA Gemini 4 lors d'une cyberattaque durant la période de Noël.",
+   "niveau": "confirmé",
+   "raison": "6 sources indépendantes",
+   "importance": 78,
+   "theme": "tech et IA",
+   "pays": [
+    "États-Unis"
+   ],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Monde",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Google a révélé qu'un pirate informatique a réussi à s'introduire dans un environnement de test isolé en exploitant les identifiants d'un employé. Les codes sources des modèles d'intelligence artificielle 'Gemini 4 Hydrogen' et 'Gemini 4 Carbon' ont été dérobés. L'entreprise collabore avec le FBI pour identifier l'auteur de l'intrusion.",
+    "pourquoi": "Cet incident marque le premier vol documenté de technologies d'IA de pointe auprès d'un géant de la Silicon Valley, soulignant la vulnérabilité des environnements de recherche.",
+    "termes": [
+     {
+      "anglais": "data breach",
+      "francais": "violation de données"
+     },
+     {
+      "anglais": "source code",
+      "francais": "code source"
+     },
+     {
+      "anglais": "cyber-attack",
+      "francais": "cyberattaque"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Google",
+      "recit": "Un acteur malveillant a exploité un identifiant d'employé pour accéder à un environnement de test cloud et copier les codes de Gemini 4.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+       },
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+       },
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+       },
+       {
+        "nom": "BleepingComputer",
+        "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des codes sources sensibles de modèles d'IA ont été compromis suite à une intrusion externe.",
+     "raison": "Google a officiellement communiqué sur cet incident via un blog et des dépôts réglementaires.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Intrusion réseau",
+     "Vol de code source",
+     "Communication de crise de Google"
+    ],
+    "entreprises": [
+     {
+      "nom": "Google",
+      "effet": "négatif",
+      "pourquoi": "Vol de propriété intellectuelle critique et risque pour sa position concurrentielle dans l'IA."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Fuite publique des modèles volés.",
+      "echeance": "Prochains mois",
+      "signal": "Apparition de versions clonées des modèles Gemini sur des serveurs non autorisés."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 6,
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Google says cutting-edge AI code stolen in Christmas hack",
+     "lien": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+     "lien": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+     "lien": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Google says attacker stole code of Gemini AI models in cyber breach",
+     "lien": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Google says hacker stole code from 2 Gemini AI models in data breach",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach"
+    },
+    {
+     "nom": "BleepingComputer",
+     "type": "prive",
+     "etat": "",
+     "titre": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "lien": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ],
+   "suivi": "5766f4c12a",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "9dcf9e0def",
+   "titre_source": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+   "titre": "Bilan 2026 des décès de migrants vers l'Espagne",
+   "phrase": "Plus de 5 700 migrants sont morts en tentant de rejoindre l'Espagne en 2026, selon l'ONG Caminando Fronteras.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 78,
+   "theme": "catastrophes",
+   "pays": [
+    "Espagne"
+   ],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Moyen-Orient",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Selon l'organisation Caminando Fronteras, plus de 5 700 migrants sont morts en tentant de rejoindre l'Espagne au cours de l'année 2026. Ce chiffre a presque doublé par rapport à 2025, principalement en raison d'une forte hausse des départs depuis la Gambie. La traversée de l'Atlantique vers les îles Canaries demeure l'une des routes migratoires les plus dangereuses au monde.",
+    "pourquoi": "L'ONG de défense des droits des migrants a publié son bilan annuel couvrant les drames survenus sur les routes maritimes vers l'Espagne.",
+    "termes": [
+     {
+      "anglais": "migration corridor",
+      "francais": "couloir migratoire"
+     },
+     {
+      "anglais": "aid group",
+      "francais": "organisation humanitaire"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Caminando Fronteras",
+      "recit": "Au moins 5 735 personnes sont mortes ou ont disparu en mer en essayant de gagner l'Espagne en 2026, la majorité sur la route gambienne.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/emergencies/2242981"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Au moins 5 735 migrants sont morts en mer sur les routes espagnoles en 2026.",
+     "raison": "Les données reposent sur le recensement documenté et publié par l'ONG Caminando Fronteras.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Over 5,700 people died trying to reach Spain this year, aid group says",
+     "lien": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Over 5,700 migrants die trying to reach Spain in 2026 — human rights group",
+     "lien": "https://tass.com/emergencies/2242981"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+     "lien": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Over 5,700 migrants died trying to reach Spain in 2026, Caminando Fronteras says",
+     "lien": "https://www.euronews.com/2026/12/29/over-5700-migrants-died-trying-to-reach-spain-in-2026-caminando-fronteras-says"
+    }
+   ],
+   "suivi": "f2bd40e1fb",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "ed34e4334f",
+   "titre_source": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+   "titre": "Regrets de Poutine après l'incursion d'un missile en Finlande",
+   "phrase": "Vladimir Poutine a exprimé ses regrets au président finlandais après la violation de l'espace aérien de la Finlande par un missile russe.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 78,
+   "theme": "géopolitique",
+   "pays": [
+    "Russie",
+    "Finlande"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Le président russe Vladimir Poutine a appelé son homologue finlandais Alexander Stubb pour lui exprimer ses regrets après la pénétration d'un missile de croisière russe dans l'espace aérien finlandais. Moscou a expliqué cet incident par un dysfonctionnement technique. En réaction à la situation sécuritaire à sa frontière, la Finlande a annoncé l'acquisition d'un système radar antidrone de 80 millions d'euros.",
+    "pourquoi": "Un missile russe a franchi la frontière de la Finlande, incitant le dirigeant russe à passer un appel téléphonique direct très rare.",
+    "termes": [
+     {
+      "anglais": "cruise missile",
+      "francais": "missile de croisière"
+     },
+     {
+      "anglais": "airspace",
+      "francais": "espace aérien"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Russie",
+      "recit": "Le missile de croisière a pénétré l'espace aérien finlandais à la suite d'une défaillance technique et Vladimir Poutine a exprimé ses regrets.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml"
+       }
+      ]
+     },
+     {
+      "camp": "Finlande",
+      "recit": "Le président finlandais confirme avoir reçu des regrets de Vladimir Poutine tout en renforçant la surveillance aux frontières avec l'achat de radars.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Un missile russe a violé l'espace aérien finlandais en raison d'une panne technique et Poutine a présenté ses regrets.",
+     "raison": "La conversation téléphonique et la reconnaissance de la trajectoire du missile ont été confirmées par la présidence finlandaise.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "Cherche à désamorcer un incident militaire direct avec un membre de l'OTAN tout en maintenant la pression à la frontière.",
+      "appui": "Les relations avec les États-Unis et le monde occidental se sont nettement détériorées en raison de la situation en Ukraine."
+     }
+    ],
+    "chaine": [
+     "Incursion d'un missile de croisière russe dans l'espace aérien finlandais",
+     "Appel téléphonique direct de Vladimir Poutine exprimant ses regrets",
+     "Achat par la Finlande d'un système radar antidrone de 80 millions d'euros"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Déploiement de nouvelles capacités de détection le long de la frontière finlandaise",
+      "echeance": "2027",
+      "signal": "Mise en service opérationnelle des radars antidrones de 80 millions d'euros"
+     }
+    ],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+     "lien": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+     "lien": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Finland to buy €80mn anti-drone radar after Russian missile strays across border",
+     "lien": "https://www.euronews.com/2026/12/29/finland-to-buy-80mn-anti-drone-radar-after-russian-missile-strays-across-border"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Putin admite que míssil da Rússia invadiu espaço aéreo da Finlândia",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/putin-admite-que-missil-da-russia-invadiu-espaco-aereo-da-finlandia.shtml"
+    }
+   ],
+   "suivi": "6b2934fdf7",
+   "depuis": "2026-12-28",
+   "statut": "terminé"
+  },
+  {
+   "id": "478d159f6d",
+   "titre_source": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "titre": "Escalade des frappes entre la coalition saoudienne et les Houthis",
+   "phrase": "Les Houthis ont revendiqué des attaques contre des sites énergétiques saoudiens après un raid de la coalition faisant au moins 35 morts au Yémen.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 78,
+   "theme": "conflits",
+   "pays": [
+    "Yémen",
+    "Arabie saoudite"
+   ],
+   "zones": [
+    "Inde",
+    "Monde",
+    "Moyen-Orient",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Les rebelles houthis ont annoncé avoir visé des installations énergétiques en Arabie saoudite et proféré des menaces contre les ports de la mer Rouge. Cette action fait suite à une frappe aérienne de la coalition saoudienne sur la ville portuaire de Mokha qui a fait au moins 35 morts. Ces violences s'inscrivent dans une intensification des combats qui pourraient se prolonger durant l'année 2027.",
+    "pourquoi": "Les affrontements s'aggravent le long de la côte yéménite de la mer Rouge pour le contrôle des zones stratégiques.",
+    "termes": [
+     {
+      "anglais": "airstrike",
+      "francais": "frappe aérienne"
+     },
+     {
+      "anglais": "truce",
+      "francais": "trêve"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Houthis",
+      "recit": "Les Houthis déclarent avoir frappé des sites énergétiques saoudiens en réplique à un bombardement à Mokha ayant tué au moins 35 personnes.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece"
+       },
+       {
+        "nom": "OilPrice",
+        "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2242915"
+       }
+      ]
+     },
+     {
+      "camp": "Coalition menée par l'Arabie saoudite",
+      "recit": "La coalition affirme avoir mené des attaques ciblées sur des ateliers de fabrication de drones et missiles balistiques houthis au Yémen.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La coalition saoudienne a mené un raid meurtrier à Mokha et les Houthis ont répliqué en ciblant des sites énergétiques saoudiens.",
+     "raison": "Les deux camps confirment la tenue des frappes et leurs conséquences matérielles et humaines respectives.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Arabie saoudite",
+      "reaction": "Intensifie ses opérations militaires afin de protéger son secteur pétrolier et récupérer du terrain avant d'envisager une trêve.",
+      "appui": "L'economie saoudienne depend fortement du secteur petrolier pour ses revenus."
+     }
+    ],
+    "chaine": [
+     "Bombardement de la coalition saoudienne sur le port yéménite de Mokha",
+     "Tirs de riposte des Houthis contre des sites énergétiques saoudiens",
+     "Menaces directes sur la navigation commerciale et les exportations de pétrole en mer Rouge"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Poursuite des affrontements armés et des attaques d'infrastructures en 2027",
+      "echeance": "mi-2027",
+      "signal": "Absence d'accord de trêve et poursuite des raids aériens côtiers"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 5,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "lien": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
+     "lien": "https://www.thehindu.com/news/international/yemens-houthis-say-they-attacked-energy-facilities-across-saudi-arabia/article71871095.ece"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Saudi airstrike on southwestern Yemen kills 28 people — Houthis",
+     "lien": "https://tass.com/world/2242915"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+     "lien": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html"
+    }
+   ],
+   "suivi": "cd7e53c7a3",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "dc7033dcab",
+   "titre_source": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+   "titre": "Audition des dirigeants de l'IA devant le Congrès américain",
+   "phrase": "Les dirigeants des principales entreprises d'intelligence artificielle seront auditionnés par le Congrès américain le 9 février pour discuter de la régulation du secteur.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 75,
+   "theme": "tech et IA",
+   "pays": [
+    "États-Unis"
+   ],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Inde",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le Congrès des États-Unis a convoqué les patrons des plus grandes entreprises du secteur de l'intelligence artificielle pour une audition prévue le 9 février. Elon Musk, Mark Zuckerberg, Sam Altman, Sundar Pichai et Dario Amodei devront s'exprimer devant les parlementaires. Les débats porteront sur l'établissement de règles de sécurité et la compétition stratégique avec la Chine.",
+    "pourquoi": "Les élus américains souhaitent poser des limites légales à l'IA face aux inquiétudes sécuritaires et à la concurrence internationale.",
+    "termes": [
+     {
+      "anglais": "guard rails",
+      "francais": "garde-fous"
+     },
+     {
+      "anglais": "hearing",
+      "francais": "audition"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Démocrates de la Chambre des représentants",
+      "recit": "Le Congrès doit imposer des règles encadrant l'IA pour protéger la sécurité nationale tout en maintenant l'avantage face aux rivaux chinois.",
+      "sources": [
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing"
+       },
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les dirigeants d'OpenAI, Meta, Anthropic, SpaceX et Google comparaîtront le 9 février devant le Congrès américain.",
+     "raison": "La convocation a été rendue publique par le président entrant de la commission Énergie et Commerce de la Chambre.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Tente d'encadrer l'innovation technologique sans compromettre sa compétitivité face aux rivaux chinois.",
+      "appui": "Les entreprises américaines subissent la pression concurrentielle de leurs rivaux chinois pour conserver leur avance dans l'IA."
+     }
+    ],
+    "chaine": [
+     "Convocation par la commission de la Chambre des représentants",
+     "Audition des grands patrons de la tech le 9 février",
+     "Propositions de lois pour encadrer le développement de l'intelligence artificielle"
+    ],
+    "entreprises": [
+     {
+      "nom": "Meta",
+      "effet": "incertain",
+      "pourquoi": "La fixation de règles contraignantes pourrait ralentir ou réorienter le développement de ses modèles d'IA."
+     },
+     {
+      "nom": "OpenAI",
+      "effet": "incertain",
+      "pourquoi": "Des contraintes réglementaires accrues risquent de peser sur le rythme de déploiement de ses outils."
+     },
+     {
+      "nom": "Anthropic",
+      "effet": "incertain",
+      "pourquoi": "L'entreprise devra se conformer aux futures exigences de sécurité discutées par les parlementaires."
+     },
+     {
+      "nom": "Alphabet",
+      "effet": "incertain",
+      "pourquoi": "Des garde-fous stricts pourraient influencer la commercialisation de ses produits technologiques."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Dépôt d'un projet de loi fédéral sur la régulation de l'IA",
+      "echeance": "premier semestre 2027",
+      "signal": "Présentation de conclusions législatives à l'issue de l'audition de février"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Leaders of top AI companies set to testify before U.S. Congress in February as security fears grow",
+     "lien": "https://www.thehindu.com/sci-tech/technology/leaders-of-top-ai-companies-set-to-testify-before-us-congress-in-february-as-security-fears-grow/article71870155.ece"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing",
+     "lien": "https://www.scmp.com/news/us/economy-trade-business/article/3379733/musk-zuckerberg-altman-and-others-face-us-congress-ai-hearing"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "lien": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Les grands patrons de l'IA auditionnés par le Congrès américain le 9 février",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261229-les-grands-patrons-de-l-ia-auditionn%C3%A9s-par-le-congr%C3%A8s-am%C3%A9ricain-le-9-f%C3%A9vrier"
+    }
+   ],
+   "suivi": "dc7033dcab",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "5946d7fcbb",
+   "titre_source": "Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo",
+   "titre": "Désignation d'Alberto Feijóo pour former le gouvernement espagnol",
+   "phrase": "Le roi Felipe VI a désigné le chef conservateur Alberto Núñez Feijóo pour tenter de former le prochain gouvernement espagnol.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 75,
+   "theme": "géopolitique",
+   "pays": [
+    "Espagne"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Le roi Felipe VI a formellement proposé le président du Partido Popular, Alberto Núñez Feijóo, pour soumettre sa candidature au poste de Premier ministre d'Espagne. Cette décision intervient après l'engagement de soutien apporté par la formation d'extrême droite Vox. La présidence de la Chambre des députés doit fixer la date des débats et du vote d'investiture.",
+    "pourquoi": "Le parti conservateur a remporté le plus grand nombre de sièges lors des dernières élections mais requiert une alliance pour obtenir la majorité.",
+    "termes": [
+     {
+      "anglais": "prime minister",
+      "francais": "Premier ministre"
+     },
+     {
+      "anglais": "nomination vote",
+      "francais": "vote d'investiture"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Maison royale espagnole et Partido Popular",
+      "recit": "Alberto Núñez Feijóo a été mandaté par le roi pour présenter son programme de gouvernement et solliciter l'investiture du Parlement.",
+      "sources": [
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/rei-da-espanha-indica-conservador-alberto-feijoo-para-tentar-formar-governo.shtml"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2242973"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Alberto Núñez Feijóo se présentera devant le Congrès des députés pour tenter de devenir Premier ministre.",
+     "raison": "La nomination royale a été communiquée par la présidente de la Chambre des députés.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Désignation d'Alberto Feijóo par le roi Felipe VI",
+     "Fixation du calendrier des débats au Congrès des députés",
+     "Vote du Parlement espagnol pour accorder ou refuser l'investiture"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Vote d'investiture d'un nouveau gouvernement de coalition conservateur",
+      "echeance": "janvier 2027",
+      "signal": "Résultat du scrutin des députés au Congrès"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/rei-da-espanha-indica-conservador-alberto-feijoo-para-tentar-formar-governo.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Spain's King Felipe asks conservative leader Feijoo to form government",
+     "lien": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Spain's king nominates conservative leader Feijoo for prime minister",
+     "lien": "https://tass.com/world/2242973"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Spain's King Felipe VI asks conservative leader Feijóo to form government",
+     "lien": "https://www.euronews.com/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
+    }
+   ],
+   "suivi": "223cf27e3b",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "4ce42e9873",
+   "titre_source": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
+   "titre": "Condamnation de l'agression éthiopienne par la Ligue arabe",
+   "phrase": "La Ligue arabe a condamné à l'unanimité l'agression éthiopienne au Soudan suite à des attaques attribuées aux forces paramilitaires FSR.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 75,
+   "theme": "conflits",
+   "pays": [
+    "Soudan",
+    "Éthiopie"
+   ],
+   "zones": [
+    "France et UE",
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "La Ligue arabe s'est réunie en session extraordinaire pour condamner les récentes attaques transfrontalières dans l'est du Soudan. Khartoum accuse les forces paramilitaires des FSR de mener ces opérations depuis le territoire éthiopien. L'ONU a également appelé à une cessation immédiate des combats dans cette zone frontalière.",
+    "pourquoi": "Le gouvernement soudanais accuse l'Éthiopie de soutenir les FSR dans le conflit qui oppose ces dernières à l'armée régulière soudanaise.",
+    "termes": [
+     {
+      "anglais": "Cross-border",
+      "francais": "Transfrontalier"
+     },
+     {
+      "anglais": "Paramilitary",
+      "francais": "Paramilitaire"
+     },
+     {
+      "anglais": "Ceasefire",
+      "francais": "Cessez-le-feu"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Soudan",
+      "recit": "Les FSR utilisent le territoire éthiopien pour franchir la frontière et attaquer les positions de l'armée soudanaise.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261229-soudan-%C3%A9thiopie-il-y-a-une-convergence-d-int%C3%A9r%C3%AAts-entre-addis-abeba-et-les-fsr"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les FSR mènent des opérations depuis la frontière éthiopienne.",
+     "raison": "Les accusations répétées du gouvernement soudanais sont appuyées par des rapports de l'ONU sur la montée des violences transfrontalières.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Soudan",
+      "reaction": "Sollicitation d'un appui diplomatique régional.",
+      "appui": "La Ligue arabe condamne l'agression éthiopienne à la demande de Khartoum."
+     }
+    ],
+    "chaine": [
+     "Attaques frontalières",
+     "Accusations d'ingérence éthiopienne",
+     "Condamnation par la Ligue arabe",
+     "Tensions accrues entre Khartoum et Addis-Abeba"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Escalade militaire directe entre l'armée soudanaise et les forces éthiopiennes.",
+      "echeance": "Court terme",
+      "signal": "Déploiement accru de troupes régulières le long de la frontière."
+     },
+     {
+      "scenario": "Ouverture de négociations de médiation.",
+      "echeance": "Moyen terme",
+      "signal": "Déclarations officielles de l'Union africaine appelant à la retenue."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne",
+     "lien": "https://www.rfi.fr/fr/afrique/20261229-soudan-la-ligue-arabe-condamne-%C3%A0-l-unanimit%C3%A9-l-agression-%C3%A9thiopienne"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Soudan-Éthiopie: «Il y a une convergence d'intérêts entre Addis-Abeba et les FSR»",
+     "lien": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-afrique-midi/20261229-soudan-%C3%A9thiopie-il-y-a-une-convergence-d-int%C3%A9r%C3%AAts-entre-addis-abeba-et-les-fsr"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+     "lien": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+    }
+   ],
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "add9dd5404",
+   "titre_source": "Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa",
+   "titre": "Intronisation d'un nouveau chef bouddhiste en Mongolie",
+   "phrase": "Un garçon de 11 ans a été intronisé chef spirituel bouddhiste en Mongolie, ravivant les tensions diplomatiques avec Pékin.",
+   "niveau": "confirmé",
+   "raison": "6 sources indépendantes",
+   "importance": 72,
+   "theme": "géopolitique",
+   "pays": [
+    "Mongolie",
+    "Chine"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Monde",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Un garçon de 11 ans a été officiellement intronisé comme chef spirituel bouddhiste à Oulan-Bator. L'enfant, reconnu par le Dalaï Lama, occupe une place importante dans la tradition bouddhiste mongole. Cet événement est scruté par Pékin, qui considère les actions du Dalaï Lama comme des manœuvres séparatistes.",
+    "pourquoi": "La Chine s'oppose à toute influence du Dalaï Lama sur la sélection des chefs spirituels dans les régions sous son influence ou chez ses voisins.",
+    "termes": [
+     {
+      "anglais": "Enthroned",
+      "francais": "Intronisé"
+     },
+     {
+      "anglais": "Spiritual leader",
+      "francais": "Chef spirituel"
+     },
+     {
+      "anglais": "Lineage",
+      "francais": "Lignée"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Chine",
+      "recit": "Le processus de sélection est manipulé par le Dalaï Lama à des fins séparatistes.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-en-mongolie-un-gar%C3%A7on-de-11-ans-intronis%C3%A9-nouveau-chef-spirituel-bouddhiste"
+       },
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+       }
+      ]
+     },
+     {
+      "camp": "Mongolie",
+      "recit": "L'intronisation est une étape traditionnelle pour désigner le nouveau chef spirituel bouddhiste du pays.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-en-mongolie-un-gar%C3%A7on-de-11-ans-intronis%C3%A9-nouveau-chef-spirituel-bouddhiste"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La Chine percevra cet événement comme un acte politique hostile.",
+     "raison": "La Chine a déjà exprimé son ire lors de la présentation publique de l'enfant en 2023.",
+     "confiance": "moyenne",
+     "porte_sur": "interprétation ou prévision"
+    },
+    "reactions": [
+     {
+      "pays": "Chine",
+      "reaction": "Réprobation diplomatique officielle.",
+      "appui": "Pékin accuse le chef tibétain de séparatisme."
+     }
+    ],
+    "chaine": [
+     "Intronisation spirituelle",
+     "Déclenchement de l'opposition de Pékin",
+     "Tensions diplomatiques entre Oulan-Bator et la Chine"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Durcissement des relations économiques ou diplomatiques entre Pékin et Oulan-Bator.",
+      "echeance": "Moyen terme",
+      "signal": "Baisse des échanges commerciaux ou des annonces restrictives chinoises."
+     }
+    ],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 6,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "En Mongolie, un garçon de 11 ans intronisé nouveau chef spirituel bouddhiste",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-en-mongolie-un-gar%C3%A7on-de-11-ans-intronis%C3%A9-nouveau-chef-spirituel-bouddhiste"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "lien": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "lien": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "lien": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "An 11-year-old boy is Mongolia's new spiritual leader",
+     "lien": "https://www.euronews.com/2026/12/29/an-11-year-old-boy-is-mongolias-new-spiritual-leader"
+    }
+   ],
+   "suivi": "add9dd5404",
+   "depuis": "2026-12-30",
+   "statut": "terminé"
+  },
+  {
+   "id": "29f5aca863",
+   "titre_source": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+   "titre": "Loi américaine restreignant l'exportation de puces IA vers la Chine",
+   "phrase": "Le Congrès américain a adopté une loi restreignant l'exportation de puces IA avancées vers la Chine, incluant Hong Kong et Macao.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 72,
+   "theme": "tech et IA",
+   "pays": [
+    "États-Unis",
+    "Chine"
+   ],
+   "zones": [
+    "Chine",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "La loi « Export Controls Modernisation Act » de 2026 est devenue applicable sans la signature du président Donald Trump. Elle vise directement les puces d'intelligence artificielle avancées et les modèles ouverts chinois. Pékin étudie des mesures de rétorsion potentielles, notamment dans le secteur pharmaceutique.",
+    "pourquoi": "Washington souhaite ralentir le développement technologique chinois dans le domaine de l'IA et sécuriser son avantage compétitif.",
+    "termes": [
+     {
+      "anglais": "Export controls",
+      "francais": "Contrôles à l'exportation"
+     },
+     {
+      "anglais": "Retaliation",
+      "francais": "Rétorsion"
+     },
+     {
+      "anglais": "Chip",
+      "francais": "Puce électronique"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les restrictions sont nécessaires pour maintenir la sécurité technologique et limiter la montée en puissance militaire de la Chine.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+       }
+      ]
+     },
+     {
+      "camp": "Chine",
+      "recit": "Les contrôles sont une entrave injustifiée qui pourrait entraîner des représailles sur des secteurs vitaux comme l'industrie pharmaceutique.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us"
+       },
+       {
+        "nom": "NPR",
+        "lien": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La Chine mettra en place des mesures de rétorsion ciblées.",
+     "raison": "La Chine a explicitement identifié des secteurs sensibles comme les ingrédients pharmaceutiques pour répondre aux pressions américaines.",
+     "confiance": "moyenne",
+     "porte_sur": "interprétation ou prévision"
+    },
+    "reactions": [
+     {
+      "pays": "Chine",
+      "reaction": "Envisage des contre-mesures économiques.",
+      "appui": "L'expertise académique chinoise cite les ingrédients pharmaceutiques et transformateurs comme leviers."
+     }
+    ],
+    "chaine": [
+     "Vote de la loi américaine",
+     "Blocage des puces d'IA",
+     "Réponse chinoise par des restrictions sur les exportations de composants industriels",
+     "Risque de désorganisation des chaînes d'approvisionnement mondiales"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Guerre commerciale accrue dans les secteurs pharmaceutiques.",
+      "echeance": "Court terme",
+      "signal": "Annonce de restrictions de licences d'exportation chinoises sur les principes actifs pharmaceutiques."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 5,
+   "sources": [
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Hong Kong’s legal system is the best response to US chip curbs",
+     "lien": "https://www.scmp.com/opinion/hong-kong-opinion/article/3379561/hong-kongs-legal-system-best-response-us-chip-curbs"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "‘More powerful than rare earths’: China has plenty of ways to hit back at the US",
+     "lien": "https://www.scmp.com/news/china/diplomacy/article/3379655/more-powerful-rare-earths-china-has-plenty-ways-hit-back-us"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?",
+     "lien": "https://www.scmp.com/tech/tech-war/article/3379673/us-chip-bill-targets-chinas-open-weight-ai-models-can-washington-curb-their-rise"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "China may prioritize relationship despite rhetoric on U.S. export-control bills",
+     "lien": "https://www.npr.org/2026/12/29/nx-s1-6093912/china-us-export-control-response"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "‘Muddled middle’: the US AI chip dilemma – restrict China’s rise or keep selling to it?",
+     "lien": "https://www.scmp.com/tech/tech-war/article/3379638/muddled-middle-us-ai-chip-dilemma-restrict-chinas-rise-or-keep-selling-it"
+    }
+   ],
+   "suivi": "b6e8b4911c",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "35497d308d",
+   "titre_source": "US: Powerful storm kills several people on East Coast",
+   "titre": "Tempêtes meurtrières aux États-Unis",
+   "phrase": "Une tempête hivernale a fait plusieurs morts sur la côte Est des États-Unis tandis que la côte Ouest se prépare à des inondations.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 72,
+   "theme": "catastrophes",
+   "pays": [
+    "États-Unis"
+   ],
+   "zones": [
+    "France et UE",
+    "Monde",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Une forte tempête, dite « nor'easter », a frappé le nord-est des États-Unis, causant des décès, des coupures d'électricité massives et des annulations de vols. Parallèlement, la côte Ouest fait face à une nouvelle série de tempêtes menaçant de provoquer des inondations significatives.",
+    "pourquoi": "Ces phénomènes météorologiques extrêmes affectent simultanément les deux côtes, perturbant les infrastructures critiques et la circulation.",
+    "termes": [
+     {
+      "anglais": "Nor'easter",
+      "francais": "Tempête du nord-est"
+     },
+     {
+      "anglais": "Power outages",
+      "francais": "Coupures d'électricité"
+     },
+     {
+      "anglais": "Severe weather",
+      "francais": "Conditions météorologiques extrêmes"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les tempêtes causent des dommages matériels importants et des pertes humaines dues aux chutes d'arbres et aux inondations.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+       },
+       {
+        "nom": "CBS News",
+        "lien": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les bilans humains et matériels vont s'alourdir avec les nouvelles tempêtes à l'Ouest.",
+     "raison": "La prévision météorologique annonce une succession de tempêtes puissantes pour la côte Ouest.",
+     "confiance": "moyenne",
+     "porte_sur": "interprétation ou prévision"
+    },
+    "reactions": [],
+    "chaine": [
+     "Tempête",
+     "Dégâts matériels",
+     "Interruption de services",
+     "Urgence de secours"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Déclaration d'état d'urgence dans les États touchés par les inondations.",
+      "echeance": "Court terme",
+      "signal": "Déploiement de la garde nationale."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Four dead after storms in US northeast as West Coast braces for severe weather",
+     "lien": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+    },
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+     "lien": "https://www.cbsnews.com/video/noreaster-leaves-several-dead-while-west-braces-cascade-of-storms/"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "US: Powerful storm kills several people on East Coast",
+     "lien": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250"
+    }
+   ],
+   "suivi": "35497d308d",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "3195c57b84",
+   "titre_source": "République du Congo : Denis Sassou Nguesso gracie Jean-Marie Michel Mokoko et André Okombi Salissa",
+   "titre": "Libération d'opposants politiques au Congo-Brazzaville",
+   "phrase": "Les opposants Jean-Marie Michel Mokoko et André Okombi Salissa ont été libérés suite à une grâce présidentielle au Congo-Brazzaville.",
+   "niveau": "confirmé",
+   "raison": "3 sources indépendantes",
+   "importance": 68,
+   "theme": "géopolitique",
+   "pays": [
+    "République du Congo"
+   ],
+   "zones": [
+    "Afrique",
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Deux figures majeures de l'opposition congolaise, condamnés à vingt ans de prison après la présidentielle de 2016, ont recouvré la liberté le 29 décembre. Le président Denis Sassou Nguesso leur a accordé une grâce présidentielle.",
+    "pourquoi": "Cette décision marque une évolution notable dans la gestion des figures politiques opposées au pouvoir en place.",
+    "termes": [
+     {
+      "anglais": "Presidential pardon",
+      "francais": "Grâce présidentielle"
+     },
+     {
+      "anglais": "Opposition",
+      "francais": "Opposition"
+     },
+     {
+      "anglais": "Prisoner",
+      "francais": "Détenu"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Congo-Brazzaville",
+      "recit": "Les opposants ont bénéficié d'une grâce présidentielle et sont désormais libres.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison"
+       },
+       {
+        "nom": "Jeune Afrique",
+        "lien": "https://www.jeuneafrique.com/1874542/politique/republique-du-congo-denis-sassou-nguesso-gracie-jean-marie-michel-mokoko-et-andre-okombi-salissa/"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Cette libération vise à apaiser le climat politique interne.",
+     "raison": "L'acte de grâce présidentielle est un levier classique de décrispation politique.",
+     "confiance": "moyenne",
+     "porte_sur": "interprétation ou prévision"
+    },
+    "reactions": [],
+    "chaine": [
+     "Grâce présidentielle",
+     "Libération",
+     "Réorganisation potentielle de l'opposition"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Réintégration des opposants dans la vie politique publique.",
+      "echeance": "Moyen terme",
+      "signal": "Déclarations publiques ou réunions des intéressés."
+     }
+    ],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Congo-Brazzaville : libération de Jean-Marie Michel Mokoko et André Okombi Salissa, figures de l’opposition graciées par le président Denis Sassou Nguesso",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Congo: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
+     "lien": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison"
+    },
+    {
+     "nom": "Jeune Afrique",
+     "type": "prive",
+     "etat": "",
+     "titre": "République du Congo : Denis Sassou Nguesso gracie Jean-Marie Michel Mokoko et André Okombi Salissa",
+     "lien": "https://www.jeuneafrique.com/1874542/politique/republique-du-congo-denis-sassou-nguesso-gracie-jean-marie-michel-mokoko-et-andre-okombi-salissa/"
+    }
+   ],
+   "suivi": "3195c57b84",
+   "depuis": "2026-12-30",
+   "statut": "terminé"
+  },
+  {
+   "id": "cc983f885e",
+   "titre_source": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
+   "titre": "Donald Trump aligne la position américaine sur celle de Pékin concernant Taïwan",
+   "phrase": "Le président américain Donald Trump a affirmé que l'île de Taïwan fait partie de la Chine, s'alignant sur la doctrine diplomatique de Pékin.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 68,
+   "theme": "géopolitique",
+   "pays": [
+    "Taïwan",
+    "Chine",
+    "États-Unis"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "À la suite de rencontres répétées avec Xi Jinping en 2026, Donald Trump a déclaré en décembre que Taïwan est une partie intégrante de la Chine. Cette position marque un changement notable dans la rhétorique américaine, correspondant aux objectifs diplomatiques de Pékin.",
+    "pourquoi": "Pékin cherche à imposer internationalement sa vision de l'unicité de la Chine, incluant Taïwan, pour légitimer sa souveraineté sur l'île.",
+    "termes": [
+     {
+      "anglais": "One China policy",
+      "francais": "Politique d'une seule Chine"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Pékin",
+      "recit": "La reconnaissance du statut de Taïwan comme partie de la Chine par Washington confirme le succès des discussions diplomatiques menées avec les États-Unis.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html"
+       }
+      ]
+     },
+     {
+      "camp": "États-Unis",
+      "recit": "Le président américain a publiquement affirmé que l'île fait partie de la Chine, s'éloignant de l'ambiguïté stratégique habituelle.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le président américain a formellement reconnu la position chinoise sur Taïwan suite à une série d'entretiens avec son homologue chinois.",
+     "raison": "Les déclarations répétées du président Trump en décembre 2026 corroborent ce changement de posture diplomatique.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Taïwan",
+      "reaction": "Risque de vive inquiétude diplomatique face à la perte du soutien explicite des États-Unis.",
+      "appui": "Le changement de position des États-Unis fragilise la souveraineté actuelle de l'île."
+     }
+    ],
+    "chaine": [
+     "Déclaration de Trump sur le statut de Taïwan",
+     "Affaiblissement du soutien américain à Taïwan",
+     "Renforcement de la position diplomatique chinoise"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Pékin accentue la pression militaire ou économique sur Taïwan, se sentant encouragé par Washington.",
+      "echeance": "À court terme",
+      "signal": "Exercices militaires accrus autour de l'île."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/29/taiwan-une-petite-phrase-apres-l-autre-donald-trump-cede-a-la-chine-sur-le-statut-de-l-ile_6826272_3210.html"
+    }
+   ],
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "1693014156",
+   "titre_source": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens",
+   "titre": "Record de vols de cryptomonnaies par la Corée du Nord",
+   "phrase": "La Corée du Nord a dérobé un montant record de 7 milliards de dollars en cryptomonnaies au cours de l'année 2026.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 65,
+   "theme": "macroéconomie",
+   "pays": [
+    "Corée du Nord"
+   ],
+   "zones": [
+    "France et UE",
+    "Inde"
+   ],
+   "analyse": {
+    "resume": "Les renseignements sud-coréens ont révélé que Pyongyang a atteint un niveau inédit de vols de cryptomonnaies en 2026. Ce bilan, estimé à 7 milliards de dollars, est en forte progression grâce à l'utilisation de l'intelligence artificielle et à des attaques complexes. Il s'agit d'une tendance annuelle constante pour le régime nord-coréen.",
+    "pourquoi": "Ces activités illicites servent probablement au financement du régime et à contourner les sanctions internationales.",
+    "termes": [
+     {
+      "anglais": "Cryptocurrency",
+      "francais": "Cryptomonnaie"
+     },
+     {
+      "anglais": "Hackers",
+      "francais": "Pirates informatiques"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Corée du Sud (renseignements)",
+      "recit": "Pyongyang a orchestré des vols record de 7 milliards de dollars en cryptomonnaies via ses hackers en 2026.",
+      "sources": [
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La Corée du Nord a intensifié ses cyberattaques financières pour pallier ses difficultés économiques.",
+     "raison": "Les rapports des services de renseignement sud-coréens convergent vers une augmentation systématique et technologique des vols.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Corée du Sud",
+      "reaction": "Renforcement de la surveillance des infrastructures numériques.",
+      "appui": "Le rapport des renseignements sud-coréens documente le montant total des vols."
+     }
+    ],
+    "chaine": [
+     "Développement de capacités cyber nord-coréennes",
+     "Vols de cryptomonnaies",
+     "Financement du régime par contournement des sanctions"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Durcissement des régulations internationales sur les plateformes d'échange crypto.",
+      "echeance": "2027",
+      "signal": "Nouvelles sanctions ciblées par l'ONU ou les États-Unis."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "North Korea stole record $7 billion in cryptocurrency in 2026: Seoul",
+     "lien": "https://www.thehindu.com/news/international/north-korea-stole-record-7-billion-in-cryptocurrency-in-2026-seoul/article71871154.ece"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261229-l-ann%C3%A9e-2026-marqu%C3%A9e-par-un-record-de-vols-de-cryptomonnaies-par-des-hackers-nord-cor%C3%A9ens"
+    }
+   ],
+   "suivi": "1693014156",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "0a0f02bf20",
+   "titre_source": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+   "titre": "Troubles au Bangladesh suite au retour avorté d'Hasina",
+   "phrase": "Les violences au Bangladesh après la tentative de retour de l'ex-Première ministre Sheikh Hasina ont fait 17 morts et entraîné un déploiement militaire.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 65,
+   "theme": "conflits",
+   "pays": [
+    "Bangladesh"
+   ],
+   "zones": [
+    "Chine",
+    "Inde"
+   ],
+   "analyse": {
+    "resume": "La tentative de retour au pays de l'ancienne dirigeante Sheikh Hasina, exilée en Inde, a provoqué une vague de violence dans un quart des districts du Bangladesh. Les affrontements ont causé la mort de 17 personnes et conduit à de nombreuses arrestations, incluant des personnalités publiques. L'armée a été déployée pour rétablir l'ordre dans plusieurs zones touchées.",
+    "pourquoi": "La tentative de retour d'Hasina a ravivé les tensions politiques et les risques de représailles contre ses partisans.",
+    "termes": [
+     {
+      "anglais": "Unrest",
+      "francais": "Troubles/Agitation"
+     },
+     {
+      "anglais": "Ousted",
+      "francais": "Chassé du pouvoir"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorités bangladaises",
+      "recit": "Les violences ont éclaté autour de la tentative de retour d'Hasina, nécessitant un déploiement de l'armée pour contenir les affrontements.",
+      "sources": [
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le pays traverse une phase de forte instabilité politique liée à l'héritage du gouvernement déchu.",
+     "raison": "La coordination des déploiements militaires dans plusieurs districts indique une crise sécuritaire d'ampleur nationale.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Inde",
+      "reaction": "L'Inde doit gérer la situation de l'ex-Première ministre sur son sol.",
+      "appui": "Hasina se trouvait en Inde avant de tenter son retour."
+     }
+    ],
+    "chaine": [
+     "Tentative de retour d'Hasina",
+     "Affrontements entre partisans et opposants",
+     "Déploiement de l'armée",
+     "Rétablissement de l'ordre"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Poursuite de la répression et des arrestations ciblées.",
+      "echeance": "Semaines à venir",
+      "signal": "Nombre d'arrestations supplémentaires."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+     "lien": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return",
+     "lien": "https://www.scmp.com/news/asia/south-asia/article/3379713/deaths-rise-17-bangladesh-unrest-over-hasinas-failed-return"
+    }
+   ],
+   "suivi": "4ee68949cb",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "42f2274c36",
+   "titre_source": "Russian Urals crude is selling at its steepest discount since 2022 — more than $40 a barrel below benchmark oil prices",
+   "titre": "Chute des prix du pétrole russe",
+   "phrase": "Le pétrole russe se vend désormais à moins de 50 dollars le baril, atteignant une décote record face aux cours mondiaux.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 62,
+   "theme": "marchés",
+   "pays": [
+    "Russie"
+   ],
+   "zones": [
+    "Monde",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Les cours du brut russe Urals subissent une décote dépassant 40 dollars par rapport aux références mondiales, atteignant des niveaux inédits depuis 2022. Cette baisse réduit considérablement les revenus pétroliers de Moscou, essentiels pour financer ses dépenses militaires. La situation fragilise davantage les finances publiques russes dans un contexte de sanctions économiques prolongées.",
+    "pourquoi": "Cette chute des prix s'explique par les sanctions internationales et les conditions du marché mondial, limitant la capacité de la Russie à vendre son pétrole au prix fort.",
+    "termes": [
+     {
+      "anglais": "Urals",
+      "francais": "Brut russe"
+     },
+     {
+      "anglais": "Discount",
+      "francais": "Décote"
+     },
+     {
+      "anglais": "Benchmark",
+      "francais": "Référence"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Analystes et sources exilées",
+      "recit": "Les dépenses budgétaires russes ont largement dépassé les prévisions initiales, et la chute des prix du pétrole menace la viabilité du financement de la guerre.",
+      "sources": [
+       {
+        "nom": "OilPrice",
+        "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
+       },
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/29/russian-urals-crude-is-selling-at-its-steepest-discount-since-2022-more-than-40-a-barrel-below-benchmark-oil-prices"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les revenus pétroliers russes sont en chute libre, ce qui impose une pression accrue sur le budget de guerre.",
+     "raison": "La convergence des données sur la décote du pétrole et le dépassement budgétaire massif confirme un déséquilibre financier.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Baisse du prix de vente du pétrole russe",
+     "Diminution des recettes budgétaires de l'État russe",
+     "Accroissement du déficit budgétaire malgré les dépenses militaires élevées"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Réduction des dépenses publiques non militaires pour pallier le manque de recettes.",
+      "echeance": "2027",
+      "signal": "Annonce de coupes budgétaires dans les secteurs sociaux."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russian Urals crude is selling at its steepest discount since 2022 — more than $40 a barrel below benchmark oil prices",
+     "lien": "https://meduza.io/en/news/2026/12/29/russian-urals-crude-is-selling-at-its-steepest-discount-since-2022-more-than-40-a-barrel-below-benchmark-oil-prices"
+    }
+   ],
+   "suivi": "42f2274c36",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "9b9eb47c90",
+   "titre_source": "Russia overshoots its 2026 budget by 4.5 trillion rubles amid massive spending on the war in Ukraine",
+   "titre": "Dépassement budgétaire en Russie en 2026",
+   "phrase": "Le budget russe 2026 dépasse les prévisions de dépenses de 4 500 milliards de roubles en raison du financement de la guerre en Ukraine.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 62,
+   "theme": "macroéconomie",
+   "pays": [
+    "Russie",
+    "Ukraine"
+   ],
+   "zones": [
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Le ministre russe des Finances Anton Siluanov a révélé que les dépenses publiques ont excédé les prévisions initiales de 4 500 milliards de roubles pour l'année 2026. Alors que le gouvernement met en avant une exécution budgétaire globalement satisfaisante, ce dépassement massif est attribué aux coûts élevés de l'effort militaire en Ukraine.",
+    "pourquoi": "Le financement prolongé du conflit armé pèse lourdement sur les finances publiques russes malgré les revenus d'exportation.",
+    "termes": [
+     {
+      "anglais": "federal budget",
+      "francais": "budget fédéral"
+     },
+     {
+      "anglais": "overshoot",
+      "francais": "dépassement"
+     },
+     {
+      "anglais": "spending",
+      "francais": "dépenses"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Russie (source officielle)",
+      "recit": "Le gouvernement souligne une exécution budgétaire meilleure que prévu et confirme les revenus perçus.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/economy/2243115"
+       }
+      ]
+     },
+     {
+      "camp": "Médias d'opposition en exil",
+      "recit": "Le gouvernement a dépassé ses prévisions de dépenses de 4 500 milliards de roubles, principalement à cause du coût de la guerre en Ukraine.",
+      "sources": [
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/29/russia-overshoots-its-2026-budget-by-4-5-trillion-rubles-amid-massive-spending-on-the-war-in-ukraine"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les dépenses militaires ont entraîné un dépassement budgétaire significatif.",
+     "raison": "La concordance des sources sur l'annonce du ministre des Finances confirme la réalité du déficit par rapport aux plans initiaux.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Financement continu du conflit",
+     "Augmentation des dépenses militaires",
+     "Dépassement du plafond budgétaire prévu",
+     "Pression sur les réserves financières de l'État"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Augmentation de la pression fiscale pour combler le déficit",
+      "echeance": "2027",
+      "signal": "Annonce de nouvelles taxes ou emprunts obligataires."
+     },
+     {
+      "scenario": "Réduction des dépenses civiles au profit de l'effort de guerre",
+      "echeance": "2027",
+      "signal": "Coupes budgétaires dans les services sociaux ou infrastructures non militaires."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [
+    "Chiffre non retrouvé tel quel dans les extraits : 4500"
+   ],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russian federal budget implemented better than expected — Deputy PM",
+     "lien": "https://tass.com/economy/2243115"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russia overshoots its 2026 budget by 4.5 trillion rubles amid massive spending on the war in Ukraine",
+     "lien": "https://meduza.io/en/news/2026/12/29/russia-overshoots-its-2026-budget-by-4-5-trillion-rubles-amid-massive-spending-on-the-war-in-ukraine"
+    }
+   ],
+   "suivi": "9b9eb47c90",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "fba7125b2d",
+   "titre_source": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+   "titre": "Arrestation d'un homme d'affaires lié au gouvernement Maduro",
+   "phrase": "Un homme d'affaires vénézuélien a été arrêté aux États-Unis pour blanchiment d'argent et corruption liée à des contrats publics sous Nicolas Maduro.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 60,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Venezuela"
+   ],
+   "zones": [
+    "Chine",
+    "Moyen-Orient"
+   ],
+   "analyse": {
+    "resume": "Walid Badih El Hage a été arrêté par les autorités américaines à Miami. Il est accusé d'avoir participé à un système de corruption exploitant un programme d'aide alimentaire vénézuélien destiné aux populations vulnérables.",
+    "pourquoi": "Les États-Unis poursuivent les individus accusés d'avoir détourné des fonds publics vénézuéliens via des systèmes de blanchiment.",
+    "termes": [
+     {
+      "anglais": "Money laundering",
+      "francais": "Blanchiment d'argent"
+     },
+     {
+      "anglais": "Bribery",
+      "francais": "Corruption"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Département de la Justice des États-Unis",
+      "recit": "L'individu est impliqué dans un système de corruption et de blanchiment d'argent visant à s'enrichir indûment sur des fonds d'aide alimentaire.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'accusé a utilisé des contrats d'État vénézuéliens pour blanchir de l'argent.",
+     "raison": "Les poursuites engagées par le Département de la Justice reposent sur des preuves accumulées par des task forces fédérales.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+     "lien": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, DoJ says",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379737/us-arrests-venezuelan-businessman-maduro-ties-money-laundering-charges-doj-says"
+    }
+   ],
+   "suivi": "fba7125b2d",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "359330d5f7",
+   "titre_source": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica",
+   "titre": "Attaque meurtrière contre une église au Mozambique",
+   "phrase": "Au moins 34 personnes ont été tuées lors d'une attaque armée contre une église dans la province de Niassa au Mozambique.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Mozambique"
+   ],
+   "zones": [
+    "Amérique latine"
+   ],
+   "analyse": {
+    "resume": "Une attaque perpétrée par des hommes armés a eu lieu le 20 décembre contre un édifice religieux. L'organisation Aid to the Church in Need a confirmé le bilan d'au moins 34 victimes.",
+    "pourquoi": "La région fait face à une instabilité persistante liée à des groupes armés, visant régulièrement les populations civiles.",
+    "termes": [],
+    "versions": [
+     {
+      "camp": "Aid to the Church in Need",
+      "recit": "Une attaque armée a causé la mort de 34 personnes au sein d'une église dans le nord du pays.",
+      "sources": [
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homens-armados-matam-ao-menos-34-pessoas-em-ataque-a-igreja-em-mocambique-diz-organizacao-catolica.shtml"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'attaque est survenue dans un contexte de violence armée dans le nord du Mozambique.",
+     "raison": "Rapport émanant d'une organisation internationale basée sur le terrain.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homens-armados-matam-ao-menos-34-pessoas-em-ataque-a-igreja-em-mocambique-diz-organizacao-catolica.shtml"
+    }
+   ],
+   "suivi": "359330d5f7",
+   "depuis": "2026-12-30",
+   "statut": "terminé"
+  },
+  {
+   "id": "739dd3f235",
+   "titre_source": "Wyoming declares state of emergency after flood of cyberattacks",
+   "titre": "État d'urgence au Wyoming suite à des cyberattaques",
+   "phrase": "Le Wyoming a déclaré l'état d'urgence après une série de cyberattaques ayant touché ses systèmes gouvernementaux au cours du mois de décembre 2026.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "tech et IA",
+   "pays": [
+    "États-Unis"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "L'État américain du Wyoming a officiellement décrété l'état d'urgence lundi. Cette décision fait suite à une vague de cyberattaques visant les infrastructures gouvernementales, dont la plus récente a eu lieu ce mois-ci.",
+    "pourquoi": "L'accumulation d'attaques informatiques contre les services publics a nécessité une réponse administrative exceptionnelle pour sécuriser les systèmes de l'État.",
+    "termes": [
+     {
+      "anglais": "state of emergency",
+      "francais": "état d'urgence"
+     },
+     {
+      "anglais": "cyberattacks",
+      "francais": "cyberattaques"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorités du Wyoming",
+      "recit": "Les autorités ont déclaré l'état d'urgence en réponse à des attaques informatiques répétées affectant les systèmes gouvernementaux.",
+      "sources": [
+       {
+        "nom": "BleepingComputer",
+        "lien": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des systèmes critiques du gouvernement du Wyoming ont été compromis par des cyberattaques.",
+     "raison": "La déclaration officielle d'un état d'urgence par une autorité publique atteste de la gravité des incidents informatiques subis.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Cyberattaques sur les systèmes du Wyoming",
+     "Déclaration de l'état d'urgence",
+     "Renforcement des mesures de sécurité numérique et enquête"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Découverte de l'origine des attaques (groupes cybercriminels ou acteurs étatiques).",
+      "echeance": "prochaines semaines",
+      "signal": "Communication officielle des agences de cybersécurité fédérales ou étatiques."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [
+    "Chiffre non retrouvé tel quel dans les extraits : 2026"
+   ],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "BleepingComputer",
+     "type": "prive",
+     "etat": "",
+     "titre": "Wyoming declares state of emergency after flood of cyberattacks",
+     "lien": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    }
+   ],
+   "suivi": "739dd3f235",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "b058dcf083",
+   "titre_source": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+   "titre": "Seatrium remporte un contrat de 2,3 milliards de dollars pour un projet GNL au Mexique",
+   "phrase": "Le groupe singapourien Seatrium a décroché un contrat de 2,3 milliards de dollars pour construire des barges de production de GNL au Mexique.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "macroéconomie",
+   "pays": [
+    "Singapour",
+    "Mexique"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "La firme d'ingénierie Seatrium a signé un contrat de plus de 2,3 milliards de dollars avec LNG Alliance. Le projet consiste à réaliser l'ingénierie, la construction et l'installation de deux barges de traitement pour un site de GNL situé à Sonora, au Mexique.",
+    "pourquoi": "Ce projet vise à renforcer les capacités de production de gaz naturel liquéfié (GNL) au Mexique grâce à l'expertise offshore de Seatrium.",
+    "termes": [
+     {
+      "anglais": "LNG (Liquefied Natural Gas)",
+      "francais": "GNL (Gaz Naturel Liquéfié)"
+     },
+     {
+      "anglais": "EPCIC (Engineering, procurement, construction, installation and commissioning)",
+      "francais": "Ingénierie, approvisionnement, construction, installation et mise en service"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Seatrium",
+      "recit": "L'entreprise a sécurisé un contrat majeur pour l'exécution d'un projet GNL au Mexique avec un début des travaux prévu pour 2027.",
+      "sources": [
+       {
+        "nom": "gCaptain",
+        "lien": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Seatrium construira deux barges de traitement GNL pour le projet Amigo au Mexique.",
+     "raison": "L'annonce d'un contrat commercial par une entreprise cotée constitue une information financière directe.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Signature du contrat entre Seatrium et LNG Alliance",
+     "Début des travaux en 2027",
+     "Livraison des infrastructures en 2029"
+    ],
+    "entreprises": [
+     {
+      "nom": "Seatrium",
+      "effet": "positif",
+      "pourquoi": "Le groupe sécurise un contrat significatif pour son carnet de commandes sur le long terme."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Respect du calendrier de construction pour une mise en service en 2029.",
+      "echeance": "2029",
+      "signal": "Communication sur les étapes clés de la construction des barges."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "gCaptain",
+     "type": "prive",
+     "etat": "",
+     "titre": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project",
+     "lien": "https://gcaptain.com/singapores-seatrium-bags-over-2-3-billion-contract-for-mexico-lng-project/"
+    }
+   ],
+   "suivi": "b058dcf083",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "3ad0e3679b",
+   "titre_source": "Astronauts complete spacewalk to repair ISS cooling system",
+   "titre": "Réparation réussie du système de refroidissement de l'ISS",
+   "phrase": "Des astronautes ont achevé avec succès trois sorties dans l'espace pour réparer une pompe de refroidissement défectueuse de la Station spatiale internationale.",
+   "niveau": "confirmé",
+   "raison": "5 sources indépendantes",
+   "importance": 58,
+   "theme": "tech et IA",
+   "pays": [],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Monde",
+    "Moyen-Orient",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Les astronautes Anil Menon (NASA) et Joshua Kutryk (Agence spatiale canadienne) ont finalisé le remplacement d'une pompe de refroidissement en panne depuis le 21 décembre. Cette troisième sortie extravéhiculaire a permis de restaurer le fonctionnement normal de la station.",
+    "pourquoi": "Le système de refroidissement est vital pour maintenir les équipements de la station à une température opérationnelle.",
+    "termes": [
+     {
+      "anglais": "spacewalk",
+      "francais": "sortie dans l'espace"
+     },
+     {
+      "anglais": "cooling system",
+      "francais": "système de refroidissement"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "NASA",
+      "recit": "Les astronautes ont complété avec succès la réparation de la boucle de refroidissement défectueuse de l'ISS lors de trois sorties.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+       },
+       {
+        "nom": "CBS News",
+        "lien": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La réparation du système de refroidissement est terminée.",
+     "raison": "La NASA a officiellement confirmé que le système est à nouveau opérationnel après les vérifications.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Panne de la pompe de refroidissement le 21 décembre",
+     "Réalisation de trois sorties dans l'espace",
+     "Restauration du système de refroidissement"
+    ],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 5,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Astronauts complete spacewalk to repair ISS cooling system",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+     "lien": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+    },
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "Astronauts conduct 3rd spacewalk to fix space station pump",
+     "lien": "https://www.cbsnews.com/news/spacewalkers-restore-normal-cooling-space-station-pump-replacement/"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Astronauts successfully replace cooling pump on International Space Station, Nasa says",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379727/astronauts-successfully-replace-cooling-pump-international-space-station-nasa-says"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Two astronauts successfully replace International Space Station cooling pump",
+     "lien": "https://www.euronews.com/2026/12/29/astronauts-conduct-third-spacewalk-to-fix-international-space-station-pump"
+    }
+   ],
+   "suivi": "3ad0e3679b",
+   "depuis": "2026-12-30",
+   "statut": "terminé"
+  },
+  {
+   "id": "e072a2b668",
+   "titre_source": "Russia will raise tariffs on coffee, seafood, and sweets from ‘unfriendly’ countries in the new year",
+   "titre": "La Russie augmente les droits de douane pour les pays « inamicaux »",
+   "phrase": "La Russie va augmenter les taxes d'importation sur le café, les fruits de mer et les confiseries en provenance des pays considérés comme « inamicaux ».",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 58,
+   "theme": "macroéconomie",
+   "pays": [
+    "Russie"
+   ],
+   "zones": [
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Le gouvernement russe a décrété une hausse des droits de douane sur plusieurs produits alimentaires importés. Cette mesure concerne les pays qualifiés d'« inamicaux » par Moscou. Les nouvelles taxes entreront en vigueur quelques jours après la publication officielle du texte.",
+    "pourquoi": "Cette décision vise à limiter l'importation de produits issus de pays ayant imposé des sanctions à la Russie.",
+    "termes": [
+     {
+      "anglais": "unfriendly countries",
+      "francais": "pays inamicaux"
+     },
+     {
+      "anglais": "import duties",
+      "francais": "droits de douane"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Russie",
+      "recit": "Le gouvernement russe annonce officiellement la hausse des tarifs douaniers pour protéger son économie des pays hostiles.",
+      "sources": [
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/30/russia-will-raise-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-in-the-new-year"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/economy/2243087"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La hausse des taxes est un fait établi par le gouvernement russe.",
+     "raison": "La mesure a été publiée sur le portail officiel des informations juridiques du pays.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Augmentation des droits de douane",
+     "Hausse des prix de vente pour les consommateurs russes",
+     "Baisse potentielle des volumes d'importation depuis les pays visés"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Réduction de la diversité des produits alimentaires disponibles en Russie.",
+      "echeance": "Premier trimestre 2027",
+      "signal": "Disparition de certaines marques étrangères dans les rayons."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russia will raise tariffs on coffee, seafood, and sweets from ‘unfriendly’ countries in the new year",
+     "lien": "https://meduza.io/en/news/2026/12/30/russia-will-raise-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-in-the-new-year"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russia increases duties for seafood, confectionery from unfriendly countries — ministry",
+     "lien": "https://tass.com/economy/2243087"
+    }
+   ],
+   "suivi": "e072a2b668",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "489bb32fdc",
+   "titre_source": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+   "titre": "Forte croissance économique prévue pour les Émirats arabes unis en 2027",
+   "phrase": "La Banque centrale des Émirats arabes unis prévoit une croissance économique de 9,4 % en 2027 grâce à une hausse de la production pétrolière.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 58,
+   "theme": "macroéconomie",
+   "pays": [
+    "Émirats arabes unis"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Les Émirats arabes unis anticipent une accélération significative de leur économie pour l'année 2027. Cette croissance repose sur une augmentation de la production de pétrole et de gaz, ainsi qu'un dynamisme du secteur non pétrolier. Le pays a quitté l'OPEP en 2026 pour accroître ses capacités d'exportation.",
+    "pourquoi": "Le pays cherche à maximiser ses revenus énergétiques en toute indépendance après avoir quitté le cartel pétrolier durant la crise du détroit d'Ormuz.",
+    "termes": [
+     {
+      "anglais": "hydrocarbon economy",
+      "francais": "économie des hydrocarbures"
+     },
+     {
+      "anglais": "GDP growth",
+      "francais": "croissance du PIB"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Banque centrale des Émirats arabes unis",
+      "recit": "L'économie connaîtra un rebond massif en 2027 dû à la liberté retrouvée dans la gestion de la production pétrolière.",
+      "sources": [
+       {
+        "nom": "Rigzone",
+        "lien": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true"
+       },
+       {
+        "nom": "OilPrice",
+        "lien": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les autorités émiraties prévoient une croissance économique élevée en 2027 liée à l'augmentation de leur capacité pétrolière.",
+     "raison": "Ces projections sont communiquées officiellement par la Banque centrale du pays.",
+     "confiance": "moyenne",
+     "porte_sur": "interprétation ou prévision"
+    },
+    "reactions": [],
+    "chaine": [
+     "Sortie de l'OPEP",
+     "Augmentation de la capacité de production pétrolière",
+     "Croissance du PIB prévue en 2027"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Pression accrue sur les cours mondiaux du pétrole en raison d'une offre émiratie plus abondante.",
+      "echeance": "Tout au long de 2027",
+      "signal": "Données mensuelles sur les niveaux d'exportations pétrolières des EAU."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "Rigzone",
+     "type": "prive",
+     "etat": "",
+     "titre": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+     "lien": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+     "lien": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html"
+    }
+   ],
+   "suivi": "489bb32fdc",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "4b50998e5c",
+   "titre_source": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+   "titre": "Attaque meurtrière contre des militaires camerounais",
+   "phrase": "Douze militaires camerounais ont été tués par le groupe djihadiste Iswap dans le nord du Cameroun.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 58,
+   "theme": "conflits",
+   "pays": [
+    "Cameroun"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Une attaque attribuée à l'État islamique en Afrique de l'Ouest (Iswap) a causé la mort de douze soldats au Cameroun. Les victimes faisaient partie de la force multinationale du bassin du lac Tchad. Le ministère de la Défense a confirmé le bilan de cette attaque survenue samedi dernier.",
+    "pourquoi": "L'Iswap multiplie les incursions armées dans cette région où plusieurs pays coordonnent leurs efforts contre les groupes issus de Boko Haram.",
+    "termes": [
+     {
+      "anglais": "joint task force",
+      "francais": "force mixte"
+     },
+     {
+      "anglais": "insurgency",
+      "francais": "insurrection"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Ministère de la Défense du Cameroun",
+      "recit": "Douze militaires engagés dans la force mixte régionale ont péri dans une attaque menée par le groupe terroriste Iswap.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le décès de douze militaires est confirmé par le ministère de la Défense.",
+     "raison": "Il s'agit d'une annonce officielle des autorités militaires nationales.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Nigeria",
+      "reaction": "Renforcement probable des patrouilles le long de la frontière commune.",
+      "appui": "Le Nigeria participe à la force mixte de la commission du bassin du lac Tchad."
+     },
+     {
+      "pays": "Tchad",
+      "reaction": "Intensification des opérations coordonnées dans la zone.",
+      "appui": "Le Tchad est membre de la même force multinationale."
+     }
+    ],
+    "chaine": [
+     "Attaque de l'Iswap",
+     "Morts de soldats de la force mixte",
+     "Réaction militaire coordonnée"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Augmentation des opérations de ratissage dans la zone du bassin du lac Tchad.",
+      "echeance": "Début 2027",
+      "signal": "Communication des forces armées locales sur de nouvelles opérations."
+     }
+    ],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+     "lien": "https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays"
+    }
+   ],
+   "suivi": "57d262d0bd",
+   "depuis": "2026-12-28",
+   "statut": "terminé"
+  },
+  {
+   "id": "1c689c6e65",
+   "titre_source": "Cote d'Ivoire: Côte d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
+   "titre": "Déploiement de soldats ivoiriens en Haïti",
+   "phrase": "La Côte d'Ivoire déploie 750 soldats en Haïti pour participer à une mission internationale de lutte contre les gangs.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 58,
+   "theme": "conflits",
+   "pays": [
+    "Côte d'Ivoire",
+    "Haïti"
+   ],
+   "zones": [
+    "Afrique"
+   ],
+   "analyse": {
+    "resume": "La Côte d'Ivoire envoie un contingent de 750 soldats en Haïti. Cette mission s'inscrit dans le cadre d'une force multinationale soutenue par les Nations unies. Il s'agit de la première opération extérieure de l'armée ivoirienne hors du continent africain.",
+    "pourquoi": "Le pays répond à un appel international pour aider à rétablir la sécurité face à la violence des gangs en Haïti.",
+    "termes": [
+     {
+      "anglais": "contingent",
+      "francais": "contingent"
+     },
+     {
+      "anglais": "gang violence",
+      "francais": "violence des gangs"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Gouvernement ivoirien",
+      "recit": "La Côte d'Ivoire participe à une force internationale de maintien de la paix en Haïti sous mandat de l'ONU.",
+      "sources": [
+       {
+        "nom": "AllAfrica",
+        "lien": "https://allafrica.com/stories/202612290165.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le déploiement des troupes ivoiriennes est confirmé comme faisant partie d'une force multinationale.",
+     "raison": "L'information est rapportée par des sources médiatiques internationales.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Décision de participer à la mission",
+     "Déploiement physique des troupes",
+     "Participation active aux opérations de police en Haïti"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Implication prolongée des forces ivoiriennes dans la stabilisation du pays.",
+      "echeance": "Courant 2027",
+      "signal": "Bilans de sécurité en Haïti et rapports des Nations unies sur la force multinationale."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Cote d'Ivoire: Côte d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
+     "lien": "https://allafrica.com/stories/202612290165.html"
+    }
+   ],
+   "suivi": "c70d5aab88",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "3109c5ac47",
+   "titre_source": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+   "titre": "Collaboration énergétique entre l'Inde et les États-Unis au Venezuela",
+   "phrase": "L'Inde rejoint un projet stratégique américain visant à restructurer le secteur pétrolier vénézuélien sous influence de Washington suite à l'éviction de Nicolás Maduro.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 58,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Inde",
+    "Venezuela"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "L'administration Trump cherche à réorganiser les marchés mondiaux de l'énergie en trois blocs d'influence. Dans ce cadre, l'Inde s'est associée aux États-Unis pour participer à la relance du secteur pétrolier et gazier au Venezuela après le départ de Nicolás Maduro en janvier. Cette initiative s'inscrit dans la volonté américaine de consolider un bloc énergétique sous influence directe de Washington.",
+    "pourquoi": "L'Inde cherche à sécuriser ses besoins énergétiques tandis que les États-Unis visent à renforcer leur contrôle sur les ressources pétrolières de l'hémisphère américain.",
+    "termes": [
+     {
+      "anglais": "oil power play",
+      "francais": "jeu de pouvoir pétrolier"
+     },
+     {
+      "anglais": "great oil market reset",
+      "francais": "grande réinitialisation du marché pétrolier"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les États-Unis orchestrent une nouvelle dynamique énergétique régionale après le changement de régime au Venezuela pour asseoir leur influence.",
+      "sources": [
+       {
+        "nom": "OilPrice",
+        "lien": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'Inde intègre le bloc énergétique promu par les États-Unis au Venezuela.",
+     "raison": "L'article mentionne explicitement l'adhésion de l'Inde à cette stratégie américaine dans le cadre de la réorganisation mondiale des marchés pétroliers.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Venezuela",
+      "reaction": "L'opposition ou les structures héritées du gouvernement Maduro pourraient contester ou s'adapter à cette nouvelle mainmise extérieure.",
+      "appui": "Le changement de régime et l'intervention américaine dictent la nouvelle donne politique."
+     }
+    ],
+    "chaine": [
+     "Changement de régime au Venezuela",
+     "Initiative énergétique des États-Unis",
+     "Adhésion de l'Inde au projet",
+     "Restructuration du secteur pétrolier vénézuélien"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Augmentation rapide de la production pétrolière vénézuélienne sous supervision américaine.",
+      "echeance": "12 mois",
+      "signal": "Reprise des investissements étrangers massifs dans les infrastructures pétrolières locales."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+     "lien": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html"
+    }
+   ],
+   "suivi": "3109c5ac47",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "a11b6af21f",
+   "titre_source": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026",
+   "titre": "Accident d'avion au Nigeria",
+   "phrase": "Une enquête est ouverte après le crash d'un avion XEJet près d'Owerri, l'un des sept incidents aériens majeurs enregistrés au Nigeria en 2026.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 58,
+   "theme": "catastrophes",
+   "pays": [
+    "Nigeria"
+   ],
+   "zones": [
+    "Afrique"
+   ],
+   "analyse": {
+    "resume": "L'Autorité de l'aviation civile du Nigeria apporte son soutien technique à l'enquête dirigée par le NSIB concernant le crash d'un avion XEJet. Cet événement porte à sept le nombre d'incidents aériens graves recensés dans le pays au cours de l'année 2026. Ces accidents ont causé la mort de plusieurs dizaines de personnes.",
+    "pourquoi": "Il s'agit d'une procédure standard pour déterminer les responsabilités techniques lors d'un accident mortel.",
+    "termes": [
+     {
+      "anglais": "aviation regulator",
+      "francais": "autorité de régulation aérienne"
+     },
+     {
+      "anglais": "crash probe",
+      "francais": "enquête sur un crash"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorités nigérianes",
+      "recit": "Les autorités ont annoncé le lancement d'une enquête technique sous l'égide du NSIB pour le dernier accident.",
+      "sources": [
+       {
+        "nom": "AllAfrica",
+        "lien": "https://allafrica.com/stories/202612290237.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'accident est survenu près d'Owerri et fait partie d'une série d'incidents aériens en 2026.",
+     "raison": "Les articles rapportent des données factuelles sur les incidents aériens au Nigeria en 2026.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Nigeria",
+      "reaction": "Renforcement du contrôle de sécurité",
+      "appui": "Le régulateur participe activement à l'enquête pour éviter la répétition de tels accidents."
+     }
+    ],
+    "chaine": [
+     "Accident aérien",
+     "Ouverture d'une enquête",
+     "Pression sur les régulateurs pour améliorer la sécurité"
+    ],
+    "entreprises": [
+     {
+      "nom": "XEJet",
+      "effet": "négatif",
+      "pourquoi": "L'entreprise est impliquée dans un crash mortel faisant l'objet d'une enquête officielle."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Publication du rapport d'enquête sur le crash",
+      "echeance": "2027",
+      "signal": "Déclaration officielle du NSIB"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Nigeria: Civil Aviation Authority Pledges Support for XEJet Crash Probe",
+     "lien": "https://allafrica.com/stories/202612290237.html"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026",
+     "lien": "https://allafrica.com/stories/202612290264.html"
+    }
+   ],
+   "suivi": "21b8e0bfd9",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "36ae43a39e",
+   "titre_source": "After sweeping victories, Serbia's Student List must now get to work",
+   "titre": "Victoire présidentielle en Serbie",
+   "phrase": "Radomir Saicic, issu du mouvement étudiant, a remporté l'élection présidentielle serbe et doit désormais former son gouvernement.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "géopolitique",
+   "pays": [
+    "Serbie"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "L'universitaire Radomir Saicic a été déclaré vainqueur des élections présidentielles en Serbie après une campagne menée par un mouvement étudiant. Le nouveau président fait face à son premier défi majeur : la transition vers l'exercice du pouvoir exécutif.",
+    "pourquoi": "Il s'agit d'un changement politique significatif en Serbie suite à la victoire d'un mouvement de contestation étudiant.",
+    "termes": [
+     {
+      "anglais": "presidential election",
+      "francais": "élection présidentielle"
+     },
+     {
+      "anglais": "student-led movement",
+      "francais": "mouvement dirigé par des étudiants"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Médias internationaux",
+      "recit": "Radomir Saicic a remporté une victoire nette et entame la phase de formation du gouvernement.",
+      "sources": [
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Radomir Saicic est le président élu de la Serbie.",
+     "raison": "L'information est rapportée comme un fait établi suite aux élections.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Victoire électorale",
+     "Formation du gouvernement",
+     "Mise en œuvre des réformes promises par le mouvement étudiant"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Formation réussie du gouvernement",
+      "echeance": "Premier trimestre 2027",
+      "signal": "Nomination d'un Premier ministre par Saicic"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "After sweeping victories, Serbia's Student List must now get to work",
+     "lien": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128"
+    }
+   ],
+   "suivi": "d6900843c4",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "093acb9ac5",
+   "titre_source": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga",
+   "titre": "Combats en Centrafrique",
+   "phrase": "Des combats meurtriers ont opposé l'armée centrafricaine et ses alliés russes au groupe armé PRNC dans la région de la Vakaga.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "conflits",
+   "pays": [
+    "République centrafricaine",
+    "Russie"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Le 28 décembre 2026, des affrontements ont éclaté dans le Nord-Est de la Centrafrique entre les forces gouvernementales appuyées par des alliés russes et le groupe rebelle PRNC. Ce mouvement est issu de l'ex-Seleka et était déjà présent lors des violences de juin à Am Dafock. Le ministère de la Défense et le groupe armé ont tous deux publié des communiqués divergents.",
+    "pourquoi": "Ces combats s'inscrivent dans une instabilité persistante dans les zones frontalières impliquant des groupes armés et les forces de sécurité nationale.",
+    "termes": [
+     {
+      "anglais": "armed groups",
+      "francais": "groupes armés"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Forces armées centrafricaines et alliés russes",
+      "recit": "Le ministère de la Défense nationale a publié un communiqué présentant sa version des faits sur les événements.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261229-centrafrique-nouveaux-combats-meurtriers-dans-la-r%C3%A9gion-de-la-vakaga"
+       }
+      ]
+     },
+     {
+      "camp": "PRNC",
+      "recit": "Le groupe armé a publié un communiqué pour donner sa propre version des combats.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261229-centrafrique-nouveaux-combats-meurtriers-dans-la-r%C3%A9gion-de-la-vakaga"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des affrontements ont eu lieu dans la région de la Vakaga.",
+     "raison": "La source confirme l'existence de communiqués contradictoires émanant des deux parties engagées dans les combats.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [
+    "Chiffre non retrouvé tel quel dans les extraits : 2026"
+   ],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga",
+     "lien": "https://www.rfi.fr/fr/afrique/20261229-centrafrique-nouveaux-combats-meurtriers-dans-la-r%C3%A9gion-de-la-vakaga"
+    }
+   ],
+   "suivi": "4dfa1fc05b",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "5b926aec32",
+   "titre_source": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+   "titre": "Tensions commerciales Brésil-UE",
+   "phrase": "Le Brésil menace de prendre des mesures de réciprocité suite à l'interdiction par l'UE de ses exportations de viande et de miel.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "macroéconomie",
+   "pays": [
+    "Brésil",
+    "Union européenne"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "L'Union européenne a interdit l'importation de viande et de miel en provenance du Brésil. En réponse, Brasilia dénonce une mesure discriminatoire. Le gouvernement brésilien envisage désormais des recours juridiques et des mesures de rétorsion.",
+    "pourquoi": "Le Brésil cherche à protéger ses intérêts agricoles et conteste la conformité des barrières sanitaires ou normatives imposées par l'UE.",
+    "termes": [
+     {
+      "anglais": "retaliatory measures",
+      "francais": "mesures de rétorsion"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Brésil",
+      "recit": "Le gouvernement considère les restrictions européennes comme discriminatoires et injustifiées.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'UE a suspendu les importations de viande et de miel brésiliens.",
+     "raison": "La menace de réciprocité de Brasilia confirme l'existence d'une restriction commerciale préalable imposée par l'UE.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Interdiction des exportations brésiliennes par l'UE",
+     "Menaces de réciprocité par le Brésil",
+     "Risque de contentieux devant l'OMC"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Ouverture d'une procédure de règlement des différends à l'OMC",
+      "echeance": "Dans les prochains mois",
+      "signal": "Déclaration officielle de plainte auprès de l'organisation"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html"
+    }
+   ],
+   "suivi": "5b926aec32",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  },
+  {
+   "id": "d8dd890f2a",
+   "titre_source": "Sudan: WFP reaches fewer people as funding falls short",
+   "titre": "Crise alimentaire au Soudan",
+   "phrase": "Le Programme alimentaire mondial a réduit son aide à 900 000 personnes au Soudan en raison d'un manque de financements.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "géopolitique",
+   "pays": [
+    "Soudan"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Le Programme alimentaire mondial (PAM) a annoncé une diminution drastique de ses opérations au Soudan, pays en proie à la guerre. Près de 900 000 personnes ne reçoivent plus l'assistance nécessaire dans des zones pourtant menacées par la famine. Le déficit budgétaire est la cause directe de cette réduction d'aide.",
+    "pourquoi": "Les besoins humanitaires massifs liés au conflit ne sont plus couverts par les contributions internationales, forçant les agences onusiennes à prioriser leurs interventions.",
+    "termes": [
+     {
+      "anglais": "funding shortfalls",
+      "francais": "déficits de financement"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Programme alimentaire mondial",
+      "recit": "L'institution confirme la réduction de l'assistance alimentaire faute de fonds suffisants.",
+      "sources": [
+       {
+        "nom": "ONU Info",
+        "lien": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'aide alimentaire du PAM au Soudan est en baisse.",
+     "raison": "Le PAM, organisme responsable, communique officiellement sur ce retrait d'assistance.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Manque de fonds internationaux",
+     "Réduction de l'aide humanitaire",
+     "Dégradation de l'état nutritionnel des populations",
+     "Augmentation du risque de famine"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Déclaration de zones de famine par l'ONU",
+      "echeance": "À court terme",
+      "signal": "Rapports des agences humanitaires sur les taux de mortalité"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "corrigé à la relecture",
+   "problemes": [
+    "Le résumé indique \"Près d'un million de personnes\" alors que l'article mentionne précisément \"900,000 people\"."
+   ],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "ONU Info",
+     "type": "institution",
+     "etat": "",
+     "titre": "Sudan: WFP reaches fewer people as funding falls short",
+     "lien": "https://news.un.org/feed/view/en/story/2026/12/1169086"
+    }
+   ],
+   "suivi": "d8dd890f2a",
+   "depuis": "2026-12-30",
+   "statut": "nouveau"
+  }
+ ],
+ "silencieux": [
+  "Critique virulente de Donald Trump contre la Réserve fédérale",
+  "Bilan annuel des violences de genre en 2026",
+  "Bousculade mortelle au Stade militaire de Yaoundé",
+  "Alerte de l'OMS sur les risques de la pollution de l'air intérieur",
+  "Fusillade dans un temple sikh en Californie",
+  "Dernières livraisons de GNL russe vers l'Union européenne avant l'interdiction",
+  "Reprise des hostilités entre Israël et le Hezbollah",
+  "Rencontre trilatérale Chine-Russie-États-Unis",
+  "Tensions diplomatiques et militaires entre les États-Unis et l'Iran",
+  "Saddam Haftar nommé chef de l'ANL"
+ ],
+ "sources_ok": 29,
+ "sources_total": 30
+}

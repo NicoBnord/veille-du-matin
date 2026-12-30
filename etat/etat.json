@@ -9,54 +9,294 @@
    "dernier_jour": "2026-12-28"
   },
   "indianexpress": {
-   "jours": 2,
-   "dernier_jour": "2026-12-29"
+   "jours": 3,
+   "dernier_jour": "2026-12-30"
   },
   "gdelt": {
-   "jours": 2,
-   "dernier_jour": "2026-12-29"
+   "jours": 3,
+   "dernier_jour": "2026-12-30"
   }
  },
  "evenements": [
   {
    "suivi": "ba0e9bf42c",
    "depuis": "2026-12-28",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fini": false,
-   "titre": "Frappes américaines sur Cuba et rupture des relations diplomatiques",
-   "titre_source": "U.S. launches military strike on Cuba, warns against retaliation"
+   "titre": "Assouplissement des restrictions aériennes américaines sur Cuba",
+   "titre_source": "US strikes on Havana unjustified, unprovoked — Cuban UN envoy"
   },
   {
-   "suivi": "6b2934fdf7",
+   "suivi": "9b31dc8547",
    "depuis": "2026-12-28",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fini": false,
-   "titre": "Poutine admet qu'un missile russe a pénétré dans l'espace aérien de la Finlande",
-   "titre_source": "Putin admits responsibility for missile entering Finland, blames ‘technical malfunction’"
+   "titre": "Attaque massive de missiles russes sur Kiev avant la trêve",
+   "titre_source": "Russia planning massive attack before New Year truce, Zelenskyy warns"
   },
   {
    "suivi": "20296f737c",
    "depuis": "2026-12-28",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fini": false,
-   "titre": "Le bilan des morts à Gaza atteint 75 000 personnes selon le ministère de la Santé",
+   "titre": "Bilan des victimes à Gaza atteint 75 000 morts",
    "titre_source": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas"
   },
   {
    "suivi": "957ea4de5a",
    "depuis": "2026-12-29",
-   "vu": "2026-12-29",
+   "vu": "2026-12-30",
    "fini": false,
-   "titre": "Nouvelles attaques de pétroliers et de transporteurs de gaz dans le détroit d'Ormuz",
-   "titre_source": "Another Qatari LNG Carrier Hit in the Strait of Hormuz"
+   "titre": "Tensions persistantes dans le détroit d'Ormuz",
+   "titre_source": "Iran war live: Trump says US ‘not fighting very much, just hanging around’"
   },
   {
-   "suivi": "9b31dc8547",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
+   "suivi": "5766f4c12a",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
    "fini": false,
-   "titre": "Frappes russes meurtrières en Ukraine et préparation d'un échange de prisonniers",
-   "titre_source": "Ukraine: la Russie poursuit ses frappes avant la trêve du Nouvel An et fait plusieurs morts"
+   "titre": "Vol de secrets de fabrication des modèles d'IA Gemini de Google",
+   "titre_source": "Google confirms hackers stole Gemini 4 AI model code in breach"
+  },
+  {
+   "suivi": "f2bd40e1fb",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Bilan 2026 des décès de migrants vers l'Espagne",
+   "titre_source": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says"
+  },
+  {
+   "suivi": "6b2934fdf7",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": true,
+   "titre": "Regrets de Poutine après l'incursion d'un missile en Finlande",
+   "titre_source": "A rare near-apology from Putin – but was Finland incursion really an accident?"
+  },
+  {
+   "suivi": "cd7e53c7a3",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Escalade des frappes entre la coalition saoudienne et les Houthis",
+   "titre_source": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
+  },
+  {
+   "suivi": "dc7033dcab",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Audition des dirigeants de l'IA devant le Congrès américain",
+   "titre_source": "Musk, Zuckerberg, Altman and others to face US Congress AI hearing"
+  },
+  {
+   "suivi": "223cf27e3b",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Désignation d'Alberto Feijóo pour former le gouvernement espagnol",
+   "titre_source": "Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo"
+  },
+  {
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Condamnation de l'agression éthiopienne par la Ligue arabe",
+   "titre_source": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne"
+  },
+  {
+   "suivi": "add9dd5404",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": true,
+   "titre": "Intronisation d'un nouveau chef bouddhiste en Mongolie",
+   "titre_source": "Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa"
+  },
+  {
+   "suivi": "b6e8b4911c",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Loi américaine restreignant l'exportation de puces IA vers la Chine",
+   "titre_source": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?"
+  },
+  {
+   "suivi": "35497d308d",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Tempêtes meurtrières aux États-Unis",
+   "titre_source": "US: Powerful storm kills several people on East Coast"
+  },
+  {
+   "suivi": "3195c57b84",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": true,
+   "titre": "Libération d'opposants politiques au Congo-Brazzaville",
+   "titre_source": "République du Congo : Denis Sassou Nguesso gracie Jean-Marie Michel Mokoko et André Okombi Salissa"
+  },
+  {
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Donald Trump aligne la position américaine sur celle de Pékin concernant Taïwan",
+   "titre_source": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île"
+  },
+  {
+   "suivi": "1693014156",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Record de vols de cryptomonnaies par la Corée du Nord",
+   "titre_source": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens"
+  },
+  {
+   "suivi": "4ee68949cb",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Troubles au Bangladesh suite au retour avorté d'Hasina",
+   "titre_source": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return"
+  },
+  {
+   "suivi": "42f2274c36",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Chute des prix du pétrole russe",
+   "titre_source": "Russian Urals crude is selling at its steepest discount since 2022 — more than $40 a barrel below benchmark oil prices"
+  },
+  {
+   "suivi": "9b9eb47c90",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Dépassement budgétaire en Russie en 2026",
+   "titre_source": "Russia overshoots its 2026 budget by 4.5 trillion rubles amid massive spending on the war in Ukraine"
+  },
+  {
+   "suivi": "fba7125b2d",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Arrestation d'un homme d'affaires lié au gouvernement Maduro",
+   "titre_source": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro"
+  },
+  {
+   "suivi": "359330d5f7",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": true,
+   "titre": "Attaque meurtrière contre une église au Mozambique",
+   "titre_source": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica"
+  },
+  {
+   "suivi": "739dd3f235",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "État d'urgence au Wyoming suite à des cyberattaques",
+   "titre_source": "Wyoming declares state of emergency after flood of cyberattacks"
+  },
+  {
+   "suivi": "b058dcf083",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Seatrium remporte un contrat de 2,3 milliards de dollars pour un projet GNL au Mexique",
+   "titre_source": "Singapore’s Seatrium Bags Over $2.3 Billion Contract for Mexico LNG Project"
+  },
+  {
+   "suivi": "3ad0e3679b",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": true,
+   "titre": "Réparation réussie du système de refroidissement de l'ISS",
+   "titre_source": "Astronauts complete spacewalk to repair ISS cooling system"
+  },
+  {
+   "suivi": "e072a2b668",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "La Russie augmente les droits de douane pour les pays « inamicaux »",
+   "titre_source": "Russia will raise tariffs on coffee, seafood, and sweets from ‘unfriendly’ countries in the new year"
+  },
+  {
+   "suivi": "489bb32fdc",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Forte croissance économique prévue pour les Émirats arabes unis en 2027",
+   "titre_source": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027"
+  },
+  {
+   "suivi": "57d262d0bd",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": true,
+   "titre": "Attaque meurtrière contre des militaires camerounais",
+   "titre_source": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays"
+  },
+  {
+   "suivi": "c70d5aab88",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Déploiement de soldats ivoiriens en Haïti",
+   "titre_source": "Cote d'Ivoire: Côte d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs"
+  },
+  {
+   "suivi": "3109c5ac47",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Collaboration énergétique entre l'Inde et les États-Unis au Venezuela",
+   "titre_source": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play"
+  },
+  {
+   "suivi": "21b8e0bfd9",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Accident d'avion au Nigeria",
+   "titre_source": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026"
+  },
+  {
+   "suivi": "d6900843c4",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Victoire présidentielle en Serbie",
+   "titre_source": "After sweeping victories, Serbia's Student List must now get to work"
+  },
+  {
+   "suivi": "4dfa1fc05b",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Combats en Centrafrique",
+   "titre_source": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga"
+  },
+  {
+   "suivi": "5b926aec32",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Tensions commerciales Brésil-UE",
+   "titre_source": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »"
+  },
+  {
+   "suivi": "d8dd890f2a",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-30",
+   "fini": false,
+   "titre": "Crise alimentaire au Soudan",
+   "titre_source": "Sudan: WFP reaches fewer people as funding falls short"
   },
   {
    "suivi": "3c7ecbbeb9",
@@ -65,14 +305,6 @@
    "fini": false,
    "titre": "Critique virulente de Donald Trump contre la Réserve fédérale",
    "titre_source": "Trump calls Federal Reserve the 'biggest' enemy of the US, ahead of China and Russia, as he demands rate cuts"
-  },
-  {
-   "suivi": "d6900843c4",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Victoire de Radomir Saičić au premier tour de la présidentielle serbe",
-   "titre_source": "Serbia elects Student List candidate Radomir Saičić as president. He opposes sanctions against Russia."
   },
   {
    "suivi": "63c2acc6c9",
@@ -91,52 +323,12 @@
    "titre_source": "Nigeria : en pleine campagne présidentielle, les dons de nourriture tournent aux drames à répétition"
   },
   {
-   "suivi": "f2bd40e1fb",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Morts de migrants en tentant de rejoindre l'Espagne en 2026",
-   "titre_source": "5.735 personas perdieron la vida en 2026 intentando llegar a España; 510 eran menores"
-  },
-  {
-   "suivi": "4dfa1fc05b",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Attaque armée dans le nord-ouest du Nigeria",
-   "titre_source": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally"
-  },
-  {
-   "suivi": "cd7e53c7a3",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Attaques croisées entre les Houthis et l'Arabie saoudite",
-   "titre_source": "Houthi Attack Kills 2, Injures Dozens in Riyadh"
-  },
-  {
    "suivi": "06feaa489e",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Alerte de l'OMS sur les risques de la pollution de l'air intérieur",
    "titre_source": "Report warns hidden indoor air pollution and cooking smoke raise lung cancer risk"
-  },
-  {
-   "suivi": "4ee68949cb",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Violences au Bangladesh et refus d'entrée de Sheikh Hasina",
-   "titre_source": "Bangladesh: «Sheikh Hasina n'est pas rentrée, mais tout le monde en parle»"
-  },
-  {
-   "suivi": "21b8e0bfd9",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Crash d'un avion d'XEJet près d'Owerri au Nigeria",
-   "titre_source": "Nigeria: Owerri Plane Crash - Four Dead, One Survivor As Faan Confirms Xejet Aircraft Accident"
   },
   {
    "suivi": "2d89cd1ef1",
@@ -147,60 +339,12 @@
    "titre_source": "Shooting at California Sikh temple leaves 1 dead, 5 wounded"
   },
   {
-   "suivi": "bed0d362b1",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Tensions frontalières et afflux de réfugiés entre le Soudan et l'Éthiopie",
-   "titre_source": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict"
-  },
-  {
    "suivi": "5dfa968fe7",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
    "fini": false,
    "titre": "Dernières livraisons de GNL russe vers l'Union européenne avant l'interdiction",
    "titre_source": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
-  },
-  {
-   "suivi": "57d262d0bd",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-28",
-   "fini": false,
-   "titre": "Attaque meurtrière contre l'armée tchadienne et médiation algérienne",
-   "titre_source": "Attaque meurtrière contre l'armée tchadienne: l'Algerie se pose en médiatrice entre le Niger et le Tchad"
-  },
-  {
-   "suivi": "8f7073d457",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Frappes américaines sur Cuba",
-   "titre_source": "Frappes américaines sur Cuba: «Le gouvernement cubain est prêt à tout négocier sauf sur sa domination politique»"
-  },
-  {
-   "suivi": "1eb2a4da9e",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Bilan des morts du conflit à Gaza",
-   "titre_source": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas"
-  },
-  {
-   "suivi": "27e789bef4",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Déclarations de Donald Trump sur Taïwan",
-   "titre_source": "Las palabras de Trump sobre Taiwán provocan rechazo y levantan suspicacias en la isla"
-  },
-  {
-   "suivi": "0918727ddd",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Tentative de retour avortée de Sheikh Hasina au Bangladesh",
-   "titre_source": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
   },
   {
    "suivi": "5854852f72",
@@ -219,22 +363,6 @@
    "titre_source": "China-Russia-US meeting significant for history of international relations — Wang Yi"
   },
   {
-   "suivi": "223cf27e3b",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Consultations pour la formation du gouvernement en Espagne",
-   "titre_source": "Spain’s king begins talks on forming new government after election defeat of Socialists"
-  },
-  {
-   "suivi": "b6e8b4911c",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Loi américaine sur le contrôle des exportations de puces",
-   "titre_source": "US chip bill poised to test China ties, with or without Trump’s signature: analysts"
-  },
-  {
    "suivi": "1528127f41",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
@@ -249,15 +377,7 @@
    "fini": false,
    "titre": "Saddam Haftar nommé chef de l'ANL",
    "titre_source": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye"
-  },
-  {
-   "suivi": "c70d5aab88",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Déploiement de militaires ivoiriens en Haïti",
-   "titre_source": "Haïti: l'armée ivoirienne déploie ses premiers effectifs au sein de la mission multinationale de répression des gangs"
   }
  ],
- "dernier_envoi": "2026-12-29"
+ "dernier_envoi": "2026-12-30"
 }
