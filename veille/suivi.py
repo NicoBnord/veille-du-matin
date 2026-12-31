@@ -44,7 +44,7 @@ def comparer(fiches: list[dict], memoire: list[dict], jour: str, jours_max: int,
         m = min(lies, key=lambda x: x["depuis"]) if lies else None
         f["suivi"], f["depuis"] = (m["suivi"], m["depuis"]) if m else (f["id"], jour)
         fini = bool(f["analyse"] and f["analyse"]["termine"])
-        f["statut"] = "terminé" if fini else ("évolution" if m else "nouveau")
+        f["statut"] = ("terminé" if fini else "évolution") if m else "nouveau"   # on ne « termine » que ce qu'on suivait
         nouvelle.append({"suivi": f["suivi"], "depuis": f["depuis"], "vu": jour, "fini": fini,
                          "titre": f["titre"], "titre_source": f["titre_source"],
                          "importance": f.get("importance", 0)})
