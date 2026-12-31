@@ -9,54 +9,398 @@
    "dernier_jour": "2026-12-28"
   },
   "indianexpress": {
-   "jours": 3,
-   "dernier_jour": "2026-12-30"
+   "jours": 4,
+   "dernier_jour": "2026-12-31"
   },
   "gdelt": {
-   "jours": 3,
-   "dernier_jour": "2026-12-30"
+   "jours": 4,
+   "dernier_jour": "2026-12-31"
   }
  },
  "evenements": [
   {
    "suivi": "ba0e9bf42c",
    "depuis": "2026-12-28",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "fini": false,
-   "titre": "Assouplissement des restrictions aériennes américaines sur Cuba",
-   "titre_source": "US strikes on Havana unjustified, unprovoked — Cuban UN envoy"
+   "titre": "Frappes américaines à Cuba et alerte de sécurité de Washington",
+   "titre_source": "DIRECT - Le président Miguel Diaz-Canel affirme que Cuba ne se rendra pas «face à l'empire»"
   },
   {
-   "suivi": "9b31dc8547",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-30",
+   "suivi": "f892d13745",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
    "fini": false,
-   "titre": "Attaque massive de missiles russes sur Kiev avant la trêve",
-   "titre_source": "Russia planning massive attack before New Year truce, Zelenskyy warns"
+   "titre": "Entrée en vigueur d'une trêve du Nouvel An entre la Russie et l'Ukraine",
+   "titre_source": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
   },
   {
-   "suivi": "20296f737c",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-30",
+   "suivi": "5766f4c12a",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
    "fini": false,
-   "titre": "Bilan des victimes à Gaza atteint 75 000 morts",
-   "titre_source": "Mortes em Gaza chegam a 75 mil desde início da guerra com Israel, diz Hamas"
+   "titre": "Pertes financières d'un milliard de dollars pour Woolworths après des cyberattaques",
+   "titre_source": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue"
+  },
+  {
+   "suivi": "1528127f41",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La présidence américaine évalue de nouvelles frappes militaires contre l'Iran",
+   "titre_source": "Trump reportedly mulling new attacks on Iran"
   },
   {
    "suivi": "957ea4de5a",
    "depuis": "2026-12-29",
-   "vu": "2026-12-30",
+   "vu": "2026-12-31",
    "fini": false,
-   "titre": "Tensions persistantes dans le détroit d'Ormuz",
-   "titre_source": "Iran war live: Trump says US ‘not fighting very much, just hanging around’"
+   "titre": "Explosions de pétroliers et record d'attaques dans le détroit d'Hormuz",
+   "titre_source": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz"
   },
   {
-   "suivi": "5766f4c12a",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-30",
+   "suivi": "cd7e53c7a3",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-31",
    "fini": false,
-   "titre": "Vol de secrets de fabrication des modèles d'IA Gemini de Google",
-   "titre_source": "Google confirms hackers stole Gemini 4 AI model code in breach"
+   "titre": "Attaques houthies et interception d'un missile à Riyad",
+   "titre_source": "Saudi air defenses shoot down missile launched from Yemen"
+  },
+  {
+   "suivi": "20296f737c",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Persistance des violences à Gaza malgré l'investiture de Gadi Eisenkot",
+   "titre_source": "Violência contra árabes cresce em Israel e reaviva lembranças do assassinato de premiê em 1995"
+  },
+  {
+   "suivi": "6b2934fdf7",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Entretien téléphonique entre Donald Trump et Vladimir Poutine au sujet de l'Ukraine",
+   "titre_source": "Trump says he discussed Ukraine with Putin"
+  },
+  {
+   "suivi": "5854852f72",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Frappe aérienne israélienne contre un véhicule au nord du Liban",
+   "titre_source": "Israel strikes northern Lebanon over alleged Hezbollah weapons"
+  },
+  {
+   "suivi": "05dedae823",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La Turquie retire ses systèmes S-400 russes pour se rapprocher du programme F-35",
+   "titre_source": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35"
+  },
+  {
+   "suivi": "325b6eb620",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La France envisage d'intercepter des missiles russes au-dessus de l'Ukraine",
+   "titre_source": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke"
+  },
+  {
+   "suivi": "1381455c48",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Hausse des températures mondiales en raison d'un épisode d'El Niño record",
+   "titre_source": "Global temperatures rise again as record-breaking El Niño wreaks havoc"
+  },
+  {
+   "suivi": "47e6c76547",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Avertissement du Kremlin à Elon Musk concernant les satellites Starlink",
+   "titre_source": "Kremlin warned Elon Musk that Russia could target Starlink satellites over Ukrainian strikes, WSJ reports"
+  },
+  {
+   "suivi": "1693014156",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La Corée du Nord accusée d'avoir volé un montant record de cryptomonnaies",
+   "titre_source": "North Korea stole a record €6.5 billion in cryptocurrency in 2026, Seoul claims"
+  },
+  {
+   "suivi": "fab6610438",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": true,
+   "titre": "Le Conseil constitutionnel valide l'essentiel du budget de la France pour 2027",
+   "titre_source": "Budget 2027 : avec le feu vert du Conseil constitutionnel, la France aura un budget au 31 décembre, une première depuis deux ans"
+  },
+  {
+   "suivi": "b173477fba",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Annonce de pourparlers de paix sur l'Ukraine à Abou Dhabi en janvier",
+   "titre_source": "Kremlin announces new round of Ukraine peace talks in January after Putin calls Trump"
+  },
+  {
+   "suivi": "aa4c3e0f25",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Frappes meurtrières attribuées à l'Ukraine dans la région de Koursk",
+   "titre_source": "Ukrainian strike on Russia’s Kursk region kills at least 10 people"
+  },
+  {
+   "suivi": "c61f6db2c1",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Engagement de la Chine et de la Russie à renforcer leurs liens en 2027",
+   "titre_source": "Xi Jinping expresses readiness to maintain close contact with Putin in 2027"
+  },
+  {
+   "suivi": "8fbebdb594",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": true,
+   "titre": "Condamnation à 10 ans de prison de l'ancien président panaméen Martinelli",
+   "titre_source": "Ex-Panama President hit with 10 year jail term for money laundering"
+  },
+  {
+   "suivi": "35497d308d",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Tempête hivernale et inondations violentes en Californie",
+   "titre_source": "Powerful winter storm unleashes floods across northern California"
+  },
+  {
+   "suivi": "21b8e0bfd9",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Décès de la seule survivante du crash d'un avion XEJet au Nigeria",
+   "titre_source": "Nigeria: Owerri Plane Crash - 7 Things to Know About Last Survivor, Pilot Benita Ndoms, As Keyamo Announces Her Death"
+  },
+  {
+   "suivi": "5a7d83ea3b",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La Réserve fédérale américaine envisage de nouvelles hausses de taux d'intérêt",
+   "titre_source": "Fed officials see further rate hikes amid US inflation concern, minutes show"
+  },
+  {
+   "suivi": "bb5359c954",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "UE : entrée en vigueur de l'interdiction de la déforestation importée",
+   "titre_source": "L’Union européenne interdit l’importation de produits liés à la déforestation"
+  },
+  {
+   "suivi": "9b31dc8547",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Rhétorique russe sur une menace de blocus de Kaliningrad par l'OTAN",
+   "titre_source": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist."
+  },
+  {
+   "suivi": "08428daaa5",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "États-Unis : taxe douanière de 15 % sur le cuivre raffiné",
+   "titre_source": "Trump impone un arancel del 15 % al cobre refinado importado desde enero"
+  },
+  {
+   "suivi": "dd701e58f1",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": true,
+   "titre": "USA : Snap conclut un accord judiciaire à 500 millions de dollars",
+   "titre_source": "Snap faces multimillion-dollar payout over youth addiction claims"
+  },
+  {
+   "suivi": "4424236277",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Baisse des prix du gaz européen au plus bas depuis août",
+   "titre_source": "Europe withdraws nearly 45% of gas injected into storage in summer in two months"
+  },
+  {
+   "suivi": "e072a2b668",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-31",
+   "fini": true,
+   "titre": "Hausse des droits de douane russes sur des produits importés",
+   "titre_source": "Russia Hikes Tariffs on Coffee, Seafood and Sweets From ‘Unfriendly’ Countries"
+  },
+  {
+   "suivi": "1f5976abcd",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Attaques quotidiennes signalées contre le réseau électrique allemand",
+   "titre_source": "German electricity grid faces hostile attacks ‘every day’"
+  },
+  {
+   "suivi": "5dfa968fe7",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Ralentissement des exportations du projet russe Yamal LNG",
+   "titre_source": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports"
+  },
+  {
+   "suivi": "e414d5883d",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Fin de mandat et retrait progressif de la FINUL au Liban",
+   "titre_source": "La FINUL concluye su mandato e inicia su retirada de Líbano en el plazo de un año"
+  },
+  {
+   "suivi": "e8bde5a884",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Un séisme de magnitude 6,8 frappe au large de l'île de Java en Indonésie",
+   "titre_source": "Un terremoto de magnitud 6,1 sacude el sur de la isla indonesia de Java"
+  },
+  {
+   "suivi": "1497b9879a",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La justice brésilienne refuse de réduire la peine de prison de Jair Bolsonaro",
+   "titre_source": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request"
+  },
+  {
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Le Soudan accuse l'Éthiopie de permettre des attaques de drones à sa frontière",
+   "titre_source": "Drone attack on Sudan near Ethiopia border kills cameraman"
+  },
+  {
+   "suivi": "96d586ade2",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Huit morts dans l'explosion et l'effondrement d'un immeuble en Allemagne",
+   "titre_source": "Explosão derruba prédio residencial e deixa ao menos oito mortos na Alemanha"
+  },
+  {
+   "suivi": "87d9c6503f",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La Grèce applique l'interdiction des réseaux sociaux pour les moins de 15 ans au 1er janvier",
+   "titre_source": "Social media bans for children: Which European countries are introducing restrictions in 2027?"
+  },
+  {
+   "suivi": "86c8d59063",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Explosion près de l'agence de sécurité nucléaire à Kiev",
+   "titre_source": "Explosion in Kiev damages servers of nuclear safety center"
+  },
+  {
+   "suivi": "588ccb0e50",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Hausse de la production pétrolière au Nigeria",
+   "titre_source": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year"
+  },
+  {
+   "suivi": "367353b6ed",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "L'Estonie renforce sa frontière face à l'activité militaire russe",
+   "titre_source": "Estonia prepares its border defenses, saying Russia is restoring World War II-era airfields less than 200 kilometers away"
+  },
+  {
+   "suivi": "4dfa1fc05b",
+   "depuis": "2026-12-29",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Bilan humain lourd au Zimbabwe suite aux intempéries",
+   "titre_source": "At least 32 people die in Zimbabwe since beginning of rainy season"
+  },
+  {
+   "suivi": "359330d5f7",
+   "depuis": "2026-12-30",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Plus de trente chrétiens décapités au Mozambique",
+   "titre_source": "Bishop says more than 30 Christians beheaded in Mozambique"
+  },
+  {
+   "suivi": "0a278d003f",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Bilan porté à 21 morts après l'explosion d'une usine d'armement en Serbie",
+   "titre_source": "Death toll from Serbian defense plant blast rises to 21 — Interior Ministry"
+  },
+  {
+   "suivi": "00207c6dbd",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Au moins 23 morts dans des avalanches au Jammu-et-Cachemire et au Ladakh",
+   "titre_source": "Death toll in avalanches in J&K, Ladakh touches 23; three others missing"
+  },
+  {
+   "suivi": "686b23e7f8",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Appel à des pourparlers en Papouasie après des émeutes ayant fait 62 morts",
+   "titre_source": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule"
+  },
+  {
+   "suivi": "48714640d1",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "La Russie affirme avoir pris une localité dans la région de Kharkiv",
+   "titre_source": "Russian troops liberate Revolyutsionnoye community in Kharkov Region over past day"
+  },
+  {
+   "suivi": "5b91d70bbc",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Demande de destitution des pouvoirs à Sinaloa après 3 700 meurtres en 2026",
+   "titre_source": "Somos exige al Senado declarar desaparición de poderes en Sinaloa tras más de 3 mil 700 asesinatos en 2026"
+  },
+  {
+   "suivi": "3d65e3beb6",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Manifestations étudiantes en Corée du Sud",
+   "titre_source": "Why are South Korean students protesting against another president?"
+  },
+  {
+   "suivi": "4e240b768b",
+   "depuis": "2026-12-31",
+   "vu": "2026-12-31",
+   "fini": false,
+   "titre": "Ralentissement des exportations de GNL de Yamal",
+   "titre_source": "Yamal LNG Exports Appear to Slow Ahead of Import Ban"
   },
   {
    "suivi": "f2bd40e1fb",
@@ -65,22 +409,6 @@
    "fini": false,
    "titre": "Bilan 2026 des décès de migrants vers l'Espagne",
    "titre_source": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says"
-  },
-  {
-   "suivi": "6b2934fdf7",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-30",
-   "fini": true,
-   "titre": "Regrets de Poutine après l'incursion d'un missile en Finlande",
-   "titre_source": "A rare near-apology from Putin – but was Finland incursion really an accident?"
-  },
-  {
-   "suivi": "cd7e53c7a3",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Escalade des frappes entre la coalition saoudienne et les Houthis",
-   "titre_source": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports"
   },
   {
    "suivi": "dc7033dcab",
@@ -99,14 +427,6 @@
    "titre_source": "Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo"
   },
   {
-   "suivi": "bed0d362b1",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Condamnation de l'agression éthiopienne par la Ligue arabe",
-   "titre_source": "Soudan: la Ligue arabe condamne à l'unanimité l'«agression» éthiopienne"
-  },
-  {
    "suivi": "add9dd5404",
    "depuis": "2026-12-30",
    "vu": "2026-12-30",
@@ -123,14 +443,6 @@
    "titre_source": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?"
   },
   {
-   "suivi": "35497d308d",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Tempêtes meurtrières aux États-Unis",
-   "titre_source": "US: Powerful storm kills several people on East Coast"
-  },
-  {
    "suivi": "3195c57b84",
    "depuis": "2026-12-30",
    "vu": "2026-12-30",
@@ -145,14 +457,6 @@
    "fini": false,
    "titre": "Donald Trump aligne la position américaine sur celle de Pékin concernant Taïwan",
    "titre_source": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île"
-  },
-  {
-   "suivi": "1693014156",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Record de vols de cryptomonnaies par la Corée du Nord",
-   "titre_source": "L'année 2026 marquée par un record de vols de cryptomonnaies par des hackers nord-coréens"
   },
   {
    "suivi": "4ee68949cb",
@@ -187,14 +491,6 @@
    "titre_source": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro"
   },
   {
-   "suivi": "359330d5f7",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-30",
-   "fini": true,
-   "titre": "Attaque meurtrière contre une église au Mozambique",
-   "titre_source": "Homens armados matam ao menos 34 pessoas em ataque a igreja em Moçambique, diz organização católica"
-  },
-  {
    "suivi": "739dd3f235",
    "depuis": "2026-12-30",
    "vu": "2026-12-30",
@@ -217,14 +513,6 @@
    "fini": true,
    "titre": "Réparation réussie du système de refroidissement de l'ISS",
    "titre_source": "Astronauts complete spacewalk to repair ISS cooling system"
-  },
-  {
-   "suivi": "e072a2b668",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "La Russie augmente les droits de douane pour les pays « inamicaux »",
-   "titre_source": "Russia will raise tariffs on coffee, seafood, and sweets from ‘unfriendly’ countries in the new year"
   },
   {
    "suivi": "489bb32fdc",
@@ -259,28 +547,12 @@
    "titre_source": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play"
   },
   {
-   "suivi": "21b8e0bfd9",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Accident d'avion au Nigeria",
-   "titre_source": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026"
-  },
-  {
    "suivi": "d6900843c4",
    "depuis": "2026-12-28",
    "vu": "2026-12-30",
    "fini": false,
    "titre": "Victoire présidentielle en Serbie",
    "titre_source": "After sweeping victories, Serbia's Student List must now get to work"
-  },
-  {
-   "suivi": "4dfa1fc05b",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Combats en Centrafrique",
-   "titre_source": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga"
   },
   {
    "suivi": "5b926aec32",
@@ -339,38 +611,6 @@
    "titre_source": "Shooting at California Sikh temple leaves 1 dead, 5 wounded"
   },
   {
-   "suivi": "5dfa968fe7",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Dernières livraisons de GNL russe vers l'Union européenne avant l'interdiction",
-   "titre_source": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low"
-  },
-  {
-   "suivi": "5854852f72",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Reprise des hostilités entre Israël et le Hezbollah",
-   "titre_source": "Liban: après les frappes israéliennes, le Hezbollah reprend sa mobilisation"
-  },
-  {
-   "suivi": "c61f6db2c1",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Rencontre trilatérale Chine-Russie-États-Unis",
-   "titre_source": "China-Russia-US meeting significant for history of international relations — Wang Yi"
-  },
-  {
-   "suivi": "1528127f41",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-29",
-   "fini": false,
-   "titre": "Tensions diplomatiques et militaires entre les États-Unis et l'Iran",
-   "titre_source": "Iran dismisses leaked US talks proposal as spin before ‘another attack’"
-  },
-  {
    "suivi": "39018ef03c",
    "depuis": "2026-12-29",
    "vu": "2026-12-29",
@@ -379,5 +619,5 @@
    "titre_source": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye"
   }
  ],
- "dernier_envoi": "2026-12-30"
+ "dernier_envoi": "2026-12-31"
 }
