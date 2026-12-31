@@ -133,7 +133,7 @@ def test_depuis_hier():
     j2 = [f("A2"), f("C1")]
     mem2, sil = suivi.comparer(j2, mem, "2026-01-02", 4, vec)
     assert [(x["statut"], x["depuis"]) for x in j2] == [("évolution", "2026-01-01"), ("nouveau", "2026-01-02")]
-    assert sil == ["B1"]
+    assert sil == []                                           # B1 : fait isolé d'un jour
     j2b = [f("A2"), f("C1")]                                   # relance le même jour : mêmes statuts
     suivi.comparer(j2b, mem2, "2026-01-02", 4, vec)
     assert [x["statut"] for x in j2b] == ["évolution", "nouveau"]
@@ -293,7 +293,7 @@ def test_suivi_par_ia_plusieurs_liens():
         def demander(self, *a):
             return {"liens": [{"avant": h, "aujourdhui": f} for h, f in (("H0", "F0"), ("H1", "F0"), ("H9", "F0"), ("H2", "aucun"))]}
     m, sil = suivi.comparer(f, mem, "2026-01-02", 4, lambda t: (np.eye(len(t)), .6, ""), lambda a, b: analyse.rapprocher(X(), a, b))
-    assert (f[0]["statut"], f[0]["depuis"]) == ("évolution", "2025-12-30") and sil == ["autre"]
+    assert (f[0]["statut"], f[0]["depuis"]) == ("évolution", "2025-12-30") and sil == []   # « autre » : fait isolé
     assert {x["suivi"] for x in m} == {"frappe", "autre"}
 
 
@@ -301,3 +301,28 @@ def test_lien_principal_rapporte_le_fait():
     v = [{"camp": "A", "recit": "r", "articles": ["M1.A2"]}]
     f = _un(_avec(versions=v, confirment=["M1.A2"]), *[art(i, titre=f"Titre {i}") for i in "abc"])[0]
     assert f["sources"][0]["nom"] == "b" and len(f["sources"]) == 3
+
+
+def test_note_recalculee_sur_les_vraies_sources():
+    """Le cas Woolworths : beaucoup d'articles voisins, deux sources seulement pour le fait."""
+    X = _avec(confirment=["M1.A1", "M1.A2"], hors_sujet=["M1.A3", "M1.A4", "M1.A5"])
+    f = _un(X, *[art(i, titre=f"Titre {i}") for i in "abcde"], importance=82, base=67)[0]
+    assert f["importance"] == 72 and len(f["sources"]) == 2
+
+
+def test_doublons_fusionnes():
+    class X:
+        def demander(self, *a):
+            return {"groupes": [["F0", "F1"], ["F2"], ["F9", "F2"]]}
+    fs = [{"titre": t, "phrase": "", "importance": i, "nb_articles": 1, "sources": [{"nom": n, "lien": n} for n in s]}
+          for t, i, s in (("Yamal A", 55, "a"), ("Yamal B", 58, "bc"), ("Autre", 60, "d"))]
+    r = analyse._dedoublonner(X(), fs)
+    assert [x["titre"] for x in r] == ["Yamal B", "Autre"] and len(r[0]["sources"]) == 3
+
+
+def test_section_en_bref():
+    f = lambda n, i: {"titre": n, "statut": "nouveau", "niveau": "probable", "theme": "énergie", "phrase": "p", "importance": i,
+                      "analyse": None, "sources": [{"lien": "https://x.test"}]}
+    m = "".join(page.messages_telegram({"date": "2026-01-01", "fiches": [f(f"Une{i}", 90) for i in range(5)] + [f("Gros", 60), f("Petit", 55)],
+                                        "avis": [], "silencieux": []}, ""))
+    assert m.index("Gros") < m.index("EN BREF") < m.index("Petit")

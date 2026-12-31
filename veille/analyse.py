@@ -33,6 +33,7 @@ S_FICHES = _obj(fiches=_liste(_obj(
     entreprises=_liste(_obj(nom=T, effet={"type": "string", "enum": ["positif", "négatif", "incertain"]}, pourquoi=T)),
     scenarios=_liste(_obj(scenario=T, echeance=T, signal=T)),
     termine={"type": "boolean"}, confirment=_liste(T), dementi_par=_liste(T))))
+S_DOUBLONS = _obj(groupes=_liste(_liste(T)))
 S_SUIVI = _obj(liens=_liste(_obj(avant=T, aujourdhui=T)))
 S_VERIF = _obj(verifications=_liste(_obj(
     id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
@@ -60,6 +61,7 @@ C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles
 - hors_sujet : id des articles qui parlent d'autre chose. Une page « en direct » ou une revue de presse mêle plusieurs
   sujets : n'en garde que ce qui concerne le titre. Ne mélange jamais deux événements dans une fiche.
 - fait_nouveau : faux si les articles ne sont qu'une analyse, une tribune, un bilan annuel, une statistique cumulée, un rapport ou un conseil général, ou une prévision.
+  Vrai si une épidémie, une guerre ou une catastrophe EN COURS franchit un seuil ou s'aggrave (exemple : 7 000 morts d'Ebola).
 - phrase : LE fait du jour en une phrase de 25 mots au plus, lisible seule.
 - titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
 - termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
@@ -80,6 +82,9 @@ C_VERIF = """Tu es le second relecteur. Compare chaque fiche à ses articles, ph
 chiffre, nom, lieu ou lien de cause du résumé ou des versions n'est pas dans les articles, ou si une incertitude
 a disparu. Lis aussi tous les titres : si un fait majeur et récent y figure et manque
 dans le résumé, c'est un problème. Liste les problèmes. resume_corrige : résumé corrigé, fidèle aux articles (recopie le résumé s'il est bon)."""
+C_DOUBLONS = """Voici les fiches de la veille du jour. Réunis les id qui racontent le même fait sous deux titres différents
+(exemple : « Yamal ralentit ses exportations » et « Ralentissement du GNL de Yamal »). Deux faits distincts d'un même conflit
+ne sont pas des doublons. Ne renvoie que les groupes d'au moins deux id ; liste vide s'il n'y en a pas."""
 C_SUIVI = """Relie les sujets d'aujourd'hui à ceux des jours précédents quand ils concernent la même affaire en cours :
 même conflit entre les mêmes acteurs, même élection, même loi, même catastrophe. Un sujet d'aujourd'hui peut prolonger
 plusieurs sujets passés. Deux affaires différentes dans un même pays ne sont pas liées. Donne une ligne pour CHAQUE id de « avant » :
@@ -137,6 +142,10 @@ def candidats(evenements, n):
             if e.niveau != "à vérifier" or len({a.groupe for a in e.articles}) >= 3][:n]
 
 
+def _importance(base: float, nb_origines: int) -> int:
+    return min(100, round(base + min(15, 5 * max(0, nb_origines - 1))))
+
+
 def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
     codes = {f"E{i}": e for i, e in enumerate(candidats(evenements, cfg["max_candidats"]), 1)}
     lignes = [{"id": k, "titre": e.titre, "niveau": e.niveau, "sources": len(e.origines),
@@ -155,6 +164,9 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
     for k, e in codes.items():                 # non trié mais très couvert : on ne le perd pas
         if tri and k not in tri and len(e.origines) >= 3:
             majeurs[k] = (e, {"importance": 60, "theme": "autre", "pays": [], "morts": 0})
+    for k, e in codes.items():                 # pour comprendre un oubli après coup
+        if k not in majeurs and len(e.origines) >= 2:
+            print(f"Non retenu au tri ({tri.get(k, {}).get('importance', '?')}, {len(e.origines)} sources) : {e.titre[:110]}")
     print(f"Tri : {len(codes)} candidats, {len(majeurs)} retenus")
 
     if len(majeurs) > 1:
@@ -179,9 +191,8 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
             for k in list(majeurs):
                 e, t = majeurs[k]
                 # Moyenne des deux avis de l'IA, plus un bonus si beaucoup de sources indépendantes en parlent
-                t["importance"] = round((notes.get(k, t["importance"]) + t["importance"]) / 2
-                                        + min(15, 5 * max(0, len(e.origines) - 1)))
-                t["importance"] = min(100, t["importance"])
+                t["base"] = (notes.get(k, t["importance"]) + t["importance"]) / 2
+                t["importance"] = _importance(t["base"], len(e.origines))
                 propagande = bool(e.origines) and all(o.startswith("etat:") for o in e.origines)
                 seuil = 40 if len(e.origines) >= 4 else cfg["importance_min_etat"] if propagande else cfg["importance_min"]
                 if t["morts"] >= cfg["morts_min"]:      # événement très meurtrier : toujours gardé
@@ -255,6 +266,9 @@ def _composer(e: Evenement, t: dict, idx: dict, f: dict | None, v: dict | None) 
         appuis = [idx[a] for a in dict.fromkeys(confirment + cites)]
         c = fiabilite.classer(Evenement(e.id, e.titre, appuis)) if appuis else None
         nb = len(c.origines) if c else 0
+        # Des articles voisins ont pu gonfler la note : on la recalcule sur les sources qui rapportent le fait
+        if "base" in t:
+            r["importance"] = min(r["importance"], _importance(t["base"], nb))
         if r["niveau"] == "confirmé":
             if c and c.niveau == "confirmé":
                 r["raison"] = c.raison
@@ -306,8 +320,39 @@ def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
         if fiches and len(e.origines) < 4 and (fond or (f is None and t.get("morts", 0) < cfg["morts_min"])):
             print(f"Écarté ({'pas de fait nouveau' if f else 'analyse impossible'}) : {e.titre[:110]}")
             continue
-        sortie.append(_composer(e, t, index[code], f, verifs.get(code)))
-    return sortie
+        r = _composer(e, t, index[code], f, verifs.get(code))
+        if "base" in t and r["importance"] < cfg["importance_min"] and t.get("morts", 0) < cfg["morts_min"]:
+            print(f"Écarté après recompte des sources ({r['importance']}) : {r['titre'][:110]}")
+            continue
+        sortie.append(r)
+    return sorted(_dedoublonner(ia, sortie), key=lambda r: -r["importance"])
+
+
+def _dedoublonner(ia: IA, fiches: list[dict]) -> list[dict]:
+    """Dernier filet : deux fiches sur le même fait n'en font plus qu'une."""
+    if len(fiches) < 2:
+        return fiches
+    try:
+        groupes = ia.demander("leger", C_DOUBLONS, [
+            {"id": f"F{i}", "titre": f["titre"], "phrase": f["phrase"]} for i, f in enumerate(fiches)], S_DOUBLONS)["groupes"]
+    except (IAErreur, IAIndisponible) as x:
+        print(f"Recherche des doublons impossible : {x}")
+        return fiches
+    noms, retirees = {f"F{i}": f for i, f in enumerate(fiches)}, set()
+    for g in groupes:
+        g = [n for n in dict.fromkeys(g) if n in noms and n not in retirees]
+        if not 2 <= len(g) <= 3:               # un « doublon » de quatre fiches est une erreur de l'IA
+            continue
+        g.sort(key=lambda n: (-len({s["nom"] for s in noms[n]["sources"]}), -noms[n]["importance"]))
+        garde = noms[g[0]]
+        for n in g[1:]:
+            print(f"Doublon : {noms[n]['titre'][:80]} -> {garde['titre'][:80]}")
+            liens = {s["lien"] for s in garde["sources"]}
+            garde["sources"] += [s for s in noms[n]["sources"] if s["lien"] not in liens]
+            garde["nb_articles"] += noms[n]["nb_articles"]
+            garde["importance"] = max(garde["importance"], noms[n]["importance"])
+            retirees.add(n)
+    return [f for n, f in noms.items() if n not in retirees]
 
 
 def rapprocher(ia: IA, fiches: list[dict], anciens: list[dict]) -> dict[int, list[int]]:

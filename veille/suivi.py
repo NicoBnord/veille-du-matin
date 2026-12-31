@@ -46,9 +46,12 @@ def comparer(fiches: list[dict], memoire: list[dict], jour: str, jours_max: int,
         fini = bool(f["analyse"] and f["analyse"]["termine"])
         f["statut"] = "terminé" if fini else ("évolution" if m else "nouveau")
         nouvelle.append({"suivi": f["suivi"], "depuis": f["depuis"], "vu": jour, "fini": fini,
-                         "titre": f["titre"], "titre_source": f["titre_source"]})
+                         "titre": f["titre"], "titre_source": f["titre_source"],
+                         "importance": f.get("importance", 0)})
     vus = {n["suivi"] for n in nouvelle} | {recents[j]["suivi"] for l in liens.values() for j in l}
     absents = [m for m in recents if m["suivi"] not in vus]
     hier = max((m["vu"] for m in absents if m["vu"] != jour), default=None)
-    silencieux = [m["titre"] for m in absents if m["vu"] == hier and not m.get("fini")]
+    # Seulement les affaires suivies plusieurs jours ou très importantes : un fait isolé n'a pas de suite à donner
+    silencieux = [m["titre"] for m in sorted(absents, key=lambda m: -m.get("importance", 0))
+                  if m["vu"] == hier and not m.get("fini") and (m["depuis"] < m["vu"] or m.get("importance", 0) >= 70)][:6]
     return nouvelle + absents, silencieux
