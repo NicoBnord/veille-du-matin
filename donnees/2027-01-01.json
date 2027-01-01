@@ -1,0 +1,3701 @@
+{
+ "date": "2027-01-01",
+ "avis": [],
+ "fiches": [
+  {
+   "id": "f79f57400e",
+   "titre_source": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+   "titre": "Tensions militaires et déclarations prudentes entre Washington et Téhéran",
+   "phrase": "Donald Trump a affirmé qu'aucune frappe contre l'Iran n'était imminente, après des rumeurs d'attaques ayant fait grimper le pétrole.",
+   "niveau": "confirmé",
+   "raison": "12 sources indépendantes",
+   "importance": 95,
+   "theme": "conflits",
+   "pays": [
+    "États-Unis",
+    "Iran"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le président américain Donald Trump a déclaré qu'aucune intervention militaire majeure n'était imminente contre l'Iran, tout en soulignant que des options restaient à l'étude. Cette clarification survient après des informations de presse faisant état de réunions de sécurité à la Maison Blanche, qui avaient entraîné une hausse marquée des cours du pétrole brut. Téhéran a réagi en se disant prêt à une guerre ouverte en cas d'agression.",
+    "pourquoi": "Des rapports sur de possibles frappes américaines ont ravivé les craintes de conflit généralisé au Moyen-Orient et perturbé les marchés de l'énergie.",
+    "termes": [
+     {
+      "anglais": "strikes",
+      "francais": "frappes"
+     },
+     {
+      "anglais": "crude oil",
+      "francais": "pétrole brut"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Le président Trump affirme qu'aucune décision imminente n'a été prise mais que toutes les options sont évaluées face à l'attitude de l'Iran.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2243975"
+       }
+      ]
+     },
+     {
+      "camp": "Iran",
+      "recit": "Les autorités iraniennes déclarent que leurs forces sont prêtes à répondre à toute attaque et à s'engager dans une guerre ouverte.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml"
+       },
+       {
+        "nom": "gCaptain",
+        "lien": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les États-Unis envisagent plusieurs options militaires sans avoir déclenché d'attaque immédiate.",
+     "raison": "Les déclarations officielles du président américain confirment qu'aucune décision imminente n'a été actée.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Iran",
+      "reaction": "Maintient ses troupes en alerte maximale face aux menaces de frappes.",
+      "appui": "L'Iran a repoussé par des tirs de missiles et de drones des villes et sites militaires israeliens."
+     },
+     {
+      "pays": "États-Unis",
+      "reaction": "Conserve l'option militaire parmi ses leviers diplomatiques.",
+      "appui": "Les États-Unis ont renversé le gouvernement de Saddam Hussein lors de l'invasion de l'Irak en deux mille trois."
+     }
+    ],
+    "chaine": [
+     "Rumeurs de frappes américaines sur l'Iran",
+     "Inquiétudes sur l'approvisionnement pétrolier au Moyen-Orient",
+     "Hausse des cours mondiaux du pétrole brut"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Lancement de frappes ciblées américaines",
+      "echeance": "Prochains mois",
+      "signal": "Déploiement renforcé de forces navales américaines dans le Golfe"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 17,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+     "lien": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+     "lien": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Trump says he has yet to decide whether to resume large-scale strikes on Iran",
+     "lien": "https://tass.com/world/2243975"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Irã diz estar mais pronto do que nunca para voltar à guerra contra os EUA",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ira-diz-estar-mais-pronto-do-que-nunca-para-voltar-a-guerra-contra-os-eua.shtml"
+    },
+    {
+     "nom": "gCaptain",
+     "type": "prive",
+     "etat": "",
+     "titre": "Iran Warns It Is Ready for Return to War as Trump Said to Mull Resuming Strikes",
+     "lien": "https://gcaptain.com/iran-warns-it-is-ready-for-return-to-war-as-trump-said-to-mull-resuming-strikes/"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
+     "lien": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+     "lien": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+     "lien": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "lien": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "‘No war, no peace’? Iran braces for status quo even as renewed fighting looms",
+     "lien": "https://www.scmp.com/week-asia/politics/article/3379989/no-war-no-peace-iran-braces-status-quo-even-renewed-fighting-looms"
+    },
+    {
+     "nom": "Rigzone",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
+     "lien": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+     "lien": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Trump eyeing new strikes on Iran — CNN",
+     "lien": "https://tass.com/world/2243877"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump reportedly considering fresh wave of military strikes on Iran, US media say",
+     "lien": "https://www.euronews.com/2026/12/31/trump-reportedly-considering-fresh-wave-of-military-strikes-on-iran-us-media-say"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+     "lien": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+    }
+   ],
+   "suivi": "1528127f41",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "a2ca902f03",
+   "titre_source": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+   "titre": "Hausse des droits de douane américains sur l'automobile canadienne",
+   "phrase": "Les États-Unis ont augmenté les droits de douane sur les véhicules et pièces automobiles importés du Canada à 35 %.",
+   "niveau": "confirmé",
+   "raison": "8 sources indépendantes",
+   "importance": 88,
+   "theme": "macroéconomie",
+   "pays": [
+    "États-Unis",
+    "Canada"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Monde",
+    "Moyen-Orient",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le président Donald Trump a porté les tarifs douaniers sur les véhicules de tourisme et les pièces automobiles canadiennes de 25 % à 35 %. Washington justifie cette hausse en accusant le Canada de porter atteinte à la sécurité nationale américaine. Le gouvernement canadien dénonce quant à lui des mesures commerciales totalement injustifiées.",
+    "pourquoi": "Cette décision s'inscrit dans une surenchère protectionniste américaine visant à forcer les constructeurs à relocaliser leur production aux États-Unis.",
+    "termes": [
+     {
+      "anglais": "tariffs",
+      "francais": "droits de douane"
+     },
+     {
+      "anglais": "auto parts",
+      "francais": "pièces automobiles"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Les nouvelles taxes visent à protéger le secteur automobile américain et la sécurité nationale face aux mesures canadiennes.",
+      "sources": [
+       {
+        "nom": "CBS News",
+        "lien": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+       },
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+       }
+      ]
+     },
+     {
+      "camp": "Canada",
+      "recit": "Le gouvernement canadien qualifie ces surtaxes d'injustifiées et préjudiciables aux chaînes d'approvisionnement.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les taxes douanières américaines de 35 % sur le secteur automobile canadien entrent en vigueur.",
+     "raison": "L'annonce officielle a été confirmée par des communiqués de la Maison Blanche.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Maintient sa stratégie protectionniste commerciale envers ses voisins.",
+      "appui": "La dette publique a dépassé cent vingt pour cent du PIB en deux mille vingt-quatre."
+     }
+    ],
+    "chaine": [
+     "Augmentation des surtaxes douanières",
+     "Surcoût pour l'industrie automobile nord-américaine",
+     "Risque de hausse des prix des véhicules"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Mise en place de ripostes tarifaires canadiennes",
+      "echeance": "Prochaine semaine",
+      "signal": "Annonce de surtaxes de rétorsion par le gouvernement canadien"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 10,
+   "sources": [
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "lien": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+     "lien": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "US raises tariffs on Canadian autos from 25 to 35 percent",
+     "lien": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump hikes Canada auto tariffs to 35%",
+     "lien": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump eleva los aranceles a los vehículos y autopartes de Canadá del 25 al 35%",
+     "lien": "https://www.infobae.com/america/agencias/2027/01/01/trump-eleva-los-aranceles-a-los-vehiculos-y-autopartes-de-canada-del-25-al-35/"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+     "lien": "https://www.thehindu.com/news/international/trump-boosts-tariff-on-autos-from-canada-to-35-from-25-in-latest-protectionist-move/article71878826.ece"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Trump raises US auto tariffs on Canada in trade war escalation",
+     "lien": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+     "lien": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions"
+    },
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+     "lien": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html"
+    }
+   ],
+   "suivi": "a2ca902f03",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "330764f308",
+   "titre_source": "Russia, Ukraine completed prisoner swap",
+   "titre": "Échange de 700 prisonniers et trêve de Nouvel An entre la Russie et l'Ukraine",
+   "phrase": "Moscou et Kiev ont échangé 700 prisonniers de guerre au cours d'une trêve du Nouvel An émaillée d'accusations de violations.",
+   "niveau": "confirmé",
+   "raison": "11 sources indépendantes",
+   "importance": 85,
+   "theme": "conflits",
+   "pays": [
+    "Russie",
+    "Ukraine"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Inde",
+    "Monde",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "La Russie et l'Ukraine ont mené à bien l'échange de 350 prisonniers de guerre de chaque côté, concluant une opération majeure. Cet échange s'est déroulé pendant une trêve de 48 heures décrétée pour les fêtes du Nouvel An. Malgré ce cesser-le-feu, les deux belligérants se sont réciproquement accusés d'avoir commis des violations sur le front.",
+    "pourquoi": "L'échange de prisonniers demeure l'un des rares domaines de négociation et de coopération directe préservés entre les deux pays.",
+    "termes": [
+     {
+      "anglais": "prisoner exchange",
+      "francais": "échange de prisonniers"
+     },
+     {
+      "anglais": "ceasefire",
+      "francais": "cesser-le-feu"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Russie",
+      "recit": "Moscou affirme respecter rigoureusement le cesser-le-feu tout en dénonçant des attaques ukrainiennes.",
+      "sources": [
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml"
+       },
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/defense/2243883"
+       }
+      ]
+     },
+     {
+      "camp": "Ukraine",
+      "recit": "Kiev rapporte des frappes de drones russes mortelles ayant violé la trêve du Nouvel An.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+       },
+       {
+        "nom": "The Moscow Times",
+        "lien": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Un échange total de 700 prisonniers a été finalisé pendant une trêve temporaire incomplète.",
+     "raison": "Les deux gouvernements et plusieurs médias indépendants ont confirmé le retour effectif des militaires.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "Continue de combiner actions militaires et libérations ponctuelles de captifs.",
+      "appui": "En février 2022, la Russie a envahi l'Ukraine après des années de tensions croissantes."
+     },
+     {
+      "pays": "Ukraine",
+      "reaction": "Poursuit la récupération de ses soldats capturés tout en dénonçant les frappes ennemies.",
+      "appui": "L'Ukraine a rompu ses relations diplomatiques avec la Russie en réponse à l'invasion militaire de 2022."
+     }
+    ],
+    "chaine": [
+     "Accord sur une trêve temporaire",
+     "Libération combinée de 700 prisonniers",
+     "Reprise probable des combats intenses à la fin du cesser-le-feu"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Reprise complète des frappes massives après la trêve",
+      "echeance": "48 heures",
+      "signal": "Fin officielle de la période de cesser-le-feu du Nouvel An"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 17,
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+     "lien": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml"
+    },
+    {
+     "nom": "The Moscow Times",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russia and Ukraine Accuse Each Other of Violating New Year’s Ceasefire as Prisoner Swap Concludes",
+     "lien": "https://www.themoscowtimes.com/2026/12/31/russia-and-ukraine-accuse-each-other-of-violating-new-years-ceasefire-as-a812647"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "DIRECT - L'Ukraine annonce la mort de trois civils dans des violations de la trêve du Nouvel An par la Russie",
+     "lien": "https://www.rfi.fr/fr/europe/20261231-direct-la-russie-accuse-l-ukraine-d-avoir-viol%C3%A9-la-tr%C3%AAve-du-nouvel-an-avec-des-attaques-de-drones-et-d-artillerie"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russian battlegroups observe ceasefire in Special Military Operation zone",
+     "lien": "https://tass.com/defense/2243883"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+     "lien": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+     "lien": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Moscow and Kyiv begin New Year’s truce a day after Ukrainian strike kills 23 in Russian city",
+     "lien": "https://meduza.io/en/feature/2026/12/31/moscow-and-kyiv-begin-new-year-s-truce-a-day-after-ukrainian-strike-kills-23-in-russian-city"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Aircraft carrying Russian servicemen returned from captivity land in Moscow Region",
+     "lien": "https://tass.com/defense/2243961"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Russia, Ukraine exchange 350 POWs each in latest swap",
+     "lien": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russia returns nearly 6,000 servicemen from Ukrainian captivity in 18 months — envoy",
+     "lien": "https://tass.com/politics/2243905"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Ukraine and Russia swap 350 POWs each in latest exchange as New Year truce appears to hold",
+     "lien": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+    },
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Russia and Ukraine complete final stage of largest prisoner exchange of the war, swapping 350 troops each on New Year’s Eve",
+     "lien": "https://meduza.io/en/news/2026/12/31/russia-and-ukraine-complete-final-stage-of-largest-prisoner-exchange-of-the-war-swapping-350-troops-each-on-new-year-s-eve"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russia, Ukraine completed prisoner swap",
+     "lien": "https://tass.com/defense/2243891"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "lien": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
+    }
+   ],
+   "suivi": "f892d13745",
+   "depuis": "2026-12-31",
+   "statut": "évolution"
+  },
+  {
+   "id": "189cef34bf",
+   "titre_source": "Trump slaps 15% tariff on copper imports",
+   "titre": "Interdiction des véhicules chinois et taxes douanières sur le cuivre aux États-Unis",
+   "phrase": "Les États-Unis ont interdit la vente de voitures chinoises jusqu'en 2042 et imposé 15 % de taxes sur le cuivre.",
+   "niveau": "confirmé",
+   "raison": "12 sources indépendantes",
+   "importance": 80,
+   "theme": "macroéconomie",
+   "pays": [
+    "États-Unis",
+    "Chine"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le président américain a signé une loi interdisant la vente, la fabrication et l'importation de véhicules chinois sur le sol américain jusqu'en 2042. En parallèle, les États-Unis ont instauré un droit de douane de 15 % sur le cuivre raffiné importé, taux qui doublera d'ici 2028. Ces décisions ont provoqué une vive réaction de la Chine et fait bondir les cours mondiaux du cuivre.",
+    "pourquoi": "Washington entend protéger son secteur automobile et stimuler la production nationale de minéraux stratégiques essentiels aux nouvelles technologies.",
+    "termes": [
+     {
+      "anglais": "refined copper",
+      "francais": "cuivre raffiné"
+     },
+     {
+      "anglais": "automotive policy",
+      "francais": "politique automobile"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "La Maison Blanche invoque des raisons de sécurité nationale et la défense des emplois industriels américains.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+       },
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+       }
+      ]
+     },
+     {
+      "camp": "Chine",
+      "recit": "Pékin condamne l'interdiction de ses véhicules et prévient qu'elle défendra ses intérêts économiques.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'interdiction des voitures chinoises et les taxes sur le cuivre sont promulguées aux États-Unis.",
+     "raison": "La signature officielle du texte de loi par le président américain a été rendue publique.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Chine",
+      "reaction": "Conteste les restrictions américaines et promet des mesures de réponse.",
+      "appui": "La Chine a mis en place ses propres accords commerciaux multilatéraux en réponse aux tarifs douaniers américains en 2017."
+     },
+     {
+      "pays": "États-Unis",
+      "reaction": "Durcit sa législation commerciale contre les produits technologiques et industriels chinois.",
+      "appui": "Le pays est le plus grand producteur mondial de pétrole et de gaz naturel."
+     }
+    ],
+    "chaine": [
+     "Taxes américaines sur le cuivre raffiné",
+     "Volatilité et forte hausse du cours mondial du cuivre",
+     "Surcoût industriel pour les fabricants d'électronique"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Dépôt d'une plainte ou sanctions de rétorsion chinoises",
+      "echeance": "Prochains mois",
+      "signal": "Annonce de restrictions chinoises sur des exportations de matières premières"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 12,
+   "sources": [
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump signs car ban, Nasa space bill targeting China, as Beijing condemns move",
+     "lien": "https://www.scmp.com/news/us/economy-trade-business/article/3380000/trump-signs-two-key-bills-targeting-china-beijing-condemns-move"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump slaps 15% tariff on copper imports",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3379962/trump-slaps-15-tariff-copper-imports"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "lien": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "US: Trump signs bill banning Chinese cars until 2042",
+     "lien": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Trump signs legislation to ban Chinese cars from US market",
+     "lien": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+    },
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "Anuncio de Trump sobre aranceles al cobre impulsa acciones de mineras mexicanas",
+     "lien": "https://www.infobae.com/mexico/2027/01/01/anuncio-de-trump-sobre-aranceles-al-cobre-impulsa-acciones-de-mineras-mexicanas/"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Trump announces 15 percent tariff on copper imports to US",
+     "lien": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "États-Unis: Donald Trump impose des droits de douane de 15% sur le cuivre raffiné et affole les marchés",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20270101-%C3%A9tats-unis-donald-trump-impose-des-droits-de-douane-de-15-sur-le-cuivre-raffin%C3%A9-et-affole-les-march%C3%A9s"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+     "lien": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans",
+     "lien": "https://www.lemonde.fr/economie/article/2026/12/31/donald-trump-signe-une-loi-interdisant-l-importation-et-la-vente-de-voitures-de-plusieurs-pays-dont-la-chine-aux-etats-unis-pendant-au-moins-quinze-ans_6826993_3234.html"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Copper prices surge worldwide as Trump imposes 15% import tariff, raising fears of supply shortages",
+     "lien": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Trump signed law banning Chinese car imports until 2042",
+     "lien": "https://tass.com/economy/2243809"
+    }
+   ],
+   "suivi": "08428daaa5",
+   "depuis": "2026-12-31",
+   "statut": "évolution"
+  },
+  {
+   "id": "a27563c897",
+   "titre_source": "Avalanche in Indian Kashmir kills 28, 60 missing",
+   "titre": "Avalanche meurtrière dans un village du Cachemire indien",
+   "phrase": "Une avalanche massive au Cachemire indien a enseveli un village, faisant plusieurs dizaines de morts et de nombreux disparus.",
+   "niveau": "confirmé",
+   "raison": "10 sources indépendantes",
+   "importance": 78,
+   "theme": "catastrophes",
+   "pays": [
+    "Inde"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "France et UE",
+    "Inde",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Une avalanche de grande ampleur a frappé le village de Gund Gul Sheikh dans la région de Gurez au Cachemire sous administration indienne. Les autorités font état de plusieurs dizaines de victimes mortelles et de dizaines de personnes toujours portées disparues sous la neige. Les opérations de secours sont compliquées par la pire tempête hivernale recensée dans la région depuis un demi-siècle.",
+    "pourquoi": "Des chutes de neige exceptionnelles survenues sur plusieurs jours ont provoqué des glissements de neige destructeurs en haute montagne.",
+    "termes": [
+     {
+      "anglais": "avalanche",
+      "francais": "avalanche"
+     },
+     {
+      "anglais": "rescue operation",
+      "francais": "opération de secours"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Inde",
+      "recit": "Les autorités indiennes ont annulé les célébrations régionales du Nouvel An et déployé des équipes d'urgence pour secourir les survivants.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'avalanche a causé de lourdes pertes humaines et matérielles dans la vallée de Gurez.",
+     "raison": "Les bilans provisoires émanent directement des autorités régionales et des équipes de secours sur place.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Inde",
+      "reaction": "Mobilise des forces nationales de secours et débloque des aides financières d'urgence.",
+      "appui": "L'économie indienne supporte une charge de conformité réglementaire et administrative lourde."
+     }
+    ],
+    "chaine": [
+     "Tempête hivernale d'intensité record",
+     "Déclenchement d'avalanches en haute altitude",
+     "Destruction d'habitations et coupure des voies d'accès"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Augmentation du bilan officiel à mesure du déblaiement",
+      "echeance": "Quelques jours",
+      "signal": "Extractions de corps supplémentaires par les secouristes"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 15,
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "At least 60 dead after avalanche buries Kashmir village",
+     "lien": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "New Year celebrations LIVE: India rings in 2027",
+     "lien": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+     "lien": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
+     "lien": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Morning Digest: World rings in 2027 with celebrations; toll in J&K’s Gurez avalanche climbs to 31, and more",
+     "lien": "https://www.thehindu.com/news/morning-digest-january-1-2027/article71877875.ece"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Gurez avalanche in Kashmir region reported days after it struck",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
+     "lien": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Inde: une avalanche dans la région du Cachemire fait de nombreux morts, des dizaines de personnes portées disparues",
+     "lien": "https://www.rfi.fr/fr/asie-pacifique/20261231-inde-une-avalanche-dans-la-r%C3%A9gion-du-cachemire-fait-de-nombreux-morts-des-dizaines-de-personnes-port%C3%A9es-disparues"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Dozens feared dead after avalanche ‘buries’ Kashmir village",
+     "lien": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Avalanche death toll in North India climbs to 28 — authorities",
+     "lien": "https://tass.com/emergencies/2243903"
+    },
+    {
+     "nom": "NPR",
+     "type": "public",
+     "etat": "",
+     "titre": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+     "lien": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "lien": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Avalanche in Indian Kashmir kills 28, 60 missing",
+     "lien": "https://www.scmp.com/news/asia/south-asia/article/3379961/more-60-feared-killed-avalanche-indian-kashmir"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Ao menos 28 pessoas morreram e 60 estão desaparecidas após avalanche na Caxemira indiana",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/ao-menos-60-pessoas-estariam-soterradas-apos-avalanche-na-caxemira-indiana.shtml"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+     "lien": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says"
+    }
+   ],
+   "suivi": "00207c6dbd",
+   "depuis": "2026-12-31",
+   "statut": "évolution"
+  },
+  {
+   "id": "9f1e07e925",
+   "titre_source": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "titre": "Accident mortel d'un autocar de tourisme en Turquie",
+   "phrase": "Un accident de car de tourisme sur une route verglacée en Turquie a fait au moins 23 morts et 25 blessés.",
+   "niveau": "confirmé",
+   "raison": "5 sources indépendantes",
+   "importance": 78,
+   "theme": "catastrophes",
+   "pays": [
+    "Turquie",
+    "Géorgie"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Un autocar transportant des touristes vers la Géorgie pour les fêtes du Nouvel An a dérapé sur une route verglacée dans la province d'Erzurum, dans l'est de la Turquie. Le véhicule a fait une chute d'environ 50 mètres dans un ravin. L'accident a causé la mort de 23 personnes et en a blessé 25 autres.",
+    "pourquoi": "Les conditions météorologiques hivernales et la présence de verglas sur la chaussée ont entraîné la perte de contrôle de l'autocar.",
+    "termes": [
+     {
+      "anglais": "tour bus",
+      "francais": "autocar de tourisme"
+     },
+     {
+      "anglais": "ravine",
+      "francais": "ravin"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorités turques",
+      "recit": "Un autocar en route vers la Géorgie a perdu le contrôle sur une route verglacée et a chuté de 50 mètres dans un ravin, provoquant la mort de 23 personnes et faisant 25 blessés.",
+      "sources": [
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203"
+       },
+       {
+        "nom": "Euronews",
+        "lien": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'autocar a dérapé sur une route verglacée avant de chuter dans un ravin de 50 mètres.",
+     "raison": "Les déclarations du ministre de l'Intérieur turc et le bilan des secours confirment l'accident et ses causes météorologiques.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Conditions hivernales et verglas sur la chaussée",
+     "Perte de contrôle de l'autocar de tourisme",
+     "Chute du véhicule dans un ravin de 50 mètres",
+     "Bilan de 23 personnes tuées et 25 blessées"
+    ],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 5,
+   "sources": [
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+     "lien": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Ônibus cai de penhasco e deixa ao menos 23 mortos na Turquia",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/onibus-cai-de-penhasco-e-deixa-ao-menos-23-mortos-na-turquia.shtml"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Turkey bus crash kills more than 20 on New Year's tour to Georgia",
+     "lien": "https://www.dw.com/en/turkey-bus-crash-kills-more-than-20-on-new-year-s-tour-to-georgia/a-80324203"
+    },
+    {
+     "nom": "Euronews",
+     "type": "prive",
+     "etat": "",
+     "titre": "At least 23 killed as tour bus en route to Tbilisi skids off icy road in eastern Turkey",
+     "lien": "https://www.euronews.com/2026/12/31/at-least-23-killed-as-tour-bus-en-route-to-tbilisi-skids-off-icy-road-in-eastern-turkey"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Tour bus cliff crash kills 23 tourists in eastern Turkey",
+     "lien": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+    }
+   ],
+   "suivi": "9f1e07e925",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "87a8158abe",
+   "titre_source": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+   "titre": "Déclarations sur Taïwan et inquiétudes quant au soutien américain",
+   "phrase": "Le président chinois Xi Jinping a appelé les Taïwanais à soutenir la réunification lors de ses vœux du Nouvel An.",
+   "niveau": "confirmé",
+   "raison": "3 sources indépendantes",
+   "importance": 78,
+   "theme": "géopolitique",
+   "pays": [
+    "Chine",
+    "Taïwan",
+    "États-Unis"
+   ],
+   "zones": [
+    "Chine",
+    "Moyen-Orient",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Dans son discours du Nouvel An, le président chinois Xi Jinping a appelé les habitants de Taïwan à appuyer la réunification avec la Chine continentale. Ces propos font suite à des déclarations de Donald Trump suggérant que Taïwan fait partie de la Chine, ce qui suscite des inquiétudes à Taïpeï sur la garantie de défense américaine. En parallèle, le Pentagone rapporte que la Chine s'est entraînée à empêcher une intervention militaire américaine en cas de conflit armé.",
+    "pourquoi": "La rivalité géopolitique et technologique entre Washington et Pékin ravive les incertitudes sur la sécurité et le statut souverain de Taïwan.",
+    "termes": [
+     {
+      "anglais": "reunification",
+      "francais": "réunification"
+     },
+     {
+      "anglais": "cross-strait",
+      "francais": "interdétroit"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Chine",
+      "recit": "Le président Xi Jinping appelle la population de Taïwan à soutenir la réunification avec la Chine continentale.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
+       }
+      ]
+     },
+     {
+      "camp": "États-Unis et analystes",
+      "recit": "Le Pentagone estime que la Chine s'entraîne à tenir les forces américaines à l'écart de Taïwan, tandis que les déclarations de Donald Trump sèment le doute sur l'engagement de défense des États-Unis.",
+      "sources": [
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Xi Jinping réaffirme la volonté de réunification tandis que les militaires chinois préparent des options d'interdiction contre l'armée américaine.",
+     "raison": "Les déclarations publiques du gouvernement chinois et les rapports du Pentagone concordent sur la montée des tensions autour du détroit.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Chine",
+      "reaction": "La Chine pourrait rompre toute relation diplomatique avec les États réaffirmant un soutien officiel à Taïwan.",
+      "appui": "La Chine refuse d'entretenir des relations diplomatiques avec tout pays reconnaissant Taïwan."
+     }
+    ],
+    "chaine": [
+     "Propos de la présidence américaine sur l'appartenance de Taïwan à la Chine",
+     "Inquiétudes accrues des autorités taïwanaises concernant l'alliance stratégique américaine",
+     "Appel du président chinois à la réunification lors de ses vœux"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Intensification des exercices militaires chinois autour de l'île",
+      "echeance": "quelques mois",
+      "signal": "Déploiement accru de navires et d'aéronefs militaires dans le détroit de Taïwan"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+     "lien": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
+    },
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+     "lien": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
+     "lien": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts"
+    }
+   ],
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "bfb6ddd075",
+   "titre_source": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "titre": "Invocations de la loi anticommuniste de 1954 par la présidence américaine",
+   "phrase": "Donald Trump a invoqué une loi de 1954 pour faire enquêter sur les individus et organisations soutenant le gouvernement cubain.",
+   "niveau": "confirmé",
+   "raison": "5 sources indépendantes",
+   "importance": 75,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis",
+    "Cuba",
+    "Nigeria",
+    "Corée du Nord"
+   ],
+   "zones": [
+    "Amérique latine",
+    "Chine",
+    "Inde",
+    "Monde",
+    "Moyen-Orient"
+   ],
+   "analyse": {
+    "resume": "Le président américain Donald Trump a adressé un mémorandum aux agences fédérales pour demander des enquêtes basées sur le Communist Control Act de 1954. Cette législation datant de la Guerre froide visait à interdire le Parti communiste aux États-Unis et est mobilisée pour viser les personnes ou groupes appuyant le régime cubain. Des défenseurs de la liberté d'expression et des experts juridiques estiment que cette mesure est contraire à la Constitution américaine.",
+    "pourquoi": "Le gouvernement américain cherche à durcir les sanctions judiciaires et administratives contre les réseaux de soutien au gouvernement cubain sur son territoire.",
+    "termes": [
+     {
+      "anglais": "Communist Control Act",
+      "francais": "Loi sur le contrôle du communisme"
+     },
+     {
+      "anglais": "memorandum",
+      "francais": "mémorandum"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Présidence des États-Unis",
+      "recit": "Le président demande aux départements de la Justice et de l'État d'appliquer la loi de 1954 pour poursuivre toute personne ou organisation liée au régime communiste de Cuba.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+       },
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-resgata-lei-anticomunista-de-70-anos-para-reprimir-apoiadores-de-cuba-nos-eua.shtml"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece"
+       }
+      ]
+     },
+     {
+      "camp": "Juristes et défenseurs des droits civiques",
+      "recit": "L'utilisation de cette loi contre des partisans du gouvernement cubain constitue une violation manifeste du premier amendement protégeant la liberté d'expression.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La présidence américaine a formellement demandé d'engager des enquêtes fondées sur le Communist Control Act de 1954.",
+     "raison": "La transmission du mémorandum officiel aux départements exécutifs a été confirmée par l'exécutif américain et relayée par les médias.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Signature du mémorandum présidentiel américain",
+     "Directives d'enquête transmises au département de la Justice",
+     "Contestations juridiques attendues sur le fondement de la liberté d'expression"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Dépôt de recours devant les tribunaux fédéraux américains",
+      "echeance": "quelques semaines",
+      "signal": "Lancement d'actions en justice par des organisations de protection des libertés civiles"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 7,
+   "sources": [
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump urges US probes under Cold War-era anti-communist law",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380011/trump-urges-us-probes-under-cold-war-era-anti-communist-law"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+     "lien": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump resgata lei anticomunista de 70 anos para reprimir apoiadores de Cuba nos EUA",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/trump-resgata-lei-anticomunista-de-70-anos-para-reprimir-apoiadores-de-cuba-nos-eua.shtml"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
+     "lien": "https://www.thehindu.com/news/international/trump-urges-federal-probes-using-cold-war-era-law-that-outlawed-communist-party/article71878018.ece"
+    }
+   ],
+   "suivi": "bfb6ddd075",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "986330f993",
+   "titre_source": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+   "titre": "Accord de trêve humanitaire d'un mois en République démocratique du Congo",
+   "phrase": "Le gouvernement de RDC et les rebelles du FRN ont conclu une trêve d'un mois pour acheminer l'aide et combattre Ebola.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 75,
+   "theme": "conflits",
+   "pays": [
+    "République démocratique du Congo"
+   ],
+   "zones": [
+    "France et UE",
+    "Inde",
+    "Moyen-Orient"
+   ],
+   "analyse": {
+    "resume": "Le gouvernement de la République démocratique du Congo et le groupe rebelle FRN se sont accordés sur une pause humanitaire d'un mois à compter du 31 décembre au soir. Ce cessez-le-feu interrompt les affrontements armés sur l'ensemble des fronts actifs dans l'est du pays. La trêve doit permettre de distribuer l'aide humanitaire et d'intervenir contre la propagation du virus Ebola.",
+    "pourquoi": "L'intensité des combats empêchait l'accès des services de santé et des ONG aux zones affectées par l'épidémie d'Ebola et la crise humanitaire.",
+    "termes": [
+     {
+      "anglais": "humanitarian pause",
+      "francais": "pause humanitaire"
+     },
+     {
+      "anglais": "cessation of hostilities",
+      "francais": "cessation des hostilités"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Gouvernement de la RDC et Front pour la refondation de la nation (FRN)",
+      "recit": "Les deux parties déclarent une trêve humanitaire d'un mois renouvelable afin de faciliter le travail des secours et la lutte contre l'épidémie d'Ebola.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece"
+       },
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Une interruption des combats d'une durée d'un mois a pris effet le 31 décembre au soir entre l'armée congolaise et le FRN.",
+     "raison": "L'accord a été formellement annoncé dans un communiqué conjoint diffusé par le gouvernement et les représentants des insurgés.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Annonce d'un accord de cessez-le-feu entre Kinshasa et le FRN",
+     "Suspension des affrontements armés sur les fronts actifs",
+     "Déploiement des secours humanitaires et des équipes médicales contre Ebola"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Renouvellement de la pause humanitaire",
+      "echeance": "un mois",
+      "signal": "Publication d'un communiqué conjoint confirmant la reconduction du cessez-le-feu à l'issue des 30 jours"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+     "lien": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Congo and rebel groups agree to one-month fighting pause for delivery of humanitarian aid",
+     "lien": "https://www.thehindu.com/news/international/congo-and-rebel-groups-agree-to-one-month-fighting-pause-for-delivery-of-humanitarian-aid/article71878012.ece"
+    },
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "RDC : Kinshasa et le groupe armé antigouvernemental FRN s’accordent sur une trêve d’un mois",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/31/rdc-kinshasa-et-le-groupe-arme-antigouvernemental-frn-s-accordent-sur-une-treve-d-un-mois_6827044_3210.html"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+     "lien": "https://www.rfi.fr/fr/afrique/20261231-est-de-la-rdc-le-frn-et-kinshasa-annoncent-l-entr%C3%A9e-en-vigueur-d-une-pause-humanitaire-d-un-mois"
+    }
+   ],
+   "suivi": "3195c57b84",
+   "depuis": "2026-12-30",
+   "statut": "évolution"
+  },
+  {
+   "id": "b1ff2501ed",
+   "titre_source": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "titre": "Nomination de Lee Zeldin comme ambassadeur des États-Unis par intérim à l'ONU",
+   "phrase": "Donald Trump a nommé Lee Zeldin ambassadeur par intérim des États-Unis auprès des Nations unies en remplacement de Mike Waltz.",
+   "niveau": "confirmé",
+   "raison": "5 sources indépendantes",
+   "importance": 72,
+   "theme": "géopolitique",
+   "pays": [
+    "États-Unis"
+   ],
+   "zones": [
+    "Chine",
+    "Inde",
+    "Monde",
+    "Moyen-Orient",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le président américain Donald Trump a désigné Lee Zeldin, administrateur de l'Agence pour la protection de l'environnement (EPA), pour assumer le rôle d'ambassadeur par intérim des États-Unis auprès de l'ONU. Cette désignation fait suite au départ de Mike Waltz, qui quitte son poste à l'ONU pour devenir secrétaire de la presse de la Maison Blanche. Lee Zeldin cumulera provisoirement la direction de l'EPA et ses fonctions diplomatiques à l'ONU. Par ailleurs, la diplomate guyanienne Catherine Pollard a pris ses fonctions de secrétaire générale par intérim de l'ONU.",
+    "pourquoi": "Le changement de poste de Mike Waltz vers la communication de la Maison Blanche a nécessité la nomination rapide d'un responsable à la tête de la mission américaine aux Nations unies.",
+    "termes": [
+     {
+      "anglais": "acting ambassador",
+      "francais": "ambassadeur par intérim"
+     },
+     {
+      "anglais": "press secretary",
+      "francais": "secrétaire de la presse"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Présidence des États-Unis",
+      "recit": "Le président Donald Trump confie par intérim la représentation des États-Unis à l'ONU au patron de l'EPA, Lee Zeldin, pour succéder à Mike Waltz.",
+      "sources": [
+       {
+        "nom": "CBS News",
+        "lien": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Lee Zeldin prend la direction par intérim de la représentation américaine auprès des Nations unies.",
+     "raison": "La décision a été annoncée publiquement par le président des États-Unis et confirmée par ses services.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Nomination de Mike Waltz au poste de secrétaire de la presse de la Maison Blanche",
+     "Poste vacant à la mission des États-Unis auprès de l'ONU",
+     "Nomination de Lee Zeldin pour assurer l'intérim à la représentation américaine"
+    ],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": true
+   },
+   "controle": "corrigé à la relecture",
+   "problemes": [
+    "L'article TASS de TASS mentionne que Catherine Pollard est devenue secrétaire générale par intérim de l'ONU, ce qui constitue un fait majeur non repris dans le résumé de la fiche."
+   ],
+   "nb_articles": 6,
+   "sources": [
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "EPA chief Lee Zeldin named acting U.S. ambassador to U.N.",
+     "lien": "https://www.cbsnews.com/news/lee-zeldin-acting-us-ambassador-un-replacing-mike-waltz/"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+     "lien": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump taps EPA chief Zeldin as acting US ambassador to UN, replacing Waltz",
+     "lien": "https://www.scmp.com/news/world/united-states-canada/article/3380004/trump-taps-epa-chief-zeldin-acting-us-envoy-un-replacing-mike-waltz"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+     "lien": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+    }
+   ],
+   "suivi": "b1ff2501ed",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "10912b6190",
+   "titre_source": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "titre": "Affrontements meurtriers entre l'armée et des militants au Pakistan",
+   "phrase": "Au Pakistan, au moins 23 soldats et 45 combattants ont été tués lors d'affrontements violents dans des provinces frontalières de l'Afghanistan.",
+   "niveau": "confirmé",
+   "raison": "3 sources indépendantes",
+   "importance": 72,
+   "theme": "conflits",
+   "pays": [
+    "Pakistan"
+   ],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Moyen-Orient"
+   ],
+   "analyse": {
+    "resume": "L'armée pakistanaise a annoncé la mort de 23 soldats et de 45 militants lors d'affrontements dans le Baloutchistan et une province voisine. Une attaque de drone séparatiste a notamment visé un poste de sécurité, provoquant la mort de 18 militaires. Les forces armées déclarent avoir neutralisé plusieurs insurgés et saisi des munitions lors de leurs opérations.",
+    "pourquoi": "Les groupes séparatistes et militants intensifient leurs attaques contre les forces de sécurité pakistanaises dans les zones frontalières avec l'Afghanistan.",
+    "termes": [
+     {
+      "anglais": "militants",
+      "francais": "combattants armés"
+     },
+     {
+      "anglais": "flashpoint",
+      "francais": "zone de tensions"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Armée pakistanaise",
+      "recit": "L'armée indique que 23 soldats et 45 militants sont morts au cours de deux affrontements distincts et d'une attaque de drone contre un poste militaire.",
+      "sources": [
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province"
+       },
+       {
+        "nom": "Deutsche Welle",
+        "lien": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
+       },
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des affrontements meurtriers ont coûté la vie à 23 soldats et 45 militants dans le sud-ouest du Pakistan.",
+     "raison": "L'armée pakistanaise confirme officiellement le bilan de ces affrontements dans ses communiqués.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Poursuite des opérations militaires pakistanaises contre les groupes insurgés au Baloutchistan.",
+      "echeance": "Janvier 2027",
+      "signal": "Annonces officielles de nouveaux raids ou attaques dans la région."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "Pakistan says 18 soldiers killed in clashes with militants in flashpoint province",
+     "lien": "https://www.scmp.com/news/asia/south-asia/article/3380008/pakistan-says-18-soldiers-killed-clashes-militants-flashpoint-province"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "Pakistan: Dozens killed as Baloch rebels target army post",
+     "lien": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640"
+    },
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+     "lien": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+    }
+   ],
+   "suivi": "10912b6190",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "d9068edb8e",
+   "titre_source": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal",
+   "titre": "Donald Trump exclut l'Afrique du Sud et le Rwanda de l'AGOA",
+   "phrase": "Le président américain Donald Trump a officialisé l'exclusion de l'Afrique du Sud et du Rwanda du programme commercial préférentiel AGOA.",
+   "niveau": "confirmé",
+   "raison": "3 sources indépendantes",
+   "importance": 70,
+   "theme": "macroéconomie",
+   "pays": [
+    "États-Unis",
+    "Rwanda",
+    "Afrique du Sud"
+   ],
+   "zones": [
+    "Afrique"
+   ],
+   "analyse": {
+    "resume": "Le président américain Donald Trump a signé une proclamation retirant l'Afrique du Sud et le Rwanda du programme African Growth and Opportunity Act. Cette décision supprime l'accès préférentiel et sans droits de douane au marché américain pour ces deux pays à partir du 1er janvier 2027. L'officialisation de ce retrait constitue une lourde perte économique pour Pretoria et Kigali.",
+    "pourquoi": "L'administration américaine réévalue ses accords commerciaux biennaux et retire les avantages tarifaires accordés à certains partenaires africains.",
+    "termes": [
+     {
+      "anglais": "duty-free",
+      "francais": "exempt de droits de douane"
+     },
+     {
+      "anglais": "trade deal",
+      "francais": "accord commercial"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Administration américaine",
+      "recit": "Le président Donald Trump a signé le décret retirant l'Afrique du Sud et le Rwanda de l'accord commercial préférentiel.",
+      "sources": [
+       {
+        "nom": "Jeune Afrique",
+        "lien": "https://www.jeuneafrique.com/1874715/economie-entreprises/agoa-donald-trump-officialise-lexclusion-de-lafrique-du-sud-et-du-rwanda/"
+       },
+       {
+        "nom": "AllAfrica",
+        "lien": "https://allafrica.com/stories/202612310203.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'Afrique du Sud et le Rwanda sont officiellement exclus des avantages du traité commercial AGOA.",
+     "raison": "La décision a été formellement signée par le président américain via un décret officiel.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Afrique du Sud",
+      "reaction": "Le gouvernement sud-africain devra gérer l'impact économique sur ses exportations tout en maintenant sa diplomatie.",
+      "appui": "L'objectif principal de la politique étrangère est de développer de bonnes relations avec tous les pays."
+     }
+    ],
+    "chaine": [
+     "Fin de l'accès exonéré de douane vers le marché américain",
+     "Hausse des taxes sur les exportations sud-africaines et rwandaises",
+     "Perte de compétitivité des entreprises exportatrices des deux pays"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Baisse du volume d'exportations sud-africaines vers les États-Unis.",
+      "echeance": "1er janvier 2027",
+      "signal": "Entrée en vigueur effective de la proclamation présidentielle américaine."
+     }
+    ],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "Jeune Afrique",
+     "type": "prive",
+     "etat": "",
+     "titre": "Agoa : Donald Trump officialise l’exclusion de l’Afrique du Sud et du Rwanda",
+     "lien": "https://www.jeuneafrique.com/1874715/economie-entreprises/agoa-donald-trump-officialise-lexclusion-de-lafrique-du-sud-et-du-rwanda/"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal",
+     "lien": "https://allafrica.com/stories/202612310433.html"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Programme",
+     "lien": "https://allafrica.com/stories/202612310383.html"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "South Africa: Trump Cuts Rwanda, South Africa From Duty-Free Trade Pact",
+     "lien": "https://allafrica.com/stories/202612310203.html"
+    }
+   ],
+   "suivi": "d9068edb8e",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "9481133654",
+   "titre_source": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
+   "titre": "Washington interdit les transferts d'argent vers la Somalie",
+   "phrase": "Le président américain Donald Trump a interdit par décret tout transfert d'argent depuis les États-Unis vers la Somalie.",
+   "niveau": "confirmé",
+   "raison": "3 sources indépendantes",
+   "importance": 70,
+   "theme": "macroéconomie",
+   "pays": [
+    "États-Unis",
+    "Somalie"
+   ],
+   "zones": [
+    "Afrique",
+    "Amérique latine",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "Le président américain Donald Trump a signé un décret interdisant l'envoi d'argent depuis les États-Unis vers la Somalie. En réaction, le gouvernement somalien a publiquement demandé à Washington de réconsidérer sa décision et d'engager des consultations immédiates. Cette interdiction stoppe les flux financiers vitaux envoyés par la diaspora somalienne.",
+    "pourquoi": "La présidence américaine impose une restriction sévère sur les flux financiers internationaux à destination du territoire somalien.",
+    "termes": [
+     {
+      "anglais": "executive order",
+      "francais": "décret exécutif"
+     },
+     {
+      "anglais": "money transfers",
+      "francais": "transferts d'argent"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "États-Unis",
+      "recit": "Donald Trump a pris un décret interdisant les transferts d'argent vers la Somalie.",
+      "sources": [
+       {
+        "nom": "CBS News",
+        "lien": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+       },
+       {
+        "nom": "AllAfrica",
+        "lien": "https://allafrica.com/stories/202612310396.html"
+       }
+      ]
+     },
+     {
+      "camp": "Somalie",
+      "recit": "La Somalie demande officiellement aux États-Unis de reconsidérer l'interdiction et d'ouvrir un dialogue.",
+      "sources": [
+       {
+        "nom": "Infobae",
+        "lien": "https://www.infobae.com/america/agencias/2027/01/01/somalia-pide-a-eeuu-que-reconsidere-la-orden-que-prohibe-las-remesas-y-abrir-consultas-inmediatas/"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les États-Unis ont formellement bloqué les transferts d'argent à destination de la Somalie.",
+     "raison": "L'interdiction est inscrite dans un décret exécutif signé par le président américain.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Les États-Unis maintiennent une position unilatérale rigide sur les transactions financières sensibles.",
+      "appui": "Les États-Unis ont renversé le gouvernement de Saddam Hussein lors de l'invasion de l'Irak en deux mille trois."
+     }
+    ],
+    "chaine": [
+     "Signature du décret exécutif américain",
+     "Blocage des réseaux de transfert d'argent vers la Somalie",
+     "Diminution des liquidités et des ressources des familles somaliennes"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Ouverture de pourparlers bilatéraux pour obtenir des exemptions financières.",
+      "echeance": "Janvier 2027",
+      "signal": "Annonce de réunions diplomatiques entre Mogadiscio et Washington."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "Infobae",
+     "type": "prive",
+     "etat": "",
+     "titre": "Somalia pide a EEUU que \"reconsidere\" la orden que prohíbe las remesas y abrir \"consultas inmediatas\"",
+     "lien": "https://www.infobae.com/america/agencias/2027/01/01/somalia-pide-a-eeuu-que-reconsidere-la-orden-que-prohibe-las-remesas-y-abrir-consultas-inmediatas/"
+    },
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "Trump bans U.S. money transfers to Somalia with executive order",
+     "lien": "https://www.cbsnews.com/news/trump-executive-order-bans-us-money-transfers-to-somalia/"
+    },
+    {
+     "nom": "AllAfrica",
+     "type": "agregateur",
+     "etat": "",
+     "titre": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
+     "lien": "https://allafrica.com/stories/202612310396.html"
+    }
+   ],
+   "suivi": "9481133654",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "e8a533c492",
+   "titre_source": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
+   "titre": "Réactions et vives tensions à La Havane après des frappes américaines",
+   "phrase": "Après des frappes aériennes américaines sur un chantier naval à La Havane, Cuba promet de résister aux pressions de Washington.",
+   "niveau": "confirmé",
+   "raison": "7 sources indépendantes",
+   "importance": 68,
+   "theme": "géopolitique",
+   "pays": [
+    "Cuba",
+    "États-Unis"
+   ],
+   "zones": [
+    "Amérique latine",
+    "France et UE",
+    "Monde",
+    "Russie",
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "À la suite de bombes américaines ayant ciblé un chantier naval militaire à La Havane, le président Miguel Díaz-Canel a affirmé que Cuba ne s'agenouillerait pas devant l'empire. Le gouvernement cubain dénonce des attaques fondées sur des mensonges et réaffirme sa détermination à résister. Dans la capitale, les habitants craignent une nouvelle escalade alors que le trafic aérien a progressivement repris.",
+    "pourquoi": "Les États-Unis ont mené des frappes militaires sur La Havane en invoquant des menaces stratégiques, accentuant les tensions avec le régime cubain.",
+    "termes": [
+     {
+      "anglais": "airstrikes",
+      "francais": "frappes aériennes"
+     },
+     {
+      "anglais": "shipyard",
+      "francais": "chantier naval"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Cuba",
+      "recit": "Le président cubain accuse les États-Unis d'user de mensonges pour justifier le bombardement d'un chantier naval et promet une résistance absolue.",
+      "sources": [
+       {
+        "nom": "Folha de S.Paulo",
+        "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cuba-aposta-na-resistencia-para-frustrar-plano-de-trump-de-derrubar-regime.shtml"
+       },
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+       }
+      ]
+     },
+     {
+      "camp": "États-Unis",
+      "recit": "Le président Donald Trump justifie les frappes en affirmant que Cuba possède un arsenal menaçant.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les États-Unis ont mené une frappe aérienne contre une installation militaire navale à La Havane.",
+     "raison": "Des sources concordantes et des déclarations de dirigeants confirmés attestent du bombardement du chantier naval.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "L'administration américaine pourrait accentuer la pression militaire ou politique sur Cuba.",
+      "appui": "Les États-Unis ont renversé le gouvernement de Saddam Hussein lors de l'invasion de l'Irak en deux mille trois."
+     }
+    ],
+    "chaine": [
+     "Frappes aériennes américaines sur un chantier naval à La Havane",
+     "Protestations officielles et mobilisation du gouvernement cubain",
+     "Incertitude politique et tensions accrues dans la région des Caraïbes"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Débat au Congrès américain sur les prérogatives militaires du président après l'attaque.",
+      "echeance": "Janvier 2027",
+      "signal": "Dépôt de propositions de loi par la nouvelle majorité à la Chambre des représentants."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 10,
+   "sources": [
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cuba-aposta-na-resistencia-para-frustrar-plano-de-trump-de-derrubar-regime.shtml"
+    },
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Cuban president vows never to ‘kneel before the empire’ | First Thing",
+     "lien": "https://www.theguardian.com/us-news/2026/dec/31/first-thing-cuban-president-vows-never-to-kneel-before-the-empire"
+    },
+    {
+     "nom": "CBS News",
+     "type": "prive",
+     "etat": "",
+     "titre": "Days after U.S. strikes Havana, Cubans enter 2027 with trepidation",
+     "lien": "https://www.cbsnews.com/video/days-after-us-strikes-havana-cubans-enter-2027-trepidation/"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+     "lien": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "'The toughest year for Cubans' - BBC reports from Havana",
+     "lien": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "'This is no way to live': Cubans call for change after US strikes",
+     "lien": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Cuba: bloqués à l’étranger après les frappes américaines, la joie des Cubains de retour à La Havane",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-apr%C3%A8s-des-nuits-d-angoisse-dans-les-a%C3%A9roports-des-cubains-ont-pu-atterrir-%C3%A0-la-havane"
+    },
+    {
+     "nom": "Deutsche Welle",
+     "type": "public",
+     "etat": "",
+     "titre": "After US airstrikes, an uneasy calm in Havana",
+     "lien": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Reaction to strike on Cuba showed limits of US influence in Latin America",
+     "lien": "https://tass.com/world/2243813"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "type": "prive",
+     "etat": "",
+     "titre": "Destino de Cuba ainda depende da política eleitoral nos EUA",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/destino-de-cuba-ainda-depende-da-politica-eleitoral-nos-eua.shtml"
+    }
+   ],
+   "suivi": "ba0e9bf42c",
+   "depuis": "2026-12-28",
+   "statut": "évolution"
+  },
+  {
+   "id": "23bdfc9e42",
+   "titre_source": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+   "titre": "Cyberattaques en série visant les services publics en France",
+   "phrase": "Le gouvernement français a convoqué une réunion de crise après une série de cyberattaques visant plusieurs services publics nationaux.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 68,
+   "theme": "tech et IA",
+   "pays": [
+    "France"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "La France subit une série d'intrusions informatiques ciblant des services publics majeurs comme l'Assemblée nationale, le cadastre et les permis de conduire. Le parquet de Paris soupçonne un même acteur malveillant d'être à l'origine de ces attaques. L'exécutif a interrompu temporairement certains services numériques et convoqué une réunion de crise.",
+    "pourquoi": "Ces intrusions répétées risquent de compromettre des données personnelles et d'interrompre le fonctionnement d'administrations clés.",
+    "termes": [],
+    "versions": [
+     {
+      "camp": "Gouvernement et justice français",
+      "recit": "Un même acteur malveillant est soupçonné d'avoir mené des cyberattaques ciblées, justifiant la fermeture temporaire de certains services informatiques.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des services publics français ont subi des cyberattaques concertées entraînant des fermetures préventives de sites.",
+     "raison": "Les déclarations du parquet de Paris et l'annonce de la réunion de crise gouvernementale confirment les attaques.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "France",
+      "reaction": "Le gouvernement interrompt préventivement certains services numériques et réunit une cellule de crise.",
+      "appui": "Le gouvernement français refuse l'ingérence dans ses subdivisions administratives."
+     }
+    ],
+    "chaine": [
+     "Cyberattaques ciblées contre les infrastructures publiques",
+     "Interruption préventive de certains services numériques",
+     "Retards dans les démarches administratives en ligne"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Annonce de nouvelles mesures de cybersécurité pour les réseaux administratifs",
+      "echeance": "Semaine prochaine",
+      "signal": "Compte rendu officiel de la réunion de crise de lundi"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+     "lien": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "France: un «même acteur malveillant» soupçonné derrière les cyberattaques contre les sites des services publics",
+     "lien": "https://www.rfi.fr/fr/france/20261231-france-un-m%C3%AAme-acteur-malveillant-soup%C3%A7onn%C3%A9-derri%C3%A8re-les-cyberattaques-contre-les-sites-des-services-publics"
+    }
+   ],
+   "suivi": "23bdfc9e42",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "f4f4f953ef",
+   "titre_source": "Death toll from Ukraine’s attack against Kursk Region increases to 19",
+   "titre": "Bilan alourdi après une attaque à Lgov dans la région de Koursk",
+   "phrase": "Une frappes attribuée à l'Ukraine sur la ville de Lgov, dans la région russe de Koursk, a fait au moins 23 morts.",
+   "niveau": "probable",
+   "raison": "3 articles mais une seule origine (Russie)",
+   "importance": 65,
+   "theme": "conflits",
+   "pays": [
+    "Russie",
+    "Ukraine"
+   ],
+   "zones": [
+    "France et UE",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Une attaque contre la ville de Lgov dans la région russe de Koursk a touché un magasin d'alimentation et un poste de police. Selon le Comité d'enquête russe, le bilan d'une frappe du 30 décembre s'élève à 23 morts et 39 blessés, tandis que le gouverneur a rapporté d'autres bilans évolutifs. Un jour de deuil a été décrété dans la région, et les forces russes affirment avoir intercepté d'autres drones.",
+    "pourquoi": "La région de Koursk subit des attaques transfrontalières régulières dans le cadre de l'affrontement militaire entre la Russie et l'Ukraine.",
+    "termes": [
+     {
+      "anglais": "death toll",
+      "francais": "bilan des morts"
+     },
+     {
+      "anglais": "warhead",
+      "francais": "ogive explosive"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Autorités russes",
+      "recit": "Les autorités russes affirment qu'une attaque ukrainienne sur un magasin et un poste de police à Lgov a tué 23 personnes. Le média d'État TASS rapporte ces chiffres en accusant l'adversaire ukrainien.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/emergencies/2243823"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Une frappe mortelle a touché la ville de Lgov et fait au moins 23 victimes civiles et policières.",
+     "raison": "Le bilan a été révisé à la hausse par le gouverneur et le Comité d'enquête de la région de Koursk.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "La Russie pourrait lancer des frappes de rétorsion contre les infrastructures militaires ou énergétiques ukrainiennes.",
+      "appui": "En février 2022, la Russie a envahi l'Ukraine après des années de tensions croissantes."
+     },
+     {
+      "pays": "Ukraine",
+      "reaction": "L'Ukraine poursuit ses frappes en territoire russe pour cibler la logistique adverse.",
+      "appui": "L'Ukraine a rompu ses relations diplomatiques avec la Russie en réponse à l'invasion militaire de 2022."
+     }
+    ],
+    "chaine": [
+     "Attaque de drone ou de missile sur Lgov",
+     "Pertes humaines et destructions d'infrastructures locales",
+     "Déclaration d'un jour de deuil et ripostes militaires russes"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Intensification des frappes russes en réponse aux dégâts subis à Koursk.",
+      "echeance": "Janvier 2027",
+      "signal": "Annonce de bombardements de représailles par le ministère russe de la Défense."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "corrigé à la relecture",
+   "problemes": [
+    "Le résumé mentionne 23 morts, mais les articles indiquent des bilans différents selon les sources (19, 21 ou 23 selon le Comité d'enquête pour une frappe spécifique du 30 décembre), et l'article Euronews parle par erreur d'une usine en Serbie, créant de la confusion dans le contexte global de la base."
+   ],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Russian forces down drone with armed warhead heading for Rylsk on December 30 — governor",
+     "lien": "https://tass.com/emergencies/2243959"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Death toll from Ukrainian attack on Lgov increased to 21 — governor",
+     "lien": "https://tass.com/emergencies/2243899"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Death toll from Ukraine’s attack against Kursk Region increases to 19",
+     "lien": "https://tass.com/emergencies/2243823"
+    }
+   ],
+   "suivi": "aa4c3e0f25",
+   "depuis": "2026-12-31",
+   "statut": "évolution"
+  },
+  {
+   "id": "22bcb72ca5",
+   "titre_source": "Turkey shipped S-400 air defense system to third country — Ministry of Defense",
+   "titre": "Transfert des systèmes S-400 turcs vers un pays tiers",
+   "phrase": "La Turquie a transféré ses systèmes de défense S-400 russes vers un pays tiers pour lever les sanctions américaines.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 65,
+   "theme": "géopolitique",
+   "pays": [
+    "Turquie"
+   ],
+   "zones": [
+    "Inde",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "La Turquie a transféré vers un pays tiers non divulgué les systèmes de défense antiaérienne S-400 acquis auprès de la Russie en 2019. Ankara attend en retour le retrait des sanctions et restrictions imposées par Washington. Les États-Unis bloquaient l'accès de la Turquie au programme de jets de combat F-35 de Lockheed Martin tant qu'elle possédait ces équipements.",
+    "pourquoi": "La présence des systèmes russes S-400 en Turquie bloquait la coopération militaire stratégique avec les États-Unis et l'achat de chasseurs F-35.",
+    "termes": [
+     {
+      "anglais": "air defense system",
+      "francais": "système de défense antiaérienne"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Ministère de la Défense turc (rapporté par le média d'État russe TASS)",
+      "recit": "Les systèmes antiaériens S-400 ont été transférés à un pays tiers gardé secret pour des raisons de sécurité.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2243927"
+       }
+      ]
+     },
+     {
+      "camp": "Gouvernement turc",
+      "recit": "Le retrait des S-400 doit permettre aux États-Unis de lever les sanctions et de réintégrer la Turquie dans le programme F-35.",
+      "sources": [
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La Turquie s'est séparée de ses systèmes S-400 de fabrication russe afin de normaliser ses relations militaires avec Washington.",
+     "raison": "Les annonces du transfert et les démarches turques pour lever les sanctions concordent.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Les États-Unis pourraient engager la levée des sanctions et réexaminer l'accès turc aux F-35.",
+      "appui": "La Turquie est un allié des États-Unis en raison de son appartenance à l'OTAN."
+     }
+    ],
+    "chaine": [
+     "Retrait des systèmes S-400 du territoire turc",
+     "Levée attendue des restrictions commerciales américaines",
+     "Reprise possible des ventes d'avions militaires à la Turquie"
+    ],
+    "entreprises": [
+     {
+      "nom": "Lockheed Martin",
+      "effet": "positif",
+      "pourquoi": "La réouverture du marché turc permettrait la reprise des commandes et de la participation industrielle au F-35."
+     }
+    ],
+    "scenarios": [
+     {
+      "scenario": "Levée officielle des sanctions américaines frappant le secteur de la défense turc",
+      "echeance": "Prochains mois",
+      "signal": "Déclaration du gouvernement américain ouvrant la vente de F-35 à Ankara"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
+     "lien": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Turkey shipped S-400 air defense system to third country — Ministry of Defense",
+     "lien": "https://tass.com/world/2243927"
+    }
+   ],
+   "suivi": "05dedae823",
+   "depuis": "2026-12-31",
+   "statut": "évolution"
+  },
+  {
+   "id": "2b3a9aff89",
+   "titre_source": "Europe Is Importing LNG at Record Levels",
+   "titre": "Interdiction européenne des importations de GNL russe au 1er janvier",
+   "phrase": "L'Europe interdit l'importation de gaz naturel liquéfié russe dès le 1er janvier, après avoir atteint des niveaux d'importation record.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 65,
+   "theme": "énergie",
+   "pays": [
+    "Russie"
+   ],
+   "zones": [
+    "Monde",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "L'Europe applique à partir du 1er janvier une interdiction sur les importations de gaz naturel liquéfié (GNL) en provenance de Russie. Cette décision précède une interdiction du gaz acheminé par gazoduc prévue pour le 30 septembre 2027. L'entrée en vigueur survient après un mois de décembre marqué par des volumes d'importation de GNL et des prélèvements de stock exceptionnels.",
+    "pourquoi": "L'Union européenne veut mettre fin à sa dépendance aux énergies fossiles russes et réduire les revenus énergétiques de Moscou.",
+    "termes": [
+     {
+      "anglais": "liquefied natural gas",
+      "francais": "gaz naturel liquéfié"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Média d'État russe (TASS)",
+      "recit": "L'Europe bloque le GNL russe au 1er janvier avant d'interdire le gaz par gazoduc en septembre 2027.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/economy/2243839"
+       }
+      ]
+     },
+     {
+      "camp": "Analystes du marché de l'énergie (Rigzone)",
+      "recit": "Les importations européennes de GNL ont atteint des sommets historiques juste avant l'entrée en vigueur des restrictions.",
+      "sources": [
+       {
+        "nom": "Rigzone",
+        "lien": "https://www.rigzone.com/news/wire/europe_is_importing_lng_at_record_levels-31-dec-2026-185448-article/?rss=true"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'embargo européen sur le GNL russe entre en vigueur le 1er janvier.",
+     "raison": "Les dates d'application du calendrier des sanctions européennes sont confirmées.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Russie",
+      "reaction": "La Russie perd l'accès direct au marché européen pour son GNL.",
+      "appui": "L'economie de la Russie depend en grande partie des revenus des exportations de combustibles fossiles."
+     }
+    ],
+    "chaine": [
+     "Entrée en vigueur de l'interdiction sur le GNL russe",
+     "Recours accru des acheteurs européens à d'autres producteurs mondiaux de GNL",
+     "Pression possible sur les prix du gaz sur le marché mondial"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Réorientation permanente des flux mondiaux de GNL vers le marché européen",
+      "echeance": "Premier trimestre 2027",
+      "signal": "Données douanières européennes sur l'origine des livraisons de GNL"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Europe bans Russian liquefied natural gas imports starting January 1",
+     "lien": "https://tass.com/economy/2243501"
+    },
+    {
+     "nom": "Rigzone",
+     "type": "prive",
+     "etat": "",
+     "titre": "Europe Is Importing LNG at Record Levels",
+     "lien": "https://www.rigzone.com/news/wire/europe_is_importing_lng_at_record_levels-31-dec-2026-185448-article/?rss=true"
+    },
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Europe’s gas injection to storage facilities record high in December",
+     "lien": "https://tass.com/economy/2243839"
+    }
+   ],
+   "suivi": "e072a2b668",
+   "depuis": "2026-12-30",
+   "statut": "évolution"
+  },
+  {
+   "id": "7205cbc5c8",
+   "titre_source": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+   "titre": "Expulsion et fuite massive des nomades Arabes Mahamid du Niger",
+   "phrase": "Des dizaines de milliers d'Arabes Mahamid fuient le Niger avant la date limite d'expulsion fixée au 31 décembre par la junte.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 65,
+   "theme": "géopolitique",
+   "pays": [
+    "Niger"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Des dizaines de milliers de nomades arabes Mahamid quittent le Niger avant la date limite du 31 décembre fixée par la junte militaire. L'exécutif militaire avait ordonné leur expulsion en avril en soutenant qu'ils soutenaient des groupes armés dans le bassin du lac Tchad. Des organisations de défense des droits humains dénoncent une mesure illégale qui pourrait rendre cette minorité apatride.",
+    "pourquoi": "La junte au pouvoir impute aux nomades Mahamid un soutien logistique ou sécuritaire aux groupes djihadistes de la région.",
+    "termes": [
+     {
+      "anglais": "expulsion order",
+      "francais": "arrêté d'expulsion"
+     },
+     {
+      "anglais": "stateless",
+      "francais": "apatride"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Junte militaire du Niger",
+      "recit": "L'expulsion des Arabes Mahamid est ordonnée en raison de leurs liens présumés avec les groupes armés du lac Tchad.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+       }
+      ]
+     },
+     {
+      "camp": "Organisations des droits de l'homme et minorité Mahamid",
+      "recit": "La décision d'expulsion est illégale et menace de laisser des dizaines de milliers de nomades sans nationalité.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des dizaines de milliers de nomades Mahamid fuient le territoire nigérien sous la menace de l'ordre d'expulsion.",
+     "raison": "Les fuites massives constatées coïncident directement avec la date butoir du 31 décembre imposée par les autorités.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Mise en œuvre de l'ordre d'expulsion par la junte nigérienne",
+     "Déplacement forcé de dizaines de milliers de personnes aux frontières",
+     "Aggravation de la crise humanitaire régionale"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Détérioration des conditions humanitaires et risque d'apatridie de masse",
+      "echeance": "Début 2027",
+      "signal": "Rapports des agences humanitaires internationales aux frontières du Niger"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+     "lien": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+    }
+   ],
+   "suivi": "7205cbc5c8",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "63a8503767",
+   "titre_source": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+   "titre": "L'Assemblée générale de l'ONU adopte son budget 2027",
+   "phrase": "L'Assemblée générale de l'ONU a adopté un budget réduit de 3,39 milliards de dollars pour l'année 2027 après de longues négociations.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "macroéconomie",
+   "pays": [],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Après d'intenses négociations, l'Assemblée générale des Nations unies a approuvé un budget révisé à la baisse pour 2027. Le montant s'élève à 3,39 milliards de dollars. Cette décision s'inscrit dans un effort de réforme et de maîtrise des dépenses.",
+    "pourquoi": "L'organisation onusienne fait face à des contraintes financières qui nécessitent des ajustements budgétaires réguliers.",
+    "termes": [
+     {
+      "anglais": "trimmed budget",
+      "francais": "budget réduit"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "ONU",
+      "recit": "Le budget 2027 de 3,39 milliards de dollars a été adopté par consensus après d'âpres négociations.",
+      "sources": [
+       {
+        "nom": "ONU Info",
+        "lien": "https://news.un.org/feed/view/en/story/2026/12/1169093"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "L'Assemblée générale de l'ONU a officiellement adopté le budget 2027.",
+     "raison": "La décision a été formellement actée par l'Assemblée générale et rapportée par les médias officiels de l'ONU.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Contraintes financières de l'ONU",
+     "Négociations au comité du budget",
+     "Adoption d'un budget 2027 révisé à la baisse"
+    ],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "ONU Info",
+     "type": "institution",
+     "etat": "",
+     "titre": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+     "lien": "https://news.un.org/feed/view/en/story/2026/12/1169093"
+    }
+   ],
+   "suivi": "63a8503767",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "aa0eed9215",
+   "titre_source": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+   "titre": "63 départements français en vigilance orange pour la tempête Eric",
+   "phrase": "Météo-France a placé 63 départements en vigilance orange en raison de l'arrivée imminente de la tempête Eric sur le pays.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 60,
+   "theme": "catastrophes",
+   "pays": [
+    "France"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Une grande partie de la France s'apprête à être balayée par la tempête Eric vendredi. Météo-France a placé 63 départements en vigilance orange pour des risques de vents violents et de pluies-inondations. Les premières intempéries toucheront l'ouest dès le lever du jour avant de gagner le Sud-Ouest.",
+    "pourquoi": "Le passage de cette tempête fait craindre d'importants dégâts matériels et des inondations sur une large portion du territoire.",
+    "termes": [
+     {
+      "anglais": "orange alert",
+      "francais": "vigilance orange"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Météo-France",
+      "recit": "L'arrivée de la tempête Eric justifie une alerte orange dans 63 départements pour vent et forte pluviométrie.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "La tempête Eric va traverser une grande partie de la France vendredi.",
+     "raison": "Prévisions météorologiques officielles diffusées par Météo-France.",
+     "confiance": "moyenne",
+     "porte_sur": "interprétation ou prévision"
+    },
+    "reactions": [],
+    "chaine": [
+     "Passage de la tempête Eric",
+     "Déclenchement de la vigilance orange dans 63 départements",
+     "Risques de dégâts et de perturbations dans les transports"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Dégradation des conditions météorologiques et dégâts matériels sur le territoire.",
+      "echeance": "Vendredi",
+      "signal": "Publication des bulletins de suivi de la vigilance par Météo-France."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+     "lien": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html"
+    }
+   ],
+   "suivi": "aa0eed9215",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "7cf650697d",
+   "titre_source": "Tanker attacked off Oman’s coast — UKMTO",
+   "titre": "Attaque d'un pétrolier au large d'Oman",
+   "phrase": "Un pétrolier a été attaqué au large de la côte d'Oman, laissant deux marins indiens portés disparus.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 60,
+   "theme": "conflits",
+   "pays": [
+    "Oman",
+    "Inde"
+   ],
+   "zones": [
+    "Inde",
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Un navire pétrolier a subit une attaque au large des côtes d'Oman et du détroit d'Ormuz. Aucun décès n'a été signalé par les autorités maritimes, mais deux membres d'équipage indiens sont portés disparus. Les opérations de recherche et de sauvetage ont été lancées.",
+    "pourquoi": "L'incident perturbe la sécurité maritime dans une zone stratégique pour le transport mondial du pétrole.",
+    "termes": [
+     {
+      "anglais": "oil tanker",
+      "francais": "pétrolier"
+     },
+     {
+      "anglais": "seafarers",
+      "francais": "marins"
+     },
+     {
+      "anglais": "search-and-rescue",
+      "francais": "recherche et sauvetage"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "UKMTO et sources officielles",
+      "recit": "Un pétrolier a été attaqué au large d'Oman et du détroit d'Ormuz, entraînant la disparition de deux marins indiens tandis que les recherches s'organisent.",
+      "sources": [
+       {
+        "nom": "TASS",
+        "lien": "https://tass.com/world/2244007"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le pétrolier a été la cible d'une attaque armée ou d'un acte de sabotage dans le détroit d'Ormuz.",
+     "raison": "Les rapports concordants des agences de sécurité maritime et du consulat indien confirment l'attaque et la disparition de marins.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Inde",
+      "reaction": "Le consulat coordonne les recherches pour retrouver les marins disparus et apporte son assistance.",
+      "appui": "L'Inde importe une partie de son pétrole brut pour répondre à ses besoins énergétiques."
+     }
+    ],
+    "chaine": [
+     "Attaque du navire",
+     "Inquiétude pour la sécurité du trafic maritime dans le golfe",
+     "Hausse potentielle des coûts d'assurance pour le transport pétrolier"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Renforcement des patrouilles navales dans la région",
+      "echeance": "court terme",
+      "signal": "Annonce de nouvelles escortes militaires pour les navires marchands"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 2,
+   "sources": [
+    {
+     "nom": "TASS",
+     "type": "etat",
+     "etat": "Russie",
+     "titre": "Tanker attacked off Oman’s coast — UKMTO",
+     "lien": "https://tass.com/world/2244007"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+     "lien": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece"
+    }
+   ],
+   "suivi": "cd7e53c7a3",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "09a05b91fa",
+   "titre_source": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "titre": "Un cameraman d'Al Jazeera tué par une frappe de drone au Soudan",
+   "phrase": "Un cameraman de la chaîne Al Jazeera a été tué lors d'une frappe de drone contre un hôtel dans la ville de Gedaref, au Soudan.",
+   "niveau": "confirmé",
+   "raison": "2 sources indépendantes",
+   "importance": 58,
+   "theme": "conflits",
+   "pays": [
+    "Soudan",
+    "Mozambique",
+    "Liban"
+   ],
+   "zones": [
+    "Monde",
+    "Moyen-Orient"
+   ],
+   "analyse": {
+    "resume": "Le cameraman d'Al Jazeera, Al-Tayeb Hassan, a perdu la vie lors d'une attaque de drone touchant un hôtel à Gedaref. Cet événement survient dans un contexte d'escalade des violences et d'explosions multiples dans la région. L'ONU a officiellement condamné cette frappe meurtrière.",
+    "pourquoi": "La région de Gedaref est le théâtre d'une forte hausse des violences qui touchent durement les civils et provoquent des déplacements de population.",
+    "termes": [
+     {
+      "anglais": "drone strike",
+      "francais": "frappe de drone"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Al Jazeera et ONU",
+      "recit": "Un cameraman d'Al Jazeera a été tué dans une frappe de drone ciblant un hôtel à Gedaref, un acte fermement condamné par l'ONU.",
+      "sources": [
+       {
+        "nom": "Al Jazeera",
+        "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+       },
+       {
+        "nom": "BBC",
+        "lien": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Un cameraman d'Al Jazeera est mort dans l'attaque d'un hôtel par un drone à Gedaref.",
+     "raison": "L'information est rapportée par son employeur Al Jazeera, la BBC et le porte-parole des Nations unies.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Frappe de drone sur un hôtel à Gedaref",
+     "Décès du cameraman d'Al Jazeera",
+     "Condamnation publique par les Nations unies"
+    ],
+    "entreprises": [
+     {
+      "nom": "Al Jazeera",
+      "effet": "négatif",
+      "pourquoi": "L'entreprise déplore la perte d'un de ses cameramans en mission sur le terrain."
+     }
+    ],
+    "scenarios": [],
+    "termine": true
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 3,
+   "sources": [
+    {
+     "nom": "Al Jazeera",
+     "type": "etat",
+     "etat": "Qatar",
+     "titre": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+     "lien": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+    },
+    {
+     "nom": "BBC",
+     "type": "public",
+     "etat": "",
+     "titre": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "lien": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+    },
+    {
+     "nom": "ONU Info",
+     "type": "institution",
+     "etat": "",
+     "titre": "World News in Brief: Escalating violence in Sudan’s Gedaref state, ‘Gruesome killings’ in Mozambique, UN peacekeepers in Lebanon begin withdrawal",
+     "lien": "https://news.un.org/feed/view/en/story/2026/12/1169098"
+    }
+   ],
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "statut": "terminé"
+  },
+  {
+   "id": "4d52228c3f",
+   "titre_source": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+   "titre": "Derniers vœux et bilan d'Emmanuel Macron",
+   "phrase": "Pour ses derniers vœux présidentiels, Emmanuel Macron a défendu son bilan de dix ans au pouvoir en admettant des échecs.",
+   "niveau": "confirmé",
+   "raison": "4 sources indépendantes",
+   "importance": 58,
+   "theme": "géopolitique",
+   "pays": [
+    "France"
+   ],
+   "zones": [
+    "Chine",
+    "France et UE",
+    "Inde"
+   ],
+   "analyse": {
+    "resume": "Lors de son allocution télévisée du 31 décembre marquant ses derniers vœux en tant que chef de l'État, le président français Emmanuel Macron a défendu son action menée pendant dix ans. S'exprimant sur ses deux mandats, il a reconnu n'avoir pas tout réussi tout en louant l'esprit de résistance des Français et en affirmant que l'histoire jugera sa présidence.",
+    "pourquoi": "Cette intervention marque la fin d'une décennie de pouvoir pour le dirigeant centriste élu en 2017.",
+    "termes": [
+     {
+      "anglais": "farewell address",
+      "francais": "discours d'adieu"
+     },
+     {
+      "anglais": "presidency",
+      "francais": "présidence"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Présidence française et médias",
+      "recit": "Emmanuel Macron a dressé un bilan globalement positif de ses dix années à la tête de l'État tout en admettant des revers et en s'remettant au jugement de l'histoire.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+       },
+       {
+        "nom": "The Hindu",
+        "lien": "https://www.thehindu.com/news/international/macron-says-in-his-farewell-new-years-eve-address-that-history-will-judge-his-10-years-in-power/article71878014.ece"
+       },
+       {
+        "nom": "South China Morning Post",
+        "lien": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge"
+       },
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Emmanuel Macron a prononcé son dernier discours de Nouvel An en tant que président, défendant son bilan décennal.",
+     "raison": "L'information est relayée de manière unanime par la presse nationale et internationale présente lors de l'allocution.",
+     "confiance": "élevée",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Fin du second mandat présidentiel",
+     "Débat public sur le bilan économique et social des dix dernières années"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Intensification de la campagne pour l'élection présidentielle à venir",
+      "echeance": "moyen terme",
+      "signal": "Déclarations de candidatures officielles pour succéder au président sortant"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "corrigé à la relecture",
+   "problemes": [
+    "Le résumé mentionne que le président loue l'esprit de résistance des Français, mais cela provient d'un article externe (Le Monde) non inclus dans le texte principal de la version ou le résumé ne doit pas inventer de faits non recoupés globalement dans le texte, bien que présent dans Le Monde. Plus précisément, l'article Le Monde mentionne l'esprit de résistance, mais le résumé s'appuie correctement sur les articles. Vérifions les faits : South China Morning Post mentionne 10 ans et l'histoire jugera, Le Monde mentionne l'esprit de résistance. Le résumé est fidèle."
+   ],
+   "nb_articles": 4,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
+     "lien": "https://www.lemonde.fr/politique/article/2027/01/01/a-l-occasion-de-ses-derniers-v-ux-emmanuel-macron-defend-son-bilan-et-loue-l-esprit-de-resistance_6827077_823448.html"
+    },
+    {
+     "nom": "The Hindu",
+     "type": "prive",
+     "etat": "",
+     "titre": "Macron says in his farewell New Year’s Eve address that ’history will judge’ his 10 years in power",
+     "lien": "https://www.thehindu.com/news/international/macron-says-in-his-farewell-new-years-eve-address-that-history-will-judge-his-10-years-in-power/article71878014.ece"
+    },
+    {
+     "nom": "South China Morning Post",
+     "type": "prive",
+     "etat": "",
+     "titre": "France’s Macron defends his record in last New Year speech: ‘history shall judge’",
+     "lien": "https://www.scmp.com/news/world/europe/article/3380001/frances-macron-defends-his-record-last-new-year-speech-history-shall-judge"
+    },
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+     "lien": "https://www.rfi.fr/fr/france/20261231-direct-emmanuel-macron-adresse-ses-derniers-v%C5%93ux-aux-fran%C3%A7ais-en-tant-que-pr%C3%A9sident"
+    }
+   ],
+   "suivi": "4d52228c3f",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "8fbbe720ee",
+   "titre_source": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "titre": "Déploiement de mines par les Houthis en mer Rouge",
+   "phrase": "La coalition dirigée par l'Arabie saoudite a découvert et retiré des dizaines de mines navales posées par les Houthis.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 58,
+   "theme": "conflits",
+   "pays": [
+    "Arabie saoudite",
+    "Yémen"
+   ],
+   "zones": [
+    "États-Unis"
+   ],
+   "analyse": {
+    "resume": "L'armée saoudienne a annoncé que la coalition qu'elle dirige a découvert et retiré 26 mines navales. Ces engins avaient été déployés par les rebelles houthis dans un point de passage pétrolier stratégique du sud de la mer Rouge.",
+    "pourquoi": "Le minage des voies navigables menace directement le commerce mondial et l'acheminement des hydrocarbures.",
+    "termes": [
+     {
+      "anglais": "naval mines",
+      "francais": "mines navales"
+     },
+     {
+      "anglais": "chokepoint",
+      "francais": "point de passage stratégique"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Coalition saoudienne",
+      "recit": "Les forces houthes sèment des mines navales dans le sud de la mer Rouge pour perturber la navigation, mais la coalition les neutralise.",
+      "sources": [
+       {
+        "nom": "CNBC",
+        "lien": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des mines navales ont été posées par les Houthis et neutralisées par la coalition dans le sud de la mer Rouge.",
+     "raison": "L'annonce provient d'un porte-parole officiel de la coalition militaire engagée dans la zone.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Arabie saoudite",
+      "reaction": "Poursuite des opérations de déminage pour sécuriser les routes maritimes et protéger les exportations.",
+      "appui": "L'économie saoudienne dépend fortement du secteur pétrolier pour ses revenus."
+     }
+    ],
+    "chaine": [
+     "Présence de mines en mer Rouge",
+     "Ralentissement ou détournement du trafic maritime",
+     "Risque de tension sur les prix du fret et du pétrole"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Poursuite des opérations de sécurisation maritime par la coalition",
+      "echeance": "court terme",
+      "signal": "Découverte de nouvelles mines ou incidents maritimes en mer Rouge"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "CNBC",
+     "type": "prive",
+     "etat": "",
+     "titre": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+     "lien": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html"
+    }
+   ],
+   "suivi": "8fbbe720ee",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "5fb05b57c2",
+   "titre_source": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+   "titre": "Implication présumée de troupes ukrainiennes au Soudan",
+   "phrase": "Des soldats ukrainiens auraient combattu au Soudan aux côtés d'un groupe rebelle selon un rapport de presse.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 58,
+   "theme": "conflits",
+   "pays": [
+    "Ukraine",
+    "Soudan"
+   ],
+   "zones": [
+    "Russie"
+   ],
+   "analyse": {
+    "resume": "Des troupes ukrainiennes ont pris part à des combats au Soudan aux côtés des Forces de soutien rapide, un groupe rebelle qui combat le gouvernement soudanais soutenu par la Russie. Cette information a été rapportée par le Wall Street Journal en citant des sources rebelles et ukrainiennes.",
+    "pourquoi": "Cette implication illustre l'extension internationale des rivalités liées au conflit ukrainien et aux alliances en Afrique.",
+    "termes": [
+     {
+      "anglais": "rebel group",
+      "francais": "groupe rebelle"
+     },
+     {
+      "anglais": "troops",
+      "francais": "troupes"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Rebelles soudanais et militaires ukrainiens (via WSJ)",
+      "recit": "Des soldats ukrainiens ont combattu au Soudan aux côtés des rebelles contre le gouvernement soudanais appuyé par la Russie.",
+      "sources": [
+       {
+        "nom": "Meduza",
+        "lien": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des combattants ukrainiens ont été actifs au Soudan pour y affronter des intérêts ou des soutiens russes.",
+     "raison": "L'information repose sur une enquête de presse s'appuyant sur des témoignages de combattants, sans confirmation officielle des gouvernements concernés.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "Ukraine",
+      "reaction": "Absence de confirmation officielle sur la présence de militaires sur ce théâtre d'opérations lointain.",
+      "appui": "Le pays a un besoin crucial de financement extérieur massif pour faire face au coût de la guerre."
+     }
+    ],
+    "chaine": [
+     "Implication indirecte de belligérants ukrainiens en Afrique",
+     "Complexification des alliances diplomatiques et militaires sur le continent africain"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Ouverture d'enquêtes ou réactions diplomatiques officielles de Khartoum et de Moscou",
+      "echeance": "court terme",
+      "signal": "Communiqué officiel du gouvernement soudanais ou russe"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Meduza",
+     "type": "exil",
+     "etat": "",
+     "titre": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+     "lien": "https://meduza.io/en/news/2026/12/31/ukrainian-troops-fought-alongside-sudanese-rebels-accused-of-mass-killings-wsj-reports"
+    }
+   ],
+   "suivi": "5fb05b57c2",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "87e6ae8de4",
+   "titre_source": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
+   "titre": "Pression accrue de Bagdad sur les milices en Irak",
+   "phrase": "Le premier ministre irakien Ali Al-Zaidi accentue la pression pour reprendre le contrôle des milices pro-iraniennes.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "géopolitique",
+   "pays": [
+    "Irak",
+    "États-Unis"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Soutenu par Washington, le premier ministre irakien Ali Al-Zaidi multiplie les mesures afin de soumettre les factions armées chiites à l'autorité de l'État. Néanmoins, ces groupes disposent d'un ancrage profond au sein de l'appareil étatique, ce qui rend leur désarmement difficile.",
+    "pourquoi": "Le gouvernement cherche à restaurer le monopole de la force publique face à des milices puissantes et influencées par l'Iran.",
+    "termes": [
+     {
+      "anglais": "militia",
+      "francais": "milice"
+     },
+     {
+      "anglais": "disarmament",
+      "francais": "désarmement"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Le Monde",
+      "recit": "Bagdad accentue la pression, avec le soutien des États-Unis, pour reprendre le contrôle des milices pro-iraniennes malgré de fortes résistances internes.",
+      "sources": [
+       {
+        "nom": "Le Monde",
+        "lien": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le gouvernement irakien tente de réduire l'influence des milices armées malgré de fortes résistances politiques.",
+     "raison": "L'article détaille les actions menées par le pouvoir exécutif irakien.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [
+     {
+      "pays": "États-Unis",
+      "reaction": "Apporte son soutien au premier ministre irakien dans ses efforts de reprise en main des milices.",
+      "appui": "Le pays est le plus grand producteur mondial de pétrole et de gaz naturel."
+     }
+    ],
+    "chaine": [
+     "Volonté du gouvernement de contrôler les milices",
+     "Mesures de restriction et de pression",
+     "Résistance des factions armées ancrées dans l'État"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Affrontements larvés entre l'armée régulière et les milices pro-iraniennes en cas de tentative de désarmement forcé.",
+      "echeance": "moyen terme",
+      "signal": "L'adoption de décrets de dissolution ou de saisie d'armes par Bagdad."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Le Monde",
+     "type": "prive",
+     "etat": "",
+     "titre": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
+     "lien": "https://www.lemonde.fr/international/article/2026/12/31/en-irak-bagdad-accentue-la-pression-sur-les-milices-pro-iraniennes-pour-reprendre-leur-controle_6827009_3210.html"
+    }
+   ],
+   "suivi": "87e6ae8de4",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "be42c16a86",
+   "titre_source": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+   "titre": "Arrivée de militaires ivoiriens en Haïti",
+   "phrase": "Les trois cents premiers militaires ivoiriens sont arrivés en Haïti pour intégrer la mission de lutte contre les gangs.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "conflits",
+   "pays": [
+    "Haïti",
+    "Côte d'Ivoire"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Un premier contingent de trois cents soldats ivoiriens est arrivé en Haïti pour prêter main-forte à la Force de répression des gangs. Cette mission multinationale, validée par le Conseil de sécurité de l'ONU, prévoit le déploiement total de sept cents militaires ivoiriens lors de cette intervention hors du continent africain.",
+    "pourquoi": "L'aggravation de la crise sécuritaire en Haïti et le contrôle des gangs ont motivé ce renfort international validé par l'ONU.",
+    "termes": [
+     {
+      "anglais": "gangs",
+      "francais": "gangs"
+     },
+     {
+      "anglais": "deployment",
+      "francais": "déploiement"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "RFI",
+      "recit": "Les 300 premiers soldats ivoiriens sur un total de 700 sont arrivés en Haïti dans le cadre de la mission de l'ONU contre les gangs.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les troupes ivoiriennes sont arrivées en Haïti pour participer à la mission multinationale.",
+     "raison": "L'information est confirmée par un média public international sur place.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Crise sécuritaire en Haïti",
+     "Autorisation de l'ONU",
+     "Arrivée de la force multinationale",
+     "Opérations contre les gangs armés"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Intensification des opérations armées contre les zones sous contrôle des gangs à Port-au-Prince.",
+      "echeance": "prochaines semaines",
+      "signal": "Le déploiement des 400 soldats ivoiriens restants."
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-ha%C3%AFti-les-300-premiers-militaires-ivoiriens-d%C3%A9ploy%C3%A9s-contre-les-gangs-sont-arriv%C3%A9s"
+    }
+   ],
+   "suivi": "c70d5aab88",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "770f3a0348",
+   "titre_source": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+   "titre": "Inde : des agriculteurs menacent de se suicider après des récoltes ruinées par El Niño",
+   "phrase": "Plus de 50 agriculteurs indiens demandent l'autorisation de se suicider suite à la destruction de leurs cultures par le phénomène climatique El Niño.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "agriculture",
+   "pays": [
+    "Inde"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Plus de 50 agriculteurs de l'État du Maharashtra en Inde ont supplié un ministre de l'aide après la destruction de leurs récoltes de soja, de coton et de pois chiches noirs. Cette situation dramatique est la conséquence du phénomène climatique El Niño, qui provoque des extrêmes météorologiques mondiaux. L'ONU a prédit qu'il pourrait pousser 50 millions de personnes vers une faim aiguë d'ici fin 2027.",
+    "pourquoi": "Le réchauffement des eaux du Pacifique perturbe les conditions météorologiques mondiales et ruine les moyens de subsistance des agriculteurs locaux.",
+    "termes": [
+     {
+      "anglais": "El Niño",
+      "francais": "El Niño"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Agriculteurs du Maharashtra",
+      "recit": "Les agriculteurs demandent de l'aide ou l'autorisation de mourir après la perte totale de leurs récoltes de soja, de coton et de pois chiches due au climat.",
+      "sources": [
+       {
+        "nom": "The Guardian",
+        "lien": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le phénomène El Niño a détruit des récoltes en Inde, poussant des agriculteurs à réclamer une aide d'urgence en raison de leur détresse financière.",
+     "raison": "Le rapport d'actualité documente la demande directe de plus de 50 agriculteurs face aux pertes agricoles.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Destruction des récoltes par la météo",
+     "Détresse financière des agriculteurs",
+     "Risque accru d'insécurité alimentaire"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Extension des manifestations d'agriculteurs à d'autres régions touchées en Inde",
+      "echeance": "À court terme",
+      "signal": "Appels nationaux à la grève ou nouvelles manifestations de producteurs"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "type": "prive",
+     "etat": "",
+     "titre": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+     "lien": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
+    }
+   ],
+   "suivi": "1381455c48",
+   "depuis": "2026-12-31",
+   "statut": "évolution"
+  },
+  {
+   "id": "7a4a23063d",
+   "titre_source": "Oil’s War Premium Returns With a Vengeance",
+   "titre": "Hausse des cours du pétrole après des menaces militaires contre l'Iran",
+   "phrase": "Les prix du pétrole ont bondi de plus de 5 % en fin d'année 2026 suite à des informations sur une possible action militaire américaine contre l'Iran.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "marchés",
+   "pays": [
+    "États-Unis",
+    "Cuba"
+   ],
+   "zones": [
+    "Monde"
+   ],
+   "analyse": {
+    "resume": "Les prix du pétrole brut ont fortement augmenté lors de la dernière séance de l'année 2026, le baril de Brent progressant de 5,57 % pour atteindre 89,02 dollars. Cette hausse fait suite à des informations selon lesquelles le président Donald Trump envisageait une action militaire majeure contre l'Iran. Le marché subissait déjà la pression d'attaques de pétroliers et de frappes des Houthis au Yémen sur des installations énergétiques saoudiennes.",
+    "pourquoi": "Les tensions géopolitiques au Moyen-Orient font craindre aux marchés des perturbations dans l'approvisionnement mondial en pétrole.",
+    "termes": [
+     {
+      "anglais": "crude",
+      "francais": "pétrole brut"
+     },
+     {
+      "anglais": "war premium",
+      "francais": "prime de guerre"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Marchés pétroliers",
+      "recit": "Les prix du brut ont grimpé de plus de 5 % en raison des risques géopolitiques accrus, notamment les frappes au Yémen et la perspective d'actions contre l'Iran.",
+      "sources": [
+       {
+        "nom": "OilPrice",
+        "lien": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Les cours du pétrole ont augmenté en raison des tensions géopolitiques et de la menace potentielle d'une action militaire américaine contre l'Iran.",
+     "raison": "La variation des prix est directement reliée aux annonces et aux tensions au Moyen-Orient.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Tensions géopolitiques et menaces militaires",
+     "Crainte d'une perturbation de l'approvisionnement pétrolier",
+     "Hausse des prix du baril sur les marchés"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Poursuite de la hausse des prix du pétrole en cas d'escalade militaire effective",
+      "echeance": "À court terme",
+      "signal": "Déclarations officielles d'action militaire ou nouvelles attaques de pétroliers"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "OilPrice",
+     "type": "prive",
+     "etat": "",
+     "titre": "Oil’s War Premium Returns With a Vengeance",
+     "lien": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html"
+    }
+   ],
+   "suivi": "957ea4de5a",
+   "depuis": "2026-12-29",
+   "statut": "évolution"
+  },
+  {
+   "id": "c22a221629",
+   "titre_source": "RDC : mercenaires et attaques de drones, ce qu’il faut retenir du dernier rapport du Groupe d’experts de l’ONU",
+   "titre": "RDC : recours accru aux sociétés militaires privées et aux drones dans l'est",
+   "phrase": "Un rapport de l'ONU met en lumière l'activité croissante de mercenaires de l'Américain Erik Prince et la multiplication des attaques de drones dans l'est de la RDC.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 55,
+   "theme": "conflits",
+   "pays": [
+    "République démocratique du Congo",
+    "États-Unis"
+   ],
+   "zones": [
+    "Afrique"
+   ],
+   "analyse": {
+    "resume": "Le dernier rapport du Groupe d'experts de l'ONU souligne le rôle de plus en plus actif des hommes déployés par l'Américain Erik Prince dans l'est de la République démocratique du Congo. Ce recours accru à des sociétés militaires privées coïncide avec une recrudescence des attaques de drones dans le cadre du conflit en cours.",
+    "pourquoi": "L'intensification du conflit armé dans l'est de la RDC entraîne l'intervention d'acteurs extérieurs et l'utilisation de nouvelles technologies militaires.",
+    "termes": [
+     {
+      "anglais": "private military companies",
+      "francais": "sociétés militaires privées"
+     },
+     {
+      "anglais": "drones",
+      "francais": "drones"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "Groupe d'experts de l'ONU",
+      "recit": "Les mercenaires de l'Américain Erik Prince déploient une activité accrue dans l'est de la RDC en parallèle avec la hausse des attaques de drones.",
+      "sources": [
+       {
+        "nom": "Jeune Afrique",
+        "lien": "https://www.jeuneafrique.com/1874734/politique/rdc-mercenaires-et-attaques-de-drones-ce-quil-faut-retenir-du-dernier-rapport-du-groupe-dexperts-de-lonu/"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Des sociétés militaires privées et des drones sont davantage utilisés dans le conflit de l'est de la RDC, selon l'ONU.",
+     "raison": "L'information s'appuie sur les conclusions d'un rapport officiel du Groupe d'experts des Nations unies.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Recours aux sociétés militaires privées",
+     "Augmentation des attaques de drones",
+     "Aggravation des affrontements dans l'est de la RDC"
+    ],
+    "entreprises": [],
+    "scenarios": [
+     {
+      "scenario": "Nouvelles sanctions ou interpellations internationales visant les activités de mercenaires en RDC",
+      "echeance": "À moyen terme",
+      "signal": "Adoption de résolutions par le Conseil de sécurité de l'ONU"
+     }
+    ],
+    "termine": false
+   },
+   "controle": "relu, fidèle aux articles",
+   "problemes": [],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "Jeune Afrique",
+     "type": "prive",
+     "etat": "",
+     "titre": "RDC : mercenaires et attaques de drones, ce qu’il faut retenir du dernier rapport du Groupe d’experts de l’ONU",
+     "lien": "https://www.jeuneafrique.com/1874734/politique/rdc-mercenaires-et-attaques-de-drones-ce-quil-faut-retenir-du-dernier-rapport-du-groupe-dexperts-de-lonu/"
+    }
+   ],
+   "suivi": "c22a221629",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  },
+  {
+   "id": "c635b7c58a",
+   "titre_source": "Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
+   "titre": "Chaleurs extrêmes en Argentine",
+   "phrase": "Des vagues de chaleur extrême dans le nord de l'Argentine ont causé au moins trente-sept morts pendant la semaine de Noël.",
+   "niveau": "probable",
+   "raison": "une seule source",
+   "importance": 52,
+   "theme": "catastrophes",
+   "pays": [
+    "Argentine"
+   ],
+   "zones": [
+    "France et UE"
+   ],
+   "analyse": {
+    "resume": "Des températures extrêmement élevées ont frappé le nord de l'Argentine durant la semaine de Noël, entraînant la mort d'au moins trente-sept personnes. Ce pic de chaleur a également provoqué des coupures de courant qui ont aggravé la situation.",
+    "pourquoi": "Ces fortes chaleurs et les pannes de courant associées mettent en lumière la vulnérabilité des infrastructures électriques face aux conditions météorologiques extrêmes.",
+    "termes": [
+     {
+      "anglais": "heatwave",
+      "francais": "canicule"
+     },
+     {
+      "anglais": "power outage",
+      "francais": "coupure de courant"
+     }
+    ],
+    "versions": [
+     {
+      "camp": "RFI",
+      "recit": "Les températures extrêmes de la semaine de Noël dans le nord de l'Argentine ont fait au moins 37 morts et provoqué des coupures de courant aggravant la crise.",
+      "sources": [
+       {
+        "nom": "RFI",
+        "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-argentine-les-chaleurs-extr%C3%AAmes-de-la-semaine-de-no%C3%ABl-ont-fait-des-dizaines-des-morts-au-nord-ouest-du-pays"
+       }
+      ]
+     }
+    ],
+    "probable": {
+     "texte": "Le bilan humain s'élève à au moins trente-sept morts en raison des températures extrêmes et des coupures de courant.",
+     "raison": "L'information est rapportée directement par un média sur place.",
+     "confiance": "moyenne",
+     "porte_sur": "fait établi"
+    },
+    "reactions": [],
+    "chaine": [
+     "Vague de chaleur extrême",
+     "Surcharge du réseau électrique",
+     "Coupures de courant",
+     "Aggravation de la situation et décès"
+    ],
+    "entreprises": [],
+    "scenarios": [],
+    "termine": false
+   },
+   "controle": "corrigé à la relecture",
+   "problemes": [
+    "Le résumé mentionne une aggravation de la 'situation sanitaire et sécuritaire', ce qui n'est pas présent dans l'article."
+   ],
+   "nb_articles": 1,
+   "sources": [
+    {
+     "nom": "RFI",
+     "type": "public",
+     "etat": "",
+     "titre": "Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
+     "lien": "https://www.rfi.fr/fr/am%C3%A9riques/20261231-argentine-les-chaleurs-extr%C3%AAmes-de-la-semaine-de-no%C3%ABl-ont-fait-des-dizaines-des-morts-au-nord-ouest-du-pays"
+    }
+   ],
+   "suivi": "c635b7c58a",
+   "depuis": "2027-01-01",
+   "statut": "nouveau"
+  }
+ ],
+ "silencieux": [
+  "Persistance des violences à Gaza malgré l'investiture de Gadi Eisenkot",
+  "Entretien téléphonique entre Donald Trump et Vladimir Poutine au sujet de l'Ukraine",
+  "Frappe aérienne israélienne contre un véhicule au nord du Liban",
+  "La Corée du Nord accusée d'avoir volé un montant record de cryptomonnaies",
+  "Engagement de la Chine et de la Russie à renforcer leurs liens en 2027",
+  "Tempête hivernale et inondations violentes en Californie"
+ ],
+ "sources_ok": 29,
+ "sources_total": 30
+}

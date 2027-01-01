@@ -9,30 +9,302 @@
    "dernier_jour": "2026-12-28"
   },
   "indianexpress": {
-   "jours": 4,
-   "dernier_jour": "2026-12-31"
+   "jours": 5,
+   "dernier_jour": "2027-01-01"
   },
   "gdelt": {
-   "jours": 4,
-   "dernier_jour": "2026-12-31"
+   "jours": 5,
+   "dernier_jour": "2027-01-01"
   }
  },
  "evenements": [
   {
-   "suivi": "ba0e9bf42c",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-31",
+   "suivi": "1528127f41",
+   "depuis": "2026-12-29",
+   "vu": "2027-01-01",
    "fini": false,
-   "titre": "Frappes américaines à Cuba et alerte de sécurité de Washington",
-   "titre_source": "DIRECT - Le président Miguel Diaz-Canel affirme que Cuba ne se rendra pas «face à l'empire»"
+   "titre": "Tensions militaires et déclarations prudentes entre Washington et Téhéran",
+   "titre_source": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+   "importance": 95
+  },
+  {
+   "suivi": "a2ca902f03",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Hausse des droits de douane américains sur l'automobile canadienne",
+   "titre_source": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
+   "importance": 88
   },
   {
    "suivi": "f892d13745",
    "depuis": "2026-12-31",
-   "vu": "2026-12-31",
+   "vu": "2027-01-01",
    "fini": false,
-   "titre": "Entrée en vigueur d'une trêve du Nouvel An entre la Russie et l'Ukraine",
-   "titre_source": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+   "titre": "Échange de 700 prisonniers et trêve de Nouvel An entre la Russie et l'Ukraine",
+   "titre_source": "Russia, Ukraine completed prisoner swap",
+   "importance": 85
+  },
+  {
+   "suivi": "08428daaa5",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Interdiction des véhicules chinois et taxes douanières sur le cuivre aux États-Unis",
+   "titre_source": "Trump slaps 15% tariff on copper imports",
+   "importance": 80
+  },
+  {
+   "suivi": "00207c6dbd",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Avalanche meurtrière dans un village du Cachemire indien",
+   "titre_source": "Avalanche in Indian Kashmir kills 28, 60 missing",
+   "importance": 78
+  },
+  {
+   "suivi": "9f1e07e925",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": true,
+   "titre": "Accident mortel d'un autocar de tourisme en Turquie",
+   "titre_source": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+   "importance": 78
+  },
+  {
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Déclarations sur Taïwan et inquiétudes quant au soutien américain",
+   "titre_source": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+   "importance": 78
+  },
+  {
+   "suivi": "bfb6ddd075",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Invocations de la loi anticommuniste de 1954 par la présidence américaine",
+   "titre_source": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "importance": 75
+  },
+  {
+   "suivi": "3195c57b84",
+   "depuis": "2026-12-30",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Accord de trêve humanitaire d'un mois en République démocratique du Congo",
+   "titre_source": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
+   "importance": 75
+  },
+  {
+   "suivi": "b1ff2501ed",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": true,
+   "titre": "Nomination de Lee Zeldin comme ambassadeur des États-Unis par intérim à l'ONU",
+   "titre_source": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "importance": 72
+  },
+  {
+   "suivi": "10912b6190",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Affrontements meurtriers entre l'armée et des militants au Pakistan",
+   "titre_source": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "importance": 72
+  },
+  {
+   "suivi": "d9068edb8e",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": true,
+   "titre": "Donald Trump exclut l'Afrique du Sud et le Rwanda de l'AGOA",
+   "titre_source": "Rwanda: Trump Removes Rwanda, South Africa From AGOA Trade Deal",
+   "importance": 70
+  },
+  {
+   "suivi": "9481133654",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Washington interdit les transferts d'argent vers la Somalie",
+   "titre_source": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
+   "importance": 70
+  },
+  {
+   "suivi": "ba0e9bf42c",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Réactions et vives tensions à La Havane après des frappes américaines",
+   "titre_source": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
+   "importance": 68
+  },
+  {
+   "suivi": "23bdfc9e42",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Cyberattaques en série visant les services publics en France",
+   "titre_source": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+   "importance": 68
+  },
+  {
+   "suivi": "aa4c3e0f25",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Bilan alourdi après une attaque à Lgov dans la région de Koursk",
+   "titre_source": "Death toll from Ukraine’s attack against Kursk Region increases to 19",
+   "importance": 65
+  },
+  {
+   "suivi": "05dedae823",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Transfert des systèmes S-400 turcs vers un pays tiers",
+   "titre_source": "Turkey shipped S-400 air defense system to third country — Ministry of Defense",
+   "importance": 65
+  },
+  {
+   "suivi": "e072a2b668",
+   "depuis": "2026-12-30",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Interdiction européenne des importations de GNL russe au 1er janvier",
+   "titre_source": "Europe Is Importing LNG at Record Levels",
+   "importance": 65
+  },
+  {
+   "suivi": "7205cbc5c8",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Expulsion et fuite massive des nomades Arabes Mahamid du Niger",
+   "titre_source": "Tens of thousands of minority Arabs flee Niger ahead of mass expulsion order",
+   "importance": 65
+  },
+  {
+   "suivi": "63a8503767",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": true,
+   "titre": "L'Assemblée générale de l'ONU adopte son budget 2027",
+   "titre_source": "General Assembly adopts trimmed $3.39 billion budget for 2027",
+   "importance": 60
+  },
+  {
+   "suivi": "aa0eed9215",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "63 départements français en vigilance orange pour la tempête Eric",
+   "titre_source": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+   "importance": 60
+  },
+  {
+   "suivi": "cd7e53c7a3",
+   "depuis": "2026-12-29",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Attaque d'un pétrolier au large d'Oman",
+   "titre_source": "Tanker attacked off Oman’s coast — UKMTO",
+   "importance": 60
+  },
+  {
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-01",
+   "fini": true,
+   "titre": "Un cameraman d'Al Jazeera tué par une frappe de drone au Soudan",
+   "titre_source": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "importance": 58
+  },
+  {
+   "suivi": "4d52228c3f",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Derniers vœux et bilan d'Emmanuel Macron",
+   "titre_source": "«Nous n’avons pas tout réussi»: pour ses derniers vœux aux Français, Emmanuel Macron dresse le bilan de sa présidence",
+   "importance": 58
+  },
+  {
+   "suivi": "8fbbe720ee",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Déploiement de mines par les Houthis en mer Rouge",
+   "titre_source": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+   "importance": 58
+  },
+  {
+   "suivi": "5fb05b57c2",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Implication présumée de troupes ukrainiennes au Soudan",
+   "titre_source": "Ukrainian troops fought alongside Sudanese rebels accused of mass killings, WSJ reports",
+   "importance": 58
+  },
+  {
+   "suivi": "87e6ae8de4",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Pression accrue de Bagdad sur les milices en Irak",
+   "titre_source": "En Irak, Bagdad accentue la pression sur les milices pro-iraniennes pour reprendre leur contrôle",
+   "importance": 55
+  },
+  {
+   "suivi": "c70d5aab88",
+   "depuis": "2026-12-29",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Arrivée de militaires ivoiriens en Haïti",
+   "titre_source": "Haïti: les 300 premiers militaires ivoiriens déployés contre les gangs sont arrivés",
+   "importance": 55
+  },
+  {
+   "suivi": "1381455c48",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Inde : des agriculteurs menacent de se suicider après des récoltes ruinées par El Niño",
+   "titre_source": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+   "importance": 55
+  },
+  {
+   "suivi": "957ea4de5a",
+   "depuis": "2026-12-29",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Hausse des cours du pétrole après des menaces militaires contre l'Iran",
+   "titre_source": "Oil’s War Premium Returns With a Vengeance",
+   "importance": 55
+  },
+  {
+   "suivi": "c22a221629",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "RDC : recours accru aux sociétés militaires privées et aux drones dans l'est",
+   "titre_source": "RDC : mercenaires et attaques de drones, ce qu’il faut retenir du dernier rapport du Groupe d’experts de l’ONU",
+   "importance": 55
+  },
+  {
+   "suivi": "c635b7c58a",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-01",
+   "fini": false,
+   "titre": "Chaleurs extrêmes en Argentine",
+   "titre_source": "Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
+   "importance": 52
   },
   {
    "suivi": "5766f4c12a",
@@ -41,30 +313,6 @@
    "fini": false,
    "titre": "Pertes financières d'un milliard de dollars pour Woolworths après des cyberattaques",
    "titre_source": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue"
-  },
-  {
-   "suivi": "1528127f41",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "La présidence américaine évalue de nouvelles frappes militaires contre l'Iran",
-   "titre_source": "Trump reportedly mulling new attacks on Iran"
-  },
-  {
-   "suivi": "957ea4de5a",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Explosions de pétroliers et record d'attaques dans le détroit d'Hormuz",
-   "titre_source": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz"
-  },
-  {
-   "suivi": "cd7e53c7a3",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Attaques houthies et interception d'un missile à Riyad",
-   "titre_source": "Saudi air defenses shoot down missile launched from Yemen"
   },
   {
    "suivi": "20296f737c",
@@ -91,28 +339,12 @@
    "titre_source": "Israel strikes northern Lebanon over alleged Hezbollah weapons"
   },
   {
-   "suivi": "05dedae823",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "La Turquie retire ses systèmes S-400 russes pour se rapprocher du programme F-35",
-   "titre_source": "La Turquie se sépare de ses systèmes antiaériens russes S-400 et fait un pas vers l'obtention d'avions F-35"
-  },
-  {
    "suivi": "325b6eb620",
    "depuis": "2026-12-31",
    "vu": "2026-12-31",
    "fini": false,
    "titre": "La France envisage d'intercepter des missiles russes au-dessus de l'Ukraine",
    "titre_source": "France ready to study intercepting Russian missiles over Ukraine, air force chief says, drawing Kremlin rebuke"
-  },
-  {
-   "suivi": "1381455c48",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Hausse des températures mondiales en raison d'un épisode d'El Niño record",
-   "titre_source": "Global temperatures rise again as record-breaking El Niño wreaks havoc"
   },
   {
    "suivi": "47e6c76547",
@@ -145,14 +377,6 @@
    "fini": false,
    "titre": "Annonce de pourparlers de paix sur l'Ukraine à Abou Dhabi en janvier",
    "titre_source": "Kremlin announces new round of Ukraine peace talks in January after Putin calls Trump"
-  },
-  {
-   "suivi": "aa4c3e0f25",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Frappes meurtrières attribuées à l'Ukraine dans la région de Koursk",
-   "titre_source": "Ukrainian strike on Russia’s Kursk region kills at least 10 people"
   },
   {
    "suivi": "c61f6db2c1",
@@ -211,14 +435,6 @@
    "titre_source": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist."
   },
   {
-   "suivi": "08428daaa5",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "États-Unis : taxe douanière de 15 % sur le cuivre raffiné",
-   "titre_source": "Trump impone un arancel del 15 % al cobre refinado importado desde enero"
-  },
-  {
    "suivi": "dd701e58f1",
    "depuis": "2026-12-31",
    "vu": "2026-12-31",
@@ -233,14 +449,6 @@
    "fini": false,
    "titre": "Baisse des prix du gaz européen au plus bas depuis août",
    "titre_source": "Europe withdraws nearly 45% of gas injected into storage in summer in two months"
-  },
-  {
-   "suivi": "e072a2b668",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-31",
-   "fini": true,
-   "titre": "Hausse des droits de douane russes sur des produits importés",
-   "titre_source": "Russia Hikes Tariffs on Coffee, Seafood and Sweets From ‘Unfriendly’ Countries"
   },
   {
    "suivi": "1f5976abcd",
@@ -281,14 +489,6 @@
    "fini": false,
    "titre": "La justice brésilienne refuse de réduire la peine de prison de Jair Bolsonaro",
    "titre_source": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request"
-  },
-  {
-   "suivi": "bed0d362b1",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Le Soudan accuse l'Éthiopie de permettre des attaques de drones à sa frontière",
-   "titre_source": "Drone attack on Sudan near Ethiopia border kills cameraman"
   },
   {
    "suivi": "96d586ade2",
@@ -353,14 +553,6 @@
    "fini": false,
    "titre": "Bilan porté à 21 morts après l'explosion d'une usine d'armement en Serbie",
    "titre_source": "Death toll from Serbian defense plant blast rises to 21 — Interior Ministry"
-  },
-  {
-   "suivi": "00207c6dbd",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Au moins 23 morts dans des avalanches au Jammu-et-Cachemire et au Ladakh",
-   "titre_source": "Death toll in avalanches in J&K, Ladakh touches 23; three others missing"
   },
   {
    "suivi": "686b23e7f8",
@@ -443,22 +635,6 @@
    "titre_source": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?"
   },
   {
-   "suivi": "3195c57b84",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-30",
-   "fini": true,
-   "titre": "Libération d'opposants politiques au Congo-Brazzaville",
-   "titre_source": "République du Congo : Denis Sassou Nguesso gracie Jean-Marie Michel Mokoko et André Okombi Salissa"
-  },
-  {
-   "suivi": "27e789bef4",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Donald Trump aligne la position américaine sur celle de Pékin concernant Taïwan",
-   "titre_source": "Taïwan : une petite phrase après l’autre, Donald Trump cède à la Chine sur le statut de l’île"
-  },
-  {
    "suivi": "4ee68949cb",
    "depuis": "2026-12-28",
    "vu": "2026-12-30",
@@ -529,14 +705,6 @@
    "fini": true,
    "titre": "Attaque meurtrière contre des militaires camerounais",
    "titre_source": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays"
-  },
-  {
-   "suivi": "c70d5aab88",
-   "depuis": "2026-12-29",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Déploiement de soldats ivoiriens en Haïti",
-   "titre_source": "Cote d'Ivoire: Côte d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs"
   },
   {
    "suivi": "3109c5ac47",
@@ -619,5 +787,5 @@
    "titre_source": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye"
   }
  ],
- "dernier_envoi": "2026-12-31"
+ "dernier_envoi": "2027-01-01"
 }
