@@ -216,7 +216,7 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
                     t["importance"] = max(t["importance"], t2["importance"])
                     t["morts"] = max(t["morts"], t2["morts"])
                 fiabilite.classer(e)
-            notes = {n["id"]: n["importance"] for n in r["notes"]}
+            notes, repeches = {n["id"]: n["importance"] for n in r["notes"]}, []
             for k in list(majeurs):
                 e, t = majeurs[k]
                 # Moyenne des deux avis de l'IA, plus un bonus si beaucoup de sources indépendantes en parlent
@@ -227,7 +227,14 @@ def choisir_majeurs(ia: IA, evenements, cfg, erreurs):
                 if t["morts"] >= cfg["morts_min"]:      # événement très meurtrier : toujours gardé
                     t["importance"] = max(t["importance"], cfg["importance_min"])
                 elif t["importance"] < seuil:
-                    print(f"Écarté à la comparaison ({t['importance']}) : {majeurs.pop(k)[0].titre[:110]}")
+                    repeches.append((t["importance"], k, majeurs.pop(k), propagande))
+            # Certains modèles notent trop sévèrement : on complète avec les meilleurs écartés
+            for note, k, x, propagande in sorted(repeches, key=lambda y: -y[0]):
+                if len(majeurs) < cfg["sujets_plancher"] and note >= cfg["importance_plancher"] and not propagande:
+                    majeurs[k] = x
+                    x[1]["repeche"] = True
+                else:
+                    print(f"Écarté à la comparaison ({note}) : {x[0].titre[:110]}")
             print(f"Après fusion : {len(majeurs)} sujets")
         except (IAErreur, IAIndisponible) as x:
             erreurs.append(f"fusion des doublons ignorée : {x}")
@@ -361,7 +368,7 @@ def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
             print(f"Écarté ({'pas de fait nouveau' if f else 'analyse impossible'}) : {e.titre[:110]}")
             continue
         r = _composer(e, t, index[code], f, verifs.get(code))
-        if "base" in t and r["importance"] < cfg["importance_min"] and t.get("morts", 0) < cfg["morts_min"]:
+        if "base" in t and r["importance"] < cfg["importance_plancher" if t.get("repeche") else "importance_min"] and t.get("morts", 0) < cfg["morts_min"]:
             print(f"Écarté après recompte des sources ({r['importance']}) : {r['titre'][:110]}")
             continue
         sortie.append(r)

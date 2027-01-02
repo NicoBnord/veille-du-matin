@@ -364,3 +364,14 @@ def test_gros_evenement_seul_et_lien_principal():
 def test_appui_anglais_rejete():
     r = [{"pays": "Israël", "reaction": "r", "appui": "Israel's relations with Iran are influenced by the conflict and its program"}]
     assert _un(_avec(reactions=r), art("a"))[0]["analyse"]["reactions"] == []
+
+
+def test_plancher_de_sujets():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            if s is analyse.S_FUSION:
+                return {"groupes": [], "notes": [{"id": x["id"], "importance": 20} for x in d]}      # note sévère : (80+20)/2
+            return super().demander(role, c, d, s)
+    evs = lambda: [fiabilite.classer(Evenement(str(i), f"Séisme {i}", [art(f"m{i}", titre=f"Séisme {i}")])) for i in range(6)]
+    n = lambda **k: len(analyse.choisir_majeurs(X(), evs(), {**CFG["analyse"], **k}, []))
+    assert (n(sujets_plancher=4), n(sujets_plancher=0), n(importance_plancher=51)) == (4, 0, 0)

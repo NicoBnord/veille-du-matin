@@ -170,6 +170,10 @@ def cmd_veille(racine: Path, si_pas_fait: bool, essai: bool = False) -> int:
         for f in fiches:
             print(f"FICHE {f['importance']} | {f['theme']} | {f['statut']} depuis {f['depuis']} | {f['niveau']} ({f['raison']})"
                   f" | {f['titre']} | {f['phrase']}")
+        for f in [f for f in fiches if f["analyse"]][:6]:
+            print(f"DETAIL {f['titre']} | SOURCE {f['sources'][0]['titre']} | RESUME {f['analyse']['resume']}"
+                  f" | POURQUOI {f['analyse']['pourquoi']} | CLES {' // '.join(f['analyse']['faits_cles'])}"
+                  f" | REACTIONS {' // '.join(x['pays'] + ' : ' + x['reaction'] + ' <- ' + x['appui'] for x in f['analyse']['reactions'])}")
         print("SANS NOUVELLES :", " ; ".join(silencieux), "\nAVIS :", " ".join(avis))
         return 0
     etat["evenements"] = memoire

@@ -46,6 +46,8 @@ ia:
 analyse:
   max_candidats: 600
   importance_min: 55
+  sujets_plancher: 30         # si le tri en garde moins, on complète avec les meilleurs écartés…
+  importance_plancher: 48     # … mais jamais sous cette note
   importance_min_etat: 75     # sujet connu seulement par des médias d'État
   lot_tri: 60
   lot_fiches: 5
