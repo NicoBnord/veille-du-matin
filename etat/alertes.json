@@ -1,0 +1,38 @@
+{
+ "dernier_controle": "2027-01-02",
+ "envoyees": [
+  {
+   "quand": "2027-01-02T14:05:39+00:00",
+   "affaire": "guerre en Iran",
+   "categorie": "guerre ou attaque",
+   "nouveaute": "nouveau",
+   "gravite": 85,
+   "titre": "Incertitude autour du sort du guide suprême iranien Mojtaba Khamenei",
+   "phrase": "Israël affirme avoir ciblé le guide suprême iranien Mojtaba Khamenei dans une frappe, tandis que Téhéran dément son décès.",
+   "change": "Le sort du guide suprême iranien reste incertain après une frappe menée contre lui.",
+   "sources": [
+    {
+     "nom": "The Guardian",
+     "lien": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "nom": "The Hindu",
+     "lien": "https://www.thehindu.com/news/international/irans-supreme-leader-mojtaba-khamenei-targeted-us-israel-strikes-army-assessment/article71883341.ece"
+    },
+    {
+     "nom": "TASS",
+     "lien": "https://tass.com/world/2244423"
+    },
+    {
+     "nom": "Infobae",
+     "lien": "https://www.infobae.com/america/mundo/2027/01/02/en-vivo-estados-unidos-e-israel-lanzaron-una-ofensiva-aerea-masiva-contra-iran/"
+    },
+    {
+     "nom": "Folha de S.Paulo",
+     "lien": "https://redir.folha.com.br/redir/online/mundo/rss091/*https://www1.folha.uol.com.br/mundo/2027/01/ira-diz-que-lider-supremo-esta-vivo-israel-e-eua-afirmam-que-o-tinha-como-alvo.shtml"
+    }
+   ],
+   "nb_sources": 5
+  }
+ ]
+}
