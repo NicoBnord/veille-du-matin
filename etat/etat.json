@@ -9,59 +9,311 @@
    "dernier_jour": "2026-12-28"
   },
   "indianexpress": {
-   "jours": 5,
-   "dernier_jour": "2027-01-01"
+   "jours": 6,
+   "dernier_jour": "2027-01-02"
   },
   "gdelt": {
-   "jours": 5,
-   "dernier_jour": "2027-01-01"
+   "jours": 6,
+   "dernier_jour": "2027-01-02"
   }
  },
  "evenements": [
   {
    "suivi": "1528127f41",
    "depuis": "2026-12-29",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fini": false,
-   "titre": "Tensions militaires et déclarations prudentes entre Washington et Téhéran",
-   "titre_source": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
-   "importance": 95
+   "titre": "Frappes conjointes des États-Unis et d'Israël contre l'Iran et riposte de Téhéran",
+   "titre_source": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
+   "importance": 100
   },
   {
-   "suivi": "a2ca902f03",
-   "depuis": "2027-01-01",
-   "vu": "2027-01-01",
+   "suivi": "ba0e9bf42c",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-02",
    "fini": false,
-   "titre": "Hausse des droits de douane américains sur l'automobile canadienne",
-   "titre_source": "Trump raises Canada auto tariffs to 35%, escalating trade tensions",
-   "importance": 88
+   "titre": "Reconnaissance par Cuba d'un programme de drones après des frappes américaines",
+   "titre_source": "Cuba reconhece programa de drones para defesa, mas nega ameaça aos EUA",
+   "importance": 90
   },
   {
    "suivi": "f892d13745",
    "depuis": "2026-12-31",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Échange de 700 prisonniers et trêve de Nouvel An entre la Russie et l'Ukraine",
-   "titre_source": "Russia, Ukraine completed prisoner swap",
-   "importance": 85
+   "vu": "2027-01-02",
+   "fini": true,
+   "titre": "Fin de la trêve du Nouvel An entre la Russie et l'Ukraine et échange de prisonniers",
+   "titre_source": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+   "importance": 90
   },
   {
-   "suivi": "08428daaa5",
-   "depuis": "2026-12-31",
-   "vu": "2027-01-01",
+   "suivi": "3195c57b84",
+   "depuis": "2026-12-30",
+   "vu": "2027-01-02",
    "fini": false,
-   "titre": "Interdiction des véhicules chinois et taxes douanières sur le cuivre aux États-Unis",
-   "titre_source": "Trump slaps 15% tariff on copper imports",
+   "titre": "Pause humanitaire d'un mois décrétée dans l'est de la RDC",
+   "titre_source": "Congo-Kinshasa: Joint Statement on a Humanitarian Pause in DR Congo",
    "importance": 80
+  },
+  {
+   "suivi": "20296f737c",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Vingt Palestiniens tués dans des frappes israéliennes à Gaza le 1er janvier",
+   "titre_source": "Israeli strikes in Gaza kill at least 20 Palestinians",
+   "importance": 78
   },
   {
    "suivi": "00207c6dbd",
    "depuis": "2026-12-31",
-   "vu": "2027-01-01",
+   "vu": "2027-01-02",
    "fini": false,
-   "titre": "Avalanche meurtrière dans un village du Cachemire indien",
-   "titre_source": "Avalanche in Indian Kashmir kills 28, 60 missing",
+   "titre": "Des avalanches font au moins 72 morts au Cachemire indien",
+   "titre_source": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
    "importance": 78
+  },
+  {
+   "suivi": "2e997a077b",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Entrée en vigueur au Royaume-Uni de l'interdiction à vie d'acheter du tabac pour les nés après 2009",
+   "titre_source": "Por que, a partir desta sexta, quem completar 18 anos nunca mais poderá comprar cigarros no Reino Unido",
+   "importance": 75
+  },
+  {
+   "suivi": "a2ca902f03",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Les États-Unis augmentent à 35 % les droits de douane sur les véhicules canadiens",
+   "titre_source": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+   "importance": 72
+  },
+  {
+   "suivi": "aa0eed9215",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "La tempête Éric prive 550 000 foyers d'électricité en France",
+   "titre_source": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+   "importance": 72
+  },
+  {
+   "suivi": "08428daaa5",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "La Chine menace de répliquer après l'interdiction de ses voitures aux États-Unis",
+   "titre_source": "China vows to retaliate after U.S. bans Chinese cars until 2042",
+   "importance": 72
+  },
+  {
+   "suivi": "35497d308d",
+   "depuis": "2026-12-30",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Tempête hivernale majeure et inondations en Californie",
+   "titre_source": "Storms continue to hammer California on New Year's Day amid life-threatening rainfall",
+   "importance": 70
+  },
+  {
+   "suivi": "e072a2b668",
+   "depuis": "2026-12-30",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Entrée en vigueur de l'interdiction du GNL russe dans l'UE",
+   "titre_source": "EU's Russian LNG ban marks historic break with Moscow but energy bills will remain high",
+   "importance": 70
+  },
+  {
+   "suivi": "e414d5883d",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Début du retrait des casques bleus de l'ONU au Liban",
+   "titre_source": "UN peacekeepers begin withdrawal from Lebanon amid security tensions",
+   "importance": 68
+  },
+  {
+   "suivi": "0da65fc876",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": true,
+   "titre": "Fin du mandat d'António Guterres à la tête de l'ONU",
+   "titre_source": "Africa: Antonio Guterres Bids Farewell As UN Chief",
+   "importance": 65
+  },
+  {
+   "suivi": "b763b0d66b",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Prise de contrôle du Congrès américain par les Démocrates",
+   "titre_source": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+   "importance": 65
+  },
+  {
+   "suivi": "c635b7c58a",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Frappe aérienne contre des paramilitaires en Colombie",
+   "titre_source": "Hay al menos 31 muertos en un ataque aéreo a paramilitares en Colombia",
+   "importance": 65
+  },
+  {
+   "suivi": "b32214d885",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Annonce de la livraison d'avions de chasse suédois Gripen à l'Ukraine",
+   "titre_source": "Ukraine to get first Swedish combat jets in February",
+   "importance": 65
+  },
+  {
+   "suivi": "27e789bef4",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Promulgation du Porcupine Act américain accélérant les armes à Taïwan",
+   "titre_source": "How the US Porcupine Act will fast-track Taiwan arms sales and allied transfers",
+   "importance": 62
+  },
+  {
+   "suivi": "9b31dc8547",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Engagement de la Corée du Nord à soutenir la Russie",
+   "titre_source": "North Korea’s Kim vows ‘all possible support’ for Putin – at what price?",
+   "importance": 62
+  },
+  {
+   "suivi": "d6a992a132",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "État d'urgence décrété au Pérou face aux pluies d'El Niño",
+   "titre_source": "Peru decreta emergência em 1.296 municípios após chuvas associadas ao El Niño",
+   "importance": 62
+  },
+  {
+   "suivi": "9481133654",
+   "depuis": "2027-01-01",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Interdiction américaine des transferts de fonds vers la Somalie",
+   "titre_source": "Somalia: Somali Families Face Hardship As Trump Bans Money Transfers From U.S.",
+   "importance": 62
+  },
+  {
+   "suivi": "fc69536fe8",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Controverse autour de l'entrée d'Israël au conseil d'administration de l'Unicef",
+   "titre_source": "L’élection controversée d’Israël au conseil d’administration de l’Unicef",
+   "importance": 60
+  },
+  {
+   "suivi": "87d9c6503f",
+   "depuis": "2026-12-31",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Interdiction des réseaux sociaux aux moins de 15 ans en Grèce",
+   "titre_source": "Greece bans social media access for under-15s, first EU country to introduce age limit",
+   "importance": 60
+  },
+  {
+   "suivi": "dfa45d6501",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "La Cour suprême de Californie bloque la grâce collective de Gavin Newsom",
+   "titre_source": "California supreme court blocks Newsom’s mass commutations for death row inmates",
+   "importance": 58
+  },
+  {
+   "suivi": "8e4cd93641",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": true,
+   "titre": "Quinze civils tués par une frappe de drone militaire à Ménaka au Mali",
+   "titre_source": "Mali: une frappe de drone de l'armée tue 15 civils dans la région de Ménaka",
+   "importance": 58
+  },
+  {
+   "suivi": "2a4c0f1be2",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Entrée en vigueur de la loi RAISE régulant l'intelligence artificielle à New York",
+   "titre_source": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "importance": 58
+  },
+  {
+   "suivi": "bed0d362b1",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-02",
+   "fini": true,
+   "titre": "Soudan : un cadreur d'Al Jazeera tué par une frappe de drone à Gedaref",
+   "titre_source": "Sudan: Al Jazeera Cameraman Eltayib Hassan Killed in Drone Strike in Sudan",
+   "importance": 58
+  },
+  {
+   "suivi": "10876d876d",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Zimbabwe : entrée en vigueur de l'embargo sur l'exportation de concentré de lithium",
+   "titre_source": "Au Zimbabwe, le pari risqué de la transformation locale de lithium",
+   "importance": 55
+  },
+  {
+   "suivi": "359330d5f7",
+   "depuis": "2026-12-30",
+   "vu": "2027-01-02",
+   "fini": true,
+   "titre": "Condamnation papale d'un massacre de chrétiens au Mozambique",
+   "titre_source": "Pope in New Year's message condemns recent slaughter of Christians",
+   "importance": 55
+  },
+  {
+   "suivi": "4ee68949cb",
+   "depuis": "2026-12-28",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Heurts meurtriers entre militants de l'Awami League et policiers au Bangladesh",
+   "titre_source": "Six killed, 20 injured in clashes between Awami League activists, security forces in Bangladesh",
+   "importance": 55
+  },
+  {
+   "suivi": "63920d49b1",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Deux soldats tués lors d'attaques armées en Colombie",
+   "titre_source": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+   "importance": 55
+  },
+  {
+   "suivi": "bda4ee342d",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": true,
+   "titre": "Attentat à la voiture piégée contre un bataillon militaire à Pamplona",
+   "titre_source": "Una militante del Pacto Histórico y una adulta mayor fueron las víctimas del atentado del ELN contra batallón del Ejército en Pamplona: estas eran sus identidades",
+   "importance": 55
+  },
+  {
+   "suivi": "135c14d6c0",
+   "depuis": "2027-01-02",
+   "vu": "2027-01-02",
+   "fini": false,
+   "titre": "Achat d'avions ravitailleurs russes Il-78MK-90A par la Chine",
+   "titre_source": "Why China’s air force has turned to Russia to ease its tanker shortage",
+   "importance": 55
   },
   {
    "suivi": "9f1e07e925",
@@ -73,30 +325,12 @@
    "importance": 78
   },
   {
-   "suivi": "27e789bef4",
-   "depuis": "2026-12-28",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Déclarations sur Taïwan et inquiétudes quant au soutien américain",
-   "titre_source": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
-   "importance": 78
-  },
-  {
    "suivi": "bfb6ddd075",
    "depuis": "2027-01-01",
    "vu": "2027-01-01",
    "fini": false,
    "titre": "Invocations de la loi anticommuniste de 1954 par la présidence américaine",
    "titre_source": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-   "importance": 75
-  },
-  {
-   "suivi": "3195c57b84",
-   "depuis": "2026-12-30",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Accord de trêve humanitaire d'un mois en République démocratique du Congo",
-   "titre_source": "Est de la RDC: le FRN et Kinshasa annoncent l'entrée en vigueur d'une «pause humanitaire» d'un mois",
    "importance": 75
   },
   {
@@ -127,24 +361,6 @@
    "importance": 70
   },
   {
-   "suivi": "9481133654",
-   "depuis": "2027-01-01",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Washington interdit les transferts d'argent vers la Somalie",
-   "titre_source": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
-   "importance": 70
-  },
-  {
-   "suivi": "ba0e9bf42c",
-   "depuis": "2026-12-28",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Réactions et vives tensions à La Havane après des frappes américaines",
-   "titre_source": "Cuba aposta na resistência para frustrar plano de Trump de derrubar regime",
-   "importance": 68
-  },
-  {
    "suivi": "23bdfc9e42",
    "depuis": "2027-01-01",
    "vu": "2027-01-01",
@@ -172,15 +388,6 @@
    "importance": 65
   },
   {
-   "suivi": "e072a2b668",
-   "depuis": "2026-12-30",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Interdiction européenne des importations de GNL russe au 1er janvier",
-   "titre_source": "Europe Is Importing LNG at Record Levels",
-   "importance": 65
-  },
-  {
    "suivi": "7205cbc5c8",
    "depuis": "2027-01-01",
    "vu": "2027-01-01",
@@ -199,15 +406,6 @@
    "importance": 60
   },
   {
-   "suivi": "aa0eed9215",
-   "depuis": "2027-01-01",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "63 départements français en vigilance orange pour la tempête Eric",
-   "titre_source": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-   "importance": 60
-  },
-  {
    "suivi": "cd7e53c7a3",
    "depuis": "2026-12-29",
    "vu": "2027-01-01",
@@ -215,15 +413,6 @@
    "titre": "Attaque d'un pétrolier au large d'Oman",
    "titre_source": "Tanker attacked off Oman’s coast — UKMTO",
    "importance": 60
-  },
-  {
-   "suivi": "bed0d362b1",
-   "depuis": "2026-12-28",
-   "vu": "2027-01-01",
-   "fini": true,
-   "titre": "Un cameraman d'Al Jazeera tué par une frappe de drone au Soudan",
-   "titre_source": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "importance": 58
   },
   {
    "suivi": "4d52228c3f",
@@ -298,29 +487,12 @@
    "importance": 55
   },
   {
-   "suivi": "c635b7c58a",
-   "depuis": "2027-01-01",
-   "vu": "2027-01-01",
-   "fini": false,
-   "titre": "Chaleurs extrêmes en Argentine",
-   "titre_source": "Argentine: les chaleurs extrêmes de la semaine de Noël ont fait des dizaines des morts au nord-ouest du pays",
-   "importance": 52
-  },
-  {
    "suivi": "5766f4c12a",
    "depuis": "2026-12-31",
    "vu": "2026-12-31",
    "fini": false,
    "titre": "Pertes financières d'un milliard de dollars pour Woolworths après des cyberattaques",
    "titre_source": "Cyberattaques: des secrets de l'IA de Google piratés, l'ampleur du vol encore inconnue"
-  },
-  {
-   "suivi": "20296f737c",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Persistance des violences à Gaza malgré l'investiture de Gadi Eisenkot",
-   "titre_source": "Violência contra árabes cresce em Israel e reaviva lembranças do assassinato de premiê em 1995"
   },
   {
    "suivi": "6b2934fdf7",
@@ -395,14 +567,6 @@
    "titre_source": "Ex-Panama President hit with 10 year jail term for money laundering"
   },
   {
-   "suivi": "35497d308d",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Tempête hivernale et inondations violentes en Californie",
-   "titre_source": "Powerful winter storm unleashes floods across northern California"
-  },
-  {
    "suivi": "21b8e0bfd9",
    "depuis": "2026-12-29",
    "vu": "2026-12-31",
@@ -425,14 +589,6 @@
    "fini": false,
    "titre": "UE : entrée en vigueur de l'interdiction de la déforestation importée",
    "titre_source": "L’Union européenne interdit l’importation de produits liés à la déforestation"
-  },
-  {
-   "suivi": "9b31dc8547",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Rhétorique russe sur une menace de blocus de Kaliningrad par l'OTAN",
-   "titre_source": "Moscow is trying to scare Russians with talk of a NATO blockade of Kaliningrad. Meduza visited the exclave and met just one person who believes a major war is coming — a radical pro-Kremlin activist."
   },
   {
    "suivi": "dd701e58f1",
@@ -467,14 +623,6 @@
    "titre_source": "Russian LNG Tankers Pile Up Off Norway as Sanctions Threaten Moscow’s Arctic Gas Exports"
   },
   {
-   "suivi": "e414d5883d",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Fin de mandat et retrait progressif de la FINUL au Liban",
-   "titre_source": "La FINUL concluye su mandato e inicia su retirada de Líbano en el plazo de un año"
-  },
-  {
    "suivi": "e8bde5a884",
    "depuis": "2026-12-31",
    "vu": "2026-12-31",
@@ -497,14 +645,6 @@
    "fini": false,
    "titre": "Huit morts dans l'explosion et l'effondrement d'un immeuble en Allemagne",
    "titre_source": "Explosão derruba prédio residencial e deixa ao menos oito mortos na Alemanha"
-  },
-  {
-   "suivi": "87d9c6503f",
-   "depuis": "2026-12-31",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "La Grèce applique l'interdiction des réseaux sociaux pour les moins de 15 ans au 1er janvier",
-   "titre_source": "Social media bans for children: Which European countries are introducing restrictions in 2027?"
   },
   {
    "suivi": "86c8d59063",
@@ -537,14 +677,6 @@
    "fini": false,
    "titre": "Bilan humain lourd au Zimbabwe suite aux intempéries",
    "titre_source": "At least 32 people die in Zimbabwe since beginning of rainy season"
-  },
-  {
-   "suivi": "359330d5f7",
-   "depuis": "2026-12-30",
-   "vu": "2026-12-31",
-   "fini": false,
-   "titre": "Plus de trente chrétiens décapités au Mozambique",
-   "titre_source": "Bishop says more than 30 Christians beheaded in Mozambique"
   },
   {
    "suivi": "0a278d003f",
@@ -633,14 +765,6 @@
    "fini": false,
    "titre": "Loi américaine restreignant l'exportation de puces IA vers la Chine",
    "titre_source": "US chip bill targets China’s open-weight AI models, but can Washington curb their rise?"
-  },
-  {
-   "suivi": "4ee68949cb",
-   "depuis": "2026-12-28",
-   "vu": "2026-12-30",
-   "fini": false,
-   "titre": "Troubles au Bangladesh suite au retour avorté d'Hasina",
-   "titre_source": "Deaths rise to 17 from Bangladesh unrest over Hasina’s failed return"
   },
   {
    "suivi": "42f2274c36",
@@ -787,5 +911,5 @@
    "titre_source": "L'investiture de Saddam Haftar au commandement de l'ANL annonce une nouvelle période en Libye"
   }
  ],
- "dernier_envoi": "2027-01-01"
+ "dernier_envoi": "2027-01-02"
 }
