@@ -1,56 +1,103 @@
 {
  "code": "IND",
  "nom": "Inde",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "L'Inde importe une partie de son pétrole brut pour répondre à ses besoins énergétiques.",
+    "fait": "L'Inde importe environ 20 % de ses besoins en pétrole brut auprès du Nigeria.",
     "source": 1
    },
    {
-    "fait": "L'Inde importe du gaz naturel liquéfié pour sa consommation énergétique.",
+    "fait": "Le pays doit assurer la sécurité alimentaire et le bien-être de sa vaste population.",
     "source": 1
    }
   ],
   "dependances": [
    {
-    "fait": "L'Inde dépend de la Russie pour une part importante de ses équipements militaires.",
+    "fait": "La Russie est le principal fournisseur d'équipements militaires pour l'Inde.",
     "source": 1
+   },
+   {
+    "fait": "L'Inde dépend des importations de Chine pour ses éléments de terres rares.",
+    "source": 2
+   },
+   {
+    "fait": "L'économie indienne est largement portée par la consommation intérieure.",
+    "source": 2
    }
   ],
   "allies": [
    {
-    "fait": "La Russie est l'un des principaux partenaires stratégiques de l'Inde.",
+    "fait": "La Russie, Israël, la France et les États-Unis sont des partenaires stratégiques majeurs.",
     "source": 1
    },
    {
-    "fait": "Les États-Unis sont un partenaire stratégique important pour l'Inde.",
+    "fait": "L'Inde entretient des relations cordiales et historiques avec l'Égypte.",
+    "source": 1
+   },
+   {
+    "fait": "Le Bhoutan est considéré comme un partenaire stratégique de l'Inde.",
     "source": 1
    }
   ],
-  "rivaux": [],
+  "rivaux": [
+   {
+    "fait": "Les relations avec le Pakistan sont tendues, notamment en raison du conflit sur le Cachemire.",
+    "source": 1
+   },
+   {
+    "fait": "L'Inde a connu des conflits frontaliers et des guerres avec la Chine.",
+    "source": 1
+   }
+  ],
   "priorites": [
    {
-    "fait": "L'Inde cherche à renforcer ses relations économiques et stratégiques en Asie du Sud-Est via sa politique.",
+    "fait": "La diplomatie indienne vise à protéger les intérêts nationaux et promouvoir des relations amicales.",
     "source": 1
+   },
+   {
+    "fait": "L'Inde cherche à renforcer ses liens économiques et stratégiques avec l'Asie du Sud-Est.",
+    "source": 1
+   },
+   {
+    "fait": "Le gouvernement encourage l'autosuffisance via l'initiative Atmanirbhar Bharat.",
+    "source": 2
    }
   ],
   "contraintes": [
    {
-    "fait": "L'économie indienne supporte une charge de conformité réglementaire et administrative lourde.",
+    "fait": "Le pays fait face à une lourde charge de conformité réglementaire pour les entreprises.",
     "source": 2
+   },
+   {
+    "fait": "Le chômage, l'inflation et la pauvreté sont des préoccupations majeures de la population.",
+    "source": 3
+   },
+   {
+    "fait": "Les tensions religieuses et ethniques posent des défis constants à la sécurité intérieure.",
+    "source": 3
    }
   ],
-  "lignes_rouges": [],
+  "lignes_rouges": [
+   {
+    "fait": "L'Inde maintient une politique nucléaire de non-utilisation en premier.",
+    "source": 1
+   }
+  ],
   "reactions_passees": [
    {
-    "fait": "L'Inde a signé un traité d'amitié et de coopération avec l'Union soviétique en août 1971.",
+    "fait": "L'Inde a condamné l'apartheid en Afrique du Sud et rompu ses relations diplomatiques.",
     "source": 1
    },
    {
-    "fait": "L'Inde a mené des essais nucléaires en 1998, entraînant des sanctions internationales.",
+    "fait": "L'Inde a testé des armes nucléaires en 1998, provoquant des sanctions internationales.",
     "source": 1
+   },
+   {
+    "fait": "Le gouvernement a nationalisé de nombreuses banques et industries dans les années 1960 et 1970.",
+    "source": 2
    }
   ]
  },
@@ -89,15 +136,15 @@
  "pages": [
   {
    "titre": "Foreign relations of India",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_India&oldid=1393636304"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_India&oldid=1393763767"
   },
   {
    "titre": "Economy of India",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_India&oldid=1393681111"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_India&oldid=1394499123"
   },
   {
    "titre": "Politics of India",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_India&oldid=1393502409"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_India&oldid=1393914460"
   }
  ]
 }

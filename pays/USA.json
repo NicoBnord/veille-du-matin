@@ -1,41 +1,52 @@
 {
  "code": "USA",
  "nom": "États-Unis",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
-  "besoins_vitaux": [
+  "besoins_vitaux": [],
+  "dependances": [
    {
-    "fait": "Le pays est le plus grand producteur mondial de pétrole et de gaz naturel.",
+    "fait": "La consommation des ménages représente plus de soixante à soixante-dix pour cent de l'économie américaine.",
     "source": 2
    }
   ],
-  "dependances": [],
   "allies": [
    {
-    "fait": "La Turquie est un allié des États-Unis en raison de son appartenance à l'OTAN.",
+    "fait": "La Turquie est un allié des États-Unis par le biais de son appartenance à l'OTAN.",
     "source": 1
    },
    {
-    "fait": "Israël et l'Égypte reçoivent d'importantes aides étrangères de la part des États-Unis.",
+    "fait": "Israël et l'Égypte sont d'importants bénéficiaires de l'aide extérieure des États-Unis.",
     "source": 1
    },
    {
-    "fait": "Le Qatar héberge trois mille cinq cents soldats américains sur son territoire.",
+    "fait": "Le Qatar abrite environ trois mille cinq cents soldats américains sur ses bases.",
     "source": 1
    }
   ],
-  "rivaux": [],
-  "priorites": [],
+  "rivaux": [
+   {
+    "fait": "L'Iran figure parmi les pays avec lesquels les relations diplomatiques sont rompues.",
+    "source": 1
+   }
+  ],
+  "priorites": [
+   {
+    "fait": "La Réserve fédérale tente de ramener l'inflation vers sa cible de deux pour cent.",
+    "source": 2
+   }
+  ],
   "contraintes": [
    {
-    "fait": "La dette publique a dépassé cent vingt pour cent du PIB en deux mille vingt-quatre.",
+    "fait": "La dette publique américaine a dépassé les cent vingt pour cent du PIB en 2024.",
     "source": 2
    }
   ],
   "lignes_rouges": [],
   "reactions_passees": [
    {
-    "fait": "Les États-Unis ont renversé le gouvernement de Saddam Hussein lors de l'invasion de l'Irak en deux mille trois.",
+    "fait": "Les États-Unis ont renversé le gouvernement de Saddam Hussein lors de l'invasion de l'Irak en 2003.",
     "source": 1
    }
   ]
@@ -75,15 +86,15 @@
  "pages": [
   {
    "titre": "Foreign relations of the United States",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_the_United_States&oldid=1389481720"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_the_United_States&oldid=1393726751"
   },
   {
    "titre": "Economy of the United States",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_the_United_States&oldid=1393689203"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_the_United_States&oldid=1394428076"
   },
   {
    "titre": "Politics of the United States",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_United_States&oldid=1391667316"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_the_United_States&oldid=1394485141"
   }
  ]
 }

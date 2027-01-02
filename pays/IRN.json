@@ -1,51 +1,113 @@
 {
  "code": "IRN",
  "nom": "Iran",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "L'economie iranienne depend fortement d'un secteur petrolier et gazier subventionne et de ressources naturelles.",
+    "fait": "Iran importe une grande partie de sa nourriture.",
+    "source": 2
+   },
+   {
+    "fait": "En mars 2022, le Parlement a éliminé une subvention pour l'importation de nourriture et de médicaments.",
+    "source": 2
+   },
+   {
+    "fait": "Le gouvernement a fixé un quota mensuel de farine subventionnée par personne.",
     "source": 2
    }
   ],
   "dependances": [
    {
-    "fait": "L'Iran importe une grande partie de sa nourriture depuis la fin des annees 1990.",
+    "fait": "L'économie iranienne repose en grande partie sur un secteur pétrolier et gazier subventionné.",
+    "source": 2
+   },
+   {
+    "fait": "Le secteur énergétique abrite une part importante des réserves mondiales de pétrole et de gaz.",
+    "source": 2
+   },
+   {
+    "fait": "Le pétrole et le gaz représentaient la majorité des revenus du gouvernement en 2010.",
     "source": 2
    }
   ],
   "allies": [
    {
-    "fait": "La Chine et le Pakistan sont apparus comme des amis de l'Iran apres la guerre.",
+    "fait": "La Chine et le Pakistan sont apparus comme des amis de l'Iran.",
     "source": 1
    },
    {
-    "fait": "L'Iran entretient des relations diplomatiques et commerciales regulieres avec la Russie.",
+    "fait": "L'Iran maintient des relations diplomatiques et commerciales régulières avec la Russie.",
+    "source": 1
+   },
+   {
+    "fait": "La Russie et la Chine ont soutenu politiquement l'Iran pendant la guerre de 2025.",
     "source": 1
    }
   ],
   "rivaux": [
    {
-    "fait": "Les relations avec les etats du Conseil de cooperation du Golfe sont caracterisees par la rivalite.",
+    "fait": "Les relations avec les États-Unis ont été marquées par une confrontation persistante.",
     "source": 1
    },
    {
-    "fait": "Israel a lance des attaques surprise contre des installations militaires et nucleaires iraniennes en juin 2025.",
+    "fait": "L'Iran s'est opposé au processus de paix israélo-arabe en considérant Israël comme illégal.",
+    "source": 1
+   },
+   {
+    "fait": "Les relations avec l'Arabie saoudite sont caractérisées par la rivalité et l'hostilité.",
+    "source": 1
+   },
+   {
+    "fait": "Israël a lancé des attaques surprises contre des installations militaires et nucléaires en Iran en juin 2025.",
     "source": 1
    }
   ],
   "priorites": [
    {
-    "fait": "La Republique islamique accorde la priorite a ses relations avec les autres etats de la region.",
+    "fait": "L'Iran accorde la priorité à ses relations avec les autres États de la région et du monde islamique.",
+    "source": 1
+   },
+   {
+    "fait": "L'Iran soutient l'effort de reconstruction en Afghanistan pour stabiliser le pays.",
+    "source": 1
+   },
+   {
+    "fait": "L'Iran cherche à s'imposer comme le pôle politique et économique du Caucase et de l'Asie centrale.",
     "source": 1
    }
   ],
-  "contraintes": [],
+  "contraintes": [
+   {
+    "fait": "Le programme nucléaire et la politique étrangère ont placé l'Iran sous le coup de sanctions internationales.",
+    "source": 2
+   },
+   {
+    "fait": "La monnaie officielle, le rial iranien, a chuté de manière significative depuis les années 2010.",
+    "source": 2
+   },
+   {
+    "fait": "L'inflation annuelle a atteint ou dépassé la fourchette de 40 % en 2025.",
+    "source": 2
+   },
+   {
+    "fait": "Le taux de pauvreté a atteint 30,1 % de la population en 2023.",
+    "source": 2
+   }
+  ],
   "lignes_rouges": [],
   "reactions_passees": [
    {
-    "fait": "L'Iran a repousse par des tirs de missiles et de drones des villes et sites militaires israeliens.",
+    "fait": "L'Iran a riposté à la suite des attaques de juin 2025 par des vagues de missiles et de drones.",
+    "source": 1
+   },
+   {
+    "fait": "L'Iran a répliqué en tirant des missiles sur une base américaine au Qatar lors du conflit.",
+    "source": 1
+   },
+   {
+    "fait": "L'Iran a signé la résolution 598 du Conseil de sécurité de l'ONU en juillet 1988 après l'épuisement de la guerre.",
     "source": 1
    }
   ]
@@ -85,15 +147,15 @@
  "pages": [
   {
    "titre": "Foreign relations of Iran",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Iran&oldid=1393610055"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Iran&oldid=1394074661"
   },
   {
    "titre": "Economy of Iran",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Iran&oldid=1392662526"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Iran&oldid=1393972861"
   },
   {
    "titre": "Politics of Iran",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Iran&oldid=1384845365"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_Iran&oldid=1394271811"
   }
  ]
 }

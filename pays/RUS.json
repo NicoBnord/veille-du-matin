@@ -1,48 +1,114 @@
 {
  "code": "RUS",
  "nom": "Russie",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "L'economie de la Russie depend en grande partie des revenus des exportations de combustibles fossiles.",
+    "fait": "L'économie russe dépend fortement des exportations de gaz naturel et de pétrole.",
+    "source": 2
+   },
+   {
+    "fait": "La Russie est l'un des trois plus grands exportateurs de charbon au monde.",
+    "source": 2
+   },
+   {
+    "fait": "Le revenu des exportations de combustibles fossiles finance la puissance internationale du pays.",
     "source": 1
    }
   ],
-  "dependances": [],
+  "dependances": [
+   {
+    "fait": "L'économie russe présente une dépendance aux importations de biens des pays ayant imposé des sanctions.",
+    "source": 2
+   },
+   {
+    "fait": "Le budget fédéral a longtemps dépendu des recettes du secteur pétrolier et gazier.",
+    "source": 2
+   }
+  ],
   "allies": [
    {
-    "fait": "La Russie maintient des relations amicales et des alliances clefs avec des pays comme la Biélorussie et la Chine.",
+    "fait": "La Biélorussie est un partenaire clé et allié de la Russie.",
+    "source": 1
+   },
+   {
+    "fait": "La Chine entretient des relations amicales et des liens de coopération étroits.",
+    "source": 1
+   },
+   {
+    "fait": "La Russie maintient des relations amicales avec plusieurs pays d'Afrique, d'Asie et d'Amérique du Sud.",
+    "source": 1
+   },
+   {
+    "fait": "La Corée du Nord figure parmi les partenaires importants de la Russie.",
     "source": 1
    }
   ],
   "rivaux": [
    {
-    "fait": "Les relations avec les États-Unis et le monde occidental se sont nettement détériorées en raison de la situation en Ukraine.",
+    "fait": "Les États-Unis sont identifiés comme les principaux organisateurs d'une politique anti-russe.",
+    "source": 1
+   },
+   {
+    "fait": "L'Ukraine est en situation de conflit armé direct avec la Russie depuis 2022.",
+    "source": 1
+   },
+   {
+    "fait": "Les relations avec l'Union européenne sont devenues hostiles après 2014.",
+    "source": 1
+   },
+   {
+    "fait": "La Géorgie n'entretient plus de relations diplomatiques avec la Russie depuis 2008.",
     "source": 1
    }
   ],
   "priorites": [
    {
-    "fait": "La Russie cherche à créer un partenariat eurasiatique et à établir un monde multipolaire.",
+    "fait": "Le projet de « Grand partenariat eurasiatique » est devenu le projet phare de la diplomatie russe.",
+    "source": 2
+   },
+   {
+    "fait": "La Russie cherche activement à renforcer ses alliances avec les pays du Sud global.",
     "source": 1
+   },
+   {
+    "fait": "La protection de sa souveraineté technologique et l'autosuffisance sont des objectifs actuels.",
+    "source": 2
    }
   ],
   "contraintes": [
    {
-    "fait": "La Russie fait face à des sanctions économiques substantielles imposées par les nations occidentales depuis 2022.",
-    "source": 1
+    "fait": "L'économie fait face à des sanctions occidentales isolant le système financier russe.",
+    "source": 2
+   },
+   {
+    "fait": "La Russie subit une pénurie de main-d'œuvre et un déclin démographique.",
+    "source": 2
+   },
+   {
+    "fait": "La corruption est perçue comme un problème majeur affectant l'administration et les affaires.",
+    "source": 2
    }
   ],
   "lignes_rouges": [
    {
-    "fait": "La Russie s'oppose à l'expansion de l'OTAN vers l'Europe de l'Est.",
+    "fait": "La Russie s'oppose fermement à l'expansion de l'OTAN vers l'Europe de l'Est.",
+    "source": 1
+   },
+   {
+    "fait": "La Russie refuse de reconnaître les pays tiers comme bases d'agression contre ses alliés proches.",
     "source": 1
    }
   ],
   "reactions_passees": [
    {
-    "fait": "En février 2022, la Russie a envahi l'Ukraine après des années de tensions croissantes.",
+    "fait": "La Russie a annexé la Crimée en 2014, provoquant des sanctions internationales.",
+    "source": 1
+   },
+   {
+    "fait": "En 2008, la Russie a reconnu l'indépendance de l'Abkhazie et de l'Ossétie du Sud.",
     "source": 1
    }
   ]
@@ -82,11 +148,11 @@
  "pages": [
   {
    "titre": "Foreign relations of Russia",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Russia&oldid=1390368981"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Russia&oldid=1394081207"
   },
   {
    "titre": "Economy of Russia",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Russia&oldid=1392583702"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Russia&oldid=1394031043"
   },
   {
    "titre": "Politics of Russia",

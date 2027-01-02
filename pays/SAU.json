@@ -1,35 +1,36 @@
 {
  "code": "SAU",
  "nom": "Arabie saoudite",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "L'economie saoudienne depend fortement du secteur petrolier pour ses revenus.",
+    "fait": "L'Arabie saoudite possède les deuxièmes réserves mondiales de pétrole brut.",
     "source": 2
    },
    {
-    "fait": "Le petrole represente une grande partie des recettes publiques et du PIB.",
+    "fait": "Le pays dispose des quatrièmes réserves mondiales de gaz naturel mesurées.",
     "source": 2
    }
   ],
   "dependances": [
    {
-    "fait": "L'economie nationale depend principalement des exportations de petrole et de gaz.",
+    "fait": "L'économie nationale est fortement dépendante de son secteur pétrolier et gazier.",
     "source": 2
    },
    {
-    "fait": "Le pays depend d'un grand nombre de travailleurs etrangers pour occuper des postes techniques.",
+    "fait": "Le pays dépend d'un nombre important de travailleurs étrangers pour occuper des postes administratifs.",
     "source": 2
    }
   ],
   "allies": [
    {
-    "fait": "L'Arabie saoudite et les Etats-Unis sont des allies strategiques proches.",
+    "fait": "L'Arabie saoudite et les États-Unis sont des alliés stratégiques proches.",
     "source": 1
    },
    {
-    "fait": "La Chine et l'Arabie saoudite sont des allies majeurs avec des relations croissantes.",
+    "fait": "La Chine et l'Arabie saoudite sont des alliés majeurs.",
     "source": 1
    }
   ],
@@ -41,32 +42,24 @@
   ],
   "priorites": [
    {
-    "fait": "La politique petroliere a long terme vise a maintenir des prix stables et moderes.",
-    "source": 1
-   },
-   {
-    "fait": "Le programme Saudi Vision 2030 cherche a reduire la dependance au petrole.",
+    "fait": "Le gouvernement a lancé le programme Saudi Vision 2030 pour diversifier ses ressources économiques.",
     "source": 2
    }
   ],
   "contraintes": [
    {
-    "fait": "Une croissance demographique rapide a pese sur les finances publiques et l'emploi.",
-    "source": 2
-   },
-   {
-    "fait": "Le systeme educatif souffre de faiblesses dans l'enseignement scientifique et technique.",
+    "fait": "La forte croissance démographique a mis à l'épreuve la capacité du gouvernement à financer les améliorations.",
     "source": 2
    }
   ],
   "lignes_rouges": [],
   "reactions_passees": [
    {
-    "fait": "L'Arabie saoudite a participe a un embargo petrolier contre les Etats-Unis en 1973.",
+    "fait": "En 1973, les États arabes producteurs de pétrole ont utilisé un embargo pour faire pression sur les États-Unis.",
     "source": 1
    },
    {
-    "fait": "Le gouvernement a refuse de soutenir l'invasion de l'Irak menee par les Etats-Unis en 2003.",
+    "fait": "En 2003, le gouvernement saoudien a refusé de participer à l'invasion de l'Irak menée par les États-Unis.",
     "source": 1
    }
   ]
@@ -106,7 +99,7 @@
  "pages": [
   {
    "titre": "Foreign relations of Saudi Arabia",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Saudi_Arabia&oldid=1392934547"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Saudi_Arabia&oldid=1393860445"
   },
   {
    "titre": "Economy of Saudi Arabia",

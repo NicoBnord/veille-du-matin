@@ -1,7 +1,8 @@
 {
  "code": "CHN",
  "nom": "Chine",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
@@ -11,31 +12,39 @@
   ],
   "dependances": [
    {
-    "fait": "L'économie chinoise dépend fortement des relations d'exportation et de son secteur manufacturier.",
-    "source": 2
+    "fait": "La Chine dépend des relations commerciales et des exportations vers les économies occidentales pour ses emplois et ses investissements.",
+    "source": 1
    }
   ],
   "allies": [
    {
-    "fait": "La Chine maintient des relations diplomatiques et économiques étroites avec de nombreux pays en développement à travers des forums multilatéraux.",
+    "fait": "La Chine entretient des relations de coopération étroite avec les pays membres de l'ASEAN.",
+    "source": 1
+   },
+   {
+    "fait": "La Chine joue un rôle de premier plan au sein de l'organisation de coopération de Shanghai.",
     "source": 1
    }
   ],
   "rivaux": [
    {
-    "fait": "Les États-Unis et la Chine sont engagés dans une guerre commerciale et une concurrence pour la domination économique et technologique.",
+    "fait": "Les États-Unis et la Chine sont engagés dans une guerre commerciale et une concurrence pour la domination technologique.",
     "source": 1
    }
   ],
   "priorites": [
    {
-    "fait": "Le gouvernement donne la priorité au développement de la fabrication de haute technologie et de l'innovation.",
-    "source": 2
+    "fait": "La Chine fait de la négociation d'accords de libre-échange une priorité stratégique depuis 2007.",
+    "source": 1
+   },
+   {
+    "fait": "La préservation de l'indépendance, de la souveraineté et de l'intégrité territoriale constitue un objectif fondamental.",
+    "source": 1
    }
   ],
   "contraintes": [
    {
-    "fait": "La main-d'œuvre chinoise diminue en raison d'un vieillissement rapide de la population.",
+    "fait": "Le vieillissement de la population entraîne une contraction de la main-d'œuvre active en Chine.",
     "source": 2
    }
   ],
@@ -47,7 +56,11 @@
   ],
   "reactions_passees": [
    {
-    "fait": "La Chine a mis en place ses propres accords commerciaux multilatéraux en réponse aux tarifs douaniers américains en 2017.",
+    "fait": "La Chine a réagi aux sanctions et tarifs douaniers américains de 2017 en créant ses propres accords commerciaux multilatéraux.",
+    "source": 1
+   },
+   {
+    "fait": "La Chine a eu un conflit frontalier avec le Vietnam en 1979 en réponse aux mouvements géopolitiques au Cambodge et au Laos.",
     "source": 1
    }
   ]
@@ -87,15 +100,15 @@
  "pages": [
   {
    "titre": "Foreign relations of China",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_China&oldid=1393326743"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_China&oldid=1394365798"
   },
   {
    "titre": "Economy of China",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_China&oldid=1392441508"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_China&oldid=1394450939"
   },
   {
    "titre": "Politics of China",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_China&oldid=1393445690"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Politics_of_China&oldid=1394105625"
   }
  ]
 }

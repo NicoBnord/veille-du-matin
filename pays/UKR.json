@@ -1,48 +1,81 @@
 {
  "code": "UKR",
  "nom": "Ukraine",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "Le pays a un besoin crucial de financement extérieur massif pour faire face au coût de la guerre.",
+    "fait": "L'Ukraine a besoin de financements de ses alliés pour combler ses dépenses militaires.",
+    "source": 2
+   },
+   {
+    "fait": "L'économie ukrainienne dépend fortement des donateurs externes pour subsister.",
     "source": 2
    }
   ],
   "dependances": [
    {
-    "fait": "L'économie ukrainienne dépend fortement des donateurs extérieurs comme les États-Unis, le FMI et l'Union européenne.",
+    "fait": "L'Ukraine est fortement dépendante de ses importations de produits pétroliers et de gaz.",
+    "source": 2
+   },
+   {
+    "fait": "Le pays dépend économiquement du soutien financier et militaire de donateurs externes.",
     "source": 2
    }
   ],
   "allies": [
    {
-    "fait": "De nombreux pays ont signé des accords de sécurité bilatéraux à long terme avec l'Ukraine.",
+    "fait": "De nombreux pays ont signé des traités de sécurité bilatéraux à long terme avec l'Ukraine.",
+    "source": 1
+   },
+   {
+    "fait": "Les États-Unis et le Japon ont signé des accords de coopération en 2024.",
+    "source": 1
+   },
+   {
+    "fait": "La Grande-Bretagne a signé un accord de coopération de cent ans avec l'Ukraine.",
     "source": 1
    }
   ],
   "rivaux": [
    {
-    "fait": "La Russie a mené une invasion militaire en 2022 et occupe des parties du territoire ukrainien.",
-    "source": 2
+    "fait": "L'Ukraine a coupé ses relations diplomatiques avec la Russie en réponse à l'invasion.",
+    "source": 1
+   },
+   {
+    "fait": "La Russie a annexé la péninsule de Crimée et partiellement quatre autres régions.",
+    "source": 1
    }
   ],
   "priorites": [
    {
-    "fait": "L'intégration euro-atlantique et l'adhésion à l'Union européenne et à l'OTAN constituent des objectifs fondamentaux de politique étrangère.",
+    "fait": "L'intégration euro-atlantique est considérée comme l'objectif principal de la politique étrangère.",
+    "source": 1
+   },
+   {
+    "fait": "Les accords bilatéraux de sécurité priorisent le renforcement de la défense aérienne.",
     "source": 1
    }
   ],
   "contraintes": [
    {
-    "fait": "La loi interdit les modifications de la Constitution, les élections, les référendum et les grèves sous le régime de la loi martiale.",
-    "source": 3
+    "fait": "La corruption et le manque de confiance dans la justice sont des obstacles majeurs à l'investissement.",
+    "source": 2
+   },
+   {
+    "fait": "Les attaques endommagent les infrastructures énergétiques et provoquent des pénuries de carburant.",
+    "source": 2
    }
   ],
   "lignes_rouges": [],
   "reactions_passees": [
    {
-    "fait": "L'Ukraine a rompu ses relations diplomatiques avec la Russie en réponse à l'invasion militaire de 2022.",
+    "fait": "Le parlement ukrainien a exclu l'objectif d'intégration à l'OTAN en juin 2010.",
+    "source": 1
+   },
+   {
+    "fait": "L'Ukraine a aboli son statut de non-alignement en décembre 2014.",
     "source": 1
    }
   ]

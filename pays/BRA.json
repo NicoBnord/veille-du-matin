@@ -1,72 +1,76 @@
 {
  "code": "BRA",
  "nom": "Brésil",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "Le Brésil a atteint l'autosuffisance pétrolière en 2006-2007.",
+    "fait": "Le Brésil est devenu autosuffisant en pétrole au cours des années 2006 à 2007.",
     "source": 2
    },
    {
-    "fait": "Le pays produit de l'énergie principalement via des sources renouvelables.",
+    "fait": "La production de pétrole et de gaz naturel du pays a dépassé 4 millions de barils équivalent pétrole par jour au début de l'année 2020.",
     "source": 2
    }
   ],
-  "dependances": [
-   {
-    "fait": "La Chine est le premier partenaire pour les exportations brésiliennes en 2021.",
-    "source": 2
-   },
-   {
-    "fait": "La Chine est également le premier fournisseur d'importations du pays.",
-    "source": 2
-   }
-  ],
+  "dependances": [],
   "allies": [
    {
-    "fait": "Le Brésil appartient au groupe BRICS avec la Russie, l'Inde, la Chine et l'Afrique du Sud.",
+    "fait": "Le Brésil participe activement au regroupement politique des BRICS avec l'Inde, la Russie, la Chine et l'Afrique du Sud.",
     "source": 1
    },
    {
-    "fait": "Le Brésil fait partie du groupe G4 pour réformer le Conseil de sécurité de l'ONU.",
+    "fait": "Le Brésil est un membre fondateur de l'Organisation des États américains et du traité de Rio.",
+    "source": 1
+   },
+   {
+    "fait": "Le Brésil forme avec l'Allemagne, l'Inde et le Japon le groupe G4 pour soutenir leurs candidatures au Conseil de sécurité de l'ONU.",
     "source": 1
    }
   ],
   "rivaux": [],
   "priorites": [
    {
-    "fait": "Le Brésil souhaite obtenir un siège permanent au Conseil de sécurité de l'ONU.",
+    "fait": "La politique étrangère du Brésil vise à obtenir un siège permanent au Conseil de sécurité des Nations unies.",
     "source": 1
    },
    {
-    "fait": "La politique étrangère privilégie l'intégration régionale en Amérique du Sud.",
+    "fait": "Le gouvernement brésilien a cherché à renforcer les liens commerciaux et diplomatiques en Amérique du Sud à travers le Mercosul.",
     "source": 1
    },
    {
-    "fait": "Le Brésil utilise l'aide au développement pour renforcer ses liens internationaux.",
+    "fait": "Le pays a donné une grande priorité à l'établissement de relations politiques avec des acteurs stratégiques émergents comme l'Inde, la Russie, la Chine et l'Afrique du Sud.",
     "source": 1
    }
   ],
   "contraintes": [
    {
-    "fait": "Le pays fait face à une bureaucratie complexe pour les affaires.",
+    "fait": "Le secteur agricole et l'expansion de l'agronégoce se font parfois au détriment de l'environnement, notamment en Amazonie.",
+    "source": 2
+   },
+   {
+    "fait": "Le pays souffre d'une bureaucratie complexe et de barrières tarifaires qui entravent son commerce international.",
     "source": 2
    }
   ],
   "lignes_rouges": [
    {
-    "fait": "Le Brésil s'oppose officiellement aux interventions militaires étrangères.",
+    "fait": "Le Brésil s'oppose de manière constante aux sanctions économiques et aux interventions militaires étrangères à l'ONU.",
     "source": 1
    }
   ],
   "reactions_passees": [
    {
-    "fait": "Le Brésil a commandé une force de stabilisation de l'ONU en Haïti.",
+    "fait": "En avril 2019, le Brésil a quitté l'Union des nations sud-américaines pour intégrer le Forum pour le progrès et le développement de l'Amérique du Sud.",
     "source": 1
    },
    {
-    "fait": "Le pays a quitté l'UNASUR en 2019 pour rejoindre PROSUR.",
+    "fait": "En novembre 2019, le Brésil a voté à l'Assemblée générale des Nations unies contre la condamnation de l'embargo américain sur Cuba.",
+    "source": 1
+   },
+   {
+    "fait": "En mai 2022, Lula a imputé la responsabilité de l'invasion de l'Ukraine par la Russie au président ukrainien Volodymyr Zelenskyy.",
     "source": 1
    }
   ]
@@ -106,11 +110,11 @@
  "pages": [
   {
    "titre": "Foreign relations of Brazil",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Brazil&oldid=1392559539"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_Brazil&oldid=1394198290"
   },
   {
    "titre": "Economy of Brazil",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Brazil&oldid=1392696317"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_Brazil&oldid=1394000501"
   },
   {
    "titre": "Politics of Brazil",

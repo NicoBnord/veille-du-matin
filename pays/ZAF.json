@@ -1,39 +1,85 @@
 {
  "code": "ZAF",
  "nom": "Afrique du Sud",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "L'Afrique du Sud fait face à un besoin croissant en eau pour soutenir sa croissance économique.",
+    "fait": "L'Afrique du Sud a une capacité totale d'eau estimée à 38 milliards de mètres cubes, mais aura besoin de 65 milliards d'ici 2025 pour la croissance économique.",
+    "source": 2
+   },
+   {
+    "fait": "Les pénuries d'électricité et les délestages tournants réguliers nuisent aux industries et aux consommateurs.",
+    "source": 2
+   },
+   {
+    "fait": "La population dépend d'infrastructures énergétiques et hydriques qui nécessitent d'importants investissements.",
     "source": 2
    }
   ],
-  "dependances": [],
+  "dependances": [
+   {
+    "fait": "L'économie et les exportations du pays dépendent fortement de l'extraction minière.",
+    "source": 2
+   },
+   {
+    "fait": "L'industrie manufacturière dépend des accords commerciaux avec l'Union européenne et la Communauté de développement de l'Afrique australe.",
+    "source": 2
+   }
+  ],
   "allies": [
    {
-    "fait": "L'Afrique du Sud est membre des Nations Unies, de l'Union africaine et du Commonwealth.",
+    "fait": "L'Afrique du Sud entretient des relations étroites avec les pays voisins de la Communauté de développement de l'Afrique australe.",
+    "source": 1
+   },
+   {
+    "fait": "Le pays est membre de l'Union africaine, du Commonwealth et des Nations unies.",
     "source": 1
    }
   ],
   "rivaux": [],
   "priorites": [
    {
-    "fait": "L'objectif principal de la politique étrangère est de développer de bonnes relations avec tous les pays.",
+    "fait": "L'objectif principal de la politique étrangère est de développer de bonnes relations avec tous les pays, en particulier les voisins africains.",
     "source": 1
+   },
+   {
+    "fait": "Le gouvernement s'efforce de lutter contre le chômage élevé, la criminalité et la pauvreté.",
+    "source": 2
+   },
+   {
+    "fait": "Le gouvernement cherche à développer les infrastructures de transport, d'énergie, d'eau et d'assainissement.",
+    "source": 2
    }
   ],
   "contraintes": [
    {
-    "fait": "Le chômage persistant et élevé est considéré comme un problème économique majeur.",
+    "fait": "Le taux de chômage extrêmement élevé dépasse 30% de la population active.",
+    "source": 2
+   },
+   {
+    "fait": "Un niveau élevé de criminalité constitue une entrave majeure à l'investissement et à la croissance.",
+    "source": 2
+   },
+   {
+    "fait": "L'exode des compétences a entraîné l'émigration d'un million à 1,6 million de professionnels qualifiés entre 1994 et 2004.",
+    "source": 2
+   },
+   {
+    "fait": "Les infrastructures électriques souffrent d'un manque de maintenance et de capacités insuffisantes.",
     "source": 2
    }
   ],
   "lignes_rouges": [],
   "reactions_passees": [
    {
-    "fait": "L'Afrique du Sud a envoyé des troupes aux côtés des Alliés pendant les deux guerres mondiales.",
-    "source": 1
+    "fait": "En 2017, après le renvoi de plusieurs membres du cabinet, les agences S&P Global et Fitch ont abaissé la note souveraine de l'Afrique du Sud.",
+    "source": 2
+   },
+   {
+    "fait": "Le parti au pouvoir, l'ANC, a perdu sa majorité parlementaire pour la première fois en 2024 et a formé un gouvernement d'union nationale.",
+    "source": 3
    }
   ]
  },
@@ -76,7 +122,7 @@
   },
   {
    "titre": "Economy of South Africa",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_South_Africa&oldid=1393638286"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_South_Africa&oldid=1394358324"
   },
   {
    "titre": "Politics of South Africa",

@@ -1,48 +1,64 @@
 {
  "code": "NGA",
  "nom": "Nigeria",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "Le secteur agricole nigérian souffre d'une productivité extrêmement faible et importe des cultures vivrières.",
+    "fait": "Le pays importe une partie de ses produits alimentaires en raison d'une croissance démographique rapide.",
+    "source": 2
+   },
+   {
+    "fait": "Le secteur de l'énergie souffre d'une crise d'approvisionnement persistante malgré les ressources en hydrocarbures.",
     "source": 2
    }
   ],
   "dependances": [
    {
-    "fait": "L'économie du pays a fortement dépendu des exportations de pétrole et des revenus pétroliers.",
+    "fait": "L'économie historique et les revenus de l'État ont été fortement tributaires des exportations de pétrole.",
     "source": 2
    }
   ],
   "allies": [
    {
-    "fait": "Nigeria est membre de l'Union africaine et participe à ses côtés à la sécurité régionale.",
+    "fait": "Le pays participe aux activités de l'Union africaine et de la Communauté économique des États de l'Afrique de l'Ouest.",
+    "source": 1
+   },
+   {
+    "fait": "Le Nigeria est membre du mouvement des non-alignés et du Commonwealth des Nations.",
     "source": 1
    }
   ],
-  "rivaux": [
-   {
-    "fait": "Le groupe terroriste Boko Haram mène des attaques violentes contre le gouvernement et les citoyens.",
-    "source": 3
-   }
-  ],
+  "rivaux": [],
   "priorites": [
    {
-    "fait": "Le Nigeria cherche à obtenir un siège permanent au Conseil de sécurité de l'ONU.",
+    "fait": "Le gouvernement vise à obtenir un siège permanent au Conseil de sécurité des Nations unies.",
     "source": 3
+   },
+   {
+    "fait": "Le pays a avancé ses efforts pour assurer l'éducation primaire universelle et protéger l'environnement.",
+    "source": 2
    }
   ],
   "contraintes": [
    {
-    "fait": "La corruption gouvernementale entrave profondément le développement économique du pays.",
+    "fait": "Le développement économique est entravé par la corruption gouvernementale.",
+    "source": 2
+   },
+   {
+    "fait": "Le capital humain reste sous-développé selon l'indice de développement humain des Nations unies.",
     "source": 2
    }
   ],
   "lignes_rouges": [],
   "reactions_passees": [
    {
-    "fait": "Le gouvernement a réagi aux attaques en instaurant des mesures de sécurité et des opérations militaires.",
+    "fait": "Le gouvernement a expulsé les travailleurs migrants en 1983 pour faire face à la crise économique.",
+    "source": 2
+   },
+   {
+    "fait": "Le président Buhari a mis en place des confinements et des restrictions de voyage pendant la pandémie de COVID-19.",
     "source": 3
    }
   ]

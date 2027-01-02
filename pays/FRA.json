@@ -1,109 +1,90 @@
 {
  "code": "FRA",
  "nom": "France",
- "date": "2026-12-28",
+ "version": 2,
+ "date": "2027-01-02",
  "faits": {
   "besoins_vitaux": [
    {
-    "fait": "La France importe des hydrocarbures et des produits énergétiques.",
-    "source": 2
-   },
-   {
-    "fait": "La sécurité énergétique repose sur une forte production nucléaire.",
-    "source": 2
-   },
-   {
-    "fait": "Le pays assure sa souveraineté par une production agricole diversifiée.",
+    "fait": "Elle importe des produits agricoles, notamment des États-Unis.",
     "source": 2
    }
   ],
   "dependances": [
    {
-    "fait": "La France est liée aux traités et directives de l'Union européenne.",
+    "fait": "L'économie française dépend fortement de l'Union européenne.",
+    "source": 2
+   },
+   {
+    "fait": "Elle est liée par les traités et directives de l'Union européenne.",
     "source": 3
-   },
-   {
-    "fait": "L'économie dépend des investissements directs étrangers.",
-    "source": 2
-   },
-   {
-    "fait": "Le commerce extérieur est fortement orienté vers l'Union européenne.",
-    "source": 2
    }
   ],
   "allies": [
    {
-    "fait": "L'Allemagne est un partenaire privilégié dans la coopération bilatérale.",
+    "fait": "L'Allemagne est un partenaire privilégié au sein de l'Europe.",
     "source": 1
    },
    {
-    "fait": "La France est membre fondateur de l'OTAN.",
+    "fait": "La France est membre de l'OTAN depuis 1949 et pleinement intégrée en 2009.",
     "source": 1
    },
    {
-    "fait": "Le partenariat avec les Émirats arabes unis inclut des contrats d'armement.",
-    "source": 1
-   },
-   {
-    "fait": "Le Qatar collabore dans les secteurs de la sécurité et des hydrocarbures.",
+    "fait": "La France collabore avec l'Espagne et l'Allemagne pour la sécurité européenne.",
     "source": 1
    }
   ],
   "rivaux": [
    {
-    "fait": "La France s'est opposée à l'intervention américaine en Irak en 2003.",
-    "source": 1
-   },
-   {
-    "fait": "Le pays s'oppose aux mouvements russes contre l'Ukraine.",
+    "fait": "La France a entretenu une rivalité avec le Royaume-Uni pour le contrôle de l'Égypte.",
     "source": 1
    }
   ],
   "priorites": [
    {
-    "fait": "Le président Macron souhaite accroître l'indépendance économique nationale.",
-    "source": 2
+    "fait": "La préservation de son influence dans ses anciennes colonies.",
+    "source": 1
    },
    {
-    "fait": "La diplomatie française met en avant les droits de l'homme.",
+    "fait": "Le maintien de sa position de puissance internationale.",
     "source": 1
+   },
+   {
+    "fait": "Le développement d'une autonomie industrielle et économique.",
+    "source": 2
    }
   ],
   "contraintes": [
    {
-    "fait": "La dette publique française est élevée par rapport au PIB.",
+    "fait": "Le poids important de la dette publique par rapport au PIB.",
     "source": 2
    },
    {
-    "fait": "Le chômage structurel reste une préoccupation majeure.",
-    "source": 2
-   },
-   {
-    "fait": "La réforme des retraites a suscité d'importantes contestations sociales.",
+    "fait": "La nécessité de respecter les règles budgétaires de l'Union européenne.",
     "source": 2
    }
   ],
   "lignes_rouges": [
    {
-    "fait": "Le gouvernement français refuse l'ingérence dans ses subdivisions administratives.",
-    "source": 3
+    "fait": "La France refuse de reconnaître officiellement Taïwan.",
+    "source": 1
    },
    {
-    "fait": "L'exécutif ne peut pas gouverner par décret en dehors des cas d'urgence.",
-    "source": 3
+    "fait": "Le refus de laisser des puissances étrangères dominer au Moyen-Orient.",
+    "source": 1
    }
   ],
   "reactions_passees": [
    {
-    "fait": "La France a mené des opérations militaires au Mali.",
+    "fait": "Opposition diplomatique à l'intervention américaine en Irak en 2003.",
     "source": 1
    },
    {
-    "fait": "La France a soutenu l'attaque israélienne lors de la crise de Suez.",
+    "fait": "Interventions militaires en Afrique pour stabiliser des régimes alliés.",
     "source": 1
    },
    {
-    "fait": "Les diplomates français ont fait grève en 2022.",
+    "fait": "Déploiement de troupes en Libye et au Mali sous François Hollande.",
     "source": 1
    }
   ]
@@ -143,11 +124,11 @@
  "pages": [
   {
    "titre": "Foreign relations of France",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_France&oldid=1392643485"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Foreign_relations_of_France&oldid=1394291736"
   },
   {
    "titre": "Economy of France",
-   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_France&oldid=1393548577"
+   "lien": "https://en.wikipedia.org/w/index.php?title=Economy_of_France&oldid=1393995665"
   },
   {
    "titre": "Politics of France",
