@@ -82,7 +82,9 @@ tests/                    tests sans Internet
 .github/workflows/        lancement automatique et tests
 ```
 
-À venir : `veille/alertes.py`,
+veille/alertes.py décide des alertes en journée ; son automatisation est `.github/workflows/alertes.yml`.
+
+À venir :
 `veille/previsions.py`, `archives/` (étape 3) ; `veille/signaux/` (étape 4).
 
 ## Règles de fiabilité
@@ -101,3 +103,10 @@ tests/                    tests sans Internet
 - Une seconde demande relit chaque résumé ; le code signale aussi tout chiffre absent des extraits.
 - Un fait de fiche pays n'est gardé que si l'extrait cité existe mot pour mot dans la page Wikipédia.
 - L'analyse repose sur les titres et extraits des flux, pas sur les articles complets.
+
+## Alertes en journée
+
+Contrôle toutes les heures de 7 h à 22 h. Une alerte part seulement si l'événement est nouveau ou s'aggrave nettement, s'il est
+confirmé par deux sources indépendantes et s'il passe une relecture. Trois par jour au plus ; la barre monte à chaque envoi.
+Réglages : section `alertes` de `config/reglages.yaml`. Pour tester : Actions > Alertes > Run workflow > `essai` (rien n'est envoyé).
+Pour les couper : Actions > Alertes > « … » > Disable workflow.

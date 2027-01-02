@@ -1,0 +1,51 @@
+name: Alertes
+on:
+  schedule:
+    # Toutes les heures en journée ; le programme refuse lui-même d'envoyer entre 22 h et 7 h.
+    - cron: "23 7-21 * * *"
+      timezone: "Europe/Paris"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Que lancer ?"
+        type: choice
+        options: [essai, reel]
+        default: essai
+permissions:
+  contents: write
+concurrency:
+  group: alertes
+  cancel-in-progress: false
+env:
+  PYTHONUNBUFFERED: "1"
+  TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+  TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  MODE: ${{ inputs.mode || 'reel' }}
+jobs:
+  alertes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/cache@v6
+        with:
+          path: .cache/modeles
+          key: modele-minilm-multilingue-v1
+      - run: pip install -q -r requirements.txt
+      - name: Contrôler
+        run: |
+          if [ "$MODE" = essai ]; then python -m veille alertes --essai; else python -m veille alertes; fi
+      - name: Enregistrer
+        if: env.MODE == 'reel'
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add etat
+          git diff --cached --quiet || { git commit -m "Alertes"; git pull --rebase; git push; }

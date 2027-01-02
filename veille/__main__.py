@@ -1,18 +1,18 @@
-"""Commandes : veille | tri | collecter | pays | page | tester-sources | calibrer"""
+"""Commandes : veille | alertes | tri | collecter | pays | page | tester-sources | calibrer"""
 import argparse
 import json
 import os
 import sys
 import time
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import analyse, collecte, fiabilite, notif, page, pays, rapport, regroupement, suivi
-from .ia import IA
+from . import alertes, analyse, collecte, fiabilite, notif, page, pays, rapport, regroupement, suivi
+from .ia import IA, IAErreur, IAIndisponible
 
 RACINE = Path(__file__).resolve().parent.parent
 PARIS = ZoneInfo("Europe/Paris")
@@ -87,6 +87,11 @@ def faire_collecte(racine: Path, reglages: dict, etat: dict, maintenant: datetim
 
     lim = reglages["echec"]
     avis = [avis] if avis else []
+    f_alertes = racine / "etat" / "alertes.json"
+    if f_alertes.exists():
+        hier = (datetime.fromisoformat(jour) - timedelta(days=1)).date().isoformat()
+        if json.loads(f_alertes.read_text(encoding="utf-8")).get("dernier_controle", "") < hier:
+            avis.append("Les alertes en journée n'ont pas fonctionné hier.")
     en_panne = maj_pannes(etat, etats + ([gdelt] if gdelt else []), lim["jours_panne_avant_alerte"], jour)
     if en_panne:
         avis.append("Sources muettes depuis plusieurs jours : " + ", ".join(en_panne) + ".")
@@ -124,6 +129,51 @@ def cmd_pays(racine: Path, maximum: int, ia: IA | None = None) -> int:
     jour = datetime.now(PARIS).date().isoformat()
     erreurs = pays.mettre_a_jour(ia, charger("pays.yaml", racine), reglages, racine / "pays", jour, maximum)
     print("\n".join(erreurs) or "Fiches pays à jour.")
+    return 0
+
+
+def cmd_alertes(racine: Path, essai: bool = False, maintenant: datetime | None = None) -> int:
+    maintenant = maintenant or datetime.now(timezone.utc)
+    paris, reglages = maintenant.astimezone(PARIS), charger("reglages.yaml", racine)
+    cfg, f = reglages["alertes"], racine / "etat" / "alertes.json"
+    etat = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {"envoyees": []}
+    debut = (maintenant - timedelta(days=cfg["jours_memoire"])).isoformat()
+    envoyees = [a for a in etat["envoyees"] if a["quand"] >= debut]
+    jour = paris.date().isoformat()
+    du_jour = [a for a in envoyees if datetime.fromisoformat(a["quand"]).astimezone(PARIS).date().isoformat() == jour]
+    if (non := alertes.permis(paris, du_jour, cfg)) and not essai:
+        print(f"Pas de contrôle : {non}.")
+        return 0
+
+    reglages["collecte"]["fenetre_heures"], reglages["gdelt"]["actif"] = cfg["fenetre_heures"], False
+    articles, etats, _ = collecte.collecter(charger("sources.yaml", racine)["sources"], reglages, maintenant)
+    evenements, _, _ = regroupement.regrouper(articles, reglages["regroupement"])
+    cands = alertes.candidats([fiabilite.classer(e) for e in evenements], maintenant, cfg)
+    print(f"{len(articles)} articles récents, {sum(s.ok for s in etats)}/{len(etats)} sources, {len(cands)} événements à examiner")
+    editions = sorted((racine / "donnees").glob("*.json"))
+    edition = json.loads(editions[-1].read_text(encoding="utf-8")) if editions else None
+    ia = IA(os.getenv("GEMINI_API_KEY", ""), {**reglages["ia"], **cfg["ia"]})
+    try:
+        a = alertes.choisir(ia, cands, alertes.deja_connu(edition, envoyees), envoyees, du_jour, maintenant, cfg)
+    except (IAErreur, IAIndisponible) as e:
+        print(f"Contrôle impossible, prochain essai dans une heure : {e}")
+        return 0
+    if a:
+        texte = alertes.message(a, len(du_jour) + 1, cfg["max_par_jour"])
+        if essai:
+            print("ALERTE (non envoyée) :\n" + texte)
+            return 0
+        r = notif.telegram(texte, True)
+        print("Alerte :", a["titre"], "| Telegram :", r)
+        if r != "envoyé":
+            return 1
+        envoyees.append(a)
+    else:
+        print("Rien qui mérite une alerte.")
+    nouveau = {"dernier_controle": jour, "envoyees": envoyees}
+    if not essai and (a or etat.get("dernier_controle") != jour):
+        f.parent.mkdir(exist_ok=True)
+        f.write_text(json.dumps(nouveau, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return 0
 
 
@@ -215,6 +265,8 @@ def main(argv=None, racine: Path = RACINE) -> int:
     s.add_parser("tri")
     s.add_parser("renvoyer-fichier")
     s.add_parser("essai")
+    al = s.add_parser("alertes")
+    al.add_argument("--essai", action="store_true", help="afficher la décision sans rien envoyer")
     c = s.add_parser("veille")
     c.add_argument("--si-pas-fait", action="store_true", help="ne rien faire si la veille du jour est déjà partie")
     a = p.parse_args(argv)
@@ -231,6 +283,8 @@ def main(argv=None, racine: Path = RACINE) -> int:
             return cmd_pays(racine, 99)
         if a.cmd == "renvoyer-fichier":
             return cmd_renvoyer(racine)
+        if a.cmd == "alertes":
+            return cmd_alertes(racine, a.essai)
         if a.cmd == "tri":
             return cmd_tri(racine)
         if a.cmd == "essai":

@@ -61,3 +61,16 @@ pays:
   jours_validite: 30
   max_par_jour: 2             # mises à jour étalées, après l'envoi de la veille
   caracteres_par_page: 40000
+
+alertes:
+  heure_debut: 7              # heure de Paris ; rien avant
+  heure_fin: 22               # rien à partir de cette heure
+  max_par_jour: 3
+  gravite_min: [80, 86, 92]   # 1re, 2e et 3e alerte du jour : la barre monte pour garder de la place au pire
+  fenetre_heures: 6           # articles regardés
+  fraicheur_heures: 3         # au moins un article confirmant doit être plus récent
+  ecart_heures: 3             # délai minimal entre deux alertes sur la même affaire…
+  gravite_sans_delai: 95      # … sauf extrême gravité
+  candidats: 14
+  jours_memoire: 3
+  ia: {pause_secondes: 5, max_appels: 10, delai_secondes: 90, duree_max_minutes: 10}
