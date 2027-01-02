@@ -23,7 +23,7 @@ S_TRI = _obj(evenements=_liste(_obj(
     theme={"type": "string", "enum": THEMES}, pays=_liste(T), morts={"type": "integer", "minimum": 0})))
 S_FUSION = _obj(groupes=_liste(_liste(T)), notes=_liste(_obj(id=T, importance={"type": "integer", "minimum": 0, "maximum": 100})))
 S_FICHES = _obj(fiches=_liste(_obj(
-    id=T, titre=T, phrase=T, resume=T, pourquoi=T, fait_nouveau={"type": "boolean"}, hors_sujet=_liste(T),
+    id=T, titre=T, phrase=T, resume=T, pourquoi=T, fait_nouveau={"type": "boolean"}, hors_sujet=_liste(T), faits_cles=_liste(T), article_principal=T,
     termes=_liste(_obj(anglais=T, francais=T)),
     versions=_liste(_obj(camp=T, recit=T, articles=_liste(T))),
     probable=_obj(texte=T, raison=T, confiance={"type": "string", "enum": ["faible", "moyenne", "élevée", "impossible à trancher"]},
@@ -36,7 +36,8 @@ S_FICHES = _obj(fiches=_liste(_obj(
 S_DOUBLONS = _obj(groupes=_liste(_liste(T)))
 S_SUIVI = _obj(liens=_liste(_obj(avant=T, aujourdhui=T)))
 S_VERIF = _obj(verifications=_liste(_obj(
-    id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T)))
+    id=T, fidele={"type": "boolean"}, problemes=_liste(T), resume_corrige=T,
+    faits_a_retirer=_liste({"type": "integer"}))))
 
 C_TRI = """Trie ces événements. « majeur » = un fait nouveau qui compte au-delà de sa ville : conflit, décision d'un État,
 élection, sanction, économie, énergie, catastrophe avec de nombreuses victimes, épidémie, vraie avancée scientifique ou
@@ -62,6 +63,12 @@ C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles
   sujets : n'en garde que ce qui concerne le titre. Ne mélange jamais deux événements dans une fiche.
 - fait_nouveau : faux si les articles ne sont qu'une analyse, une tribune, un bilan annuel, une statistique cumulée, un rapport ou un conseil général, ou une prévision.
   Vrai si une épidémie, une guerre ou une catastrophe EN COURS franchit un seuil ou s'aggrave (exemple : 7 000 morts d'Ebola).
+- faits_cles : faits précis et distincts qui complètent le résumé, un par ligne, du plus important au moins important.
+  Jusqu'à 8 si l'événement a beaucoup d'articles (cibles, dirigeants tués ou visés, bilans, ripostes, pays touchés, énergie,
+  transports, marchés, diplomatie, suite annoncée) ; vide si le résumé dit tout. Attribue ce qui n'est affirmé que par un camp.
+- pourquoi : la CONSÉQUENCE pour le monde, une région, l'économie ou la vie des gens (« ce que ça change »). Jamais la cause
+  ni la justification de l'événement, et jamais une répétition du résumé.
+- article_principal : id de l'article qui annonce le plus directement le fait du titre, si possible en français ou en anglais.
 - phrase : LE fait du jour en une phrase de 25 mots au plus, lisible seule.
 - titre : court, factuel. resume : 2 à 4 phrases compréhensibles sans connaissance préalable. pourquoi : 1 à 2 phrases.
 - termes : mots anglais utiles de l'actualité, avec leur traduction (3 au plus).
@@ -70,18 +77,24 @@ C_FICHES = """Écris une fiche par événement, uniquement d'après ses articles
 - probable : version la plus probable et la raison. Si rien ne permet de trancher, confiance = « impossible à trancher ».
   porte_sur : « fait établi » seulement si tu décris ce qui s'est déjà passé. N'écris pas une prévision ici : elle va dans scenarios.
 - reactions : réactions PROBABLES des pays concernés (hypothèses). « appui » : le fait précis, écrit en une phrase,
-  tiré des fiches pays ou des articles ; jamais un id ni un simple nom de pays. Pas de fait, pas de réaction. Jamais de cliché national.
+  tiré des fiches pays ou des articles ; jamais un id ni un simple nom de pays. Il doit expliquer
+  directement CETTE réaction (pas un rappel historique sans lien). Pas de fait, pas de réaction. Ne présente pas comme
+  réaction probable ce qui a déjà eu lieu. Jamais de cliché national.
 - chaine : étapes de cause à effet, de l'événement au quotidien ou aux marchés. Vide si trop spéculatif.
 - entreprises : celles nommées dans les articles ou dont le lien est direct et évident. Effet « incertain » dans le doute.
 - scenarios : 0 à 3, avec une échéance et un signal concret à surveiller. Aucun pourcentage. Aucun conseil d'achat ou de vente.
-- termine : vrai seulement si un article dit que l'événement est fini.
+- termine : vrai seulement si l'AFFAIRE entière est close (procès jugé, trêve expirée, crue finie). Une mort ou une attaque
+  dans un conflit en cours n'est jamais « terminé ».
 - confirment : id de TOUS les articles qui rapportent bien le fait central du titre, et pas seulement un sujet voisin.
 - dementi_par : id des articles qui réfutent l'information par une preuve ou une source indépendante. Le simple
   démenti d'une partie accusée ne compte pas : il va dans versions."""
 C_VERIF = """Tu es le second relecteur. Compare chaque fiche à ses articles, phrase par phrase. fidele = faux si un fait,
 chiffre, nom, lieu ou lien de cause du résumé ou des versions n'est pas dans les articles, ou si une incertitude
 a disparu. Lis aussi tous les titres : si un fait majeur et récent y figure et manque
-dans le résumé, c'est un problème. Liste les problèmes. resume_corrige : résumé corrigé, fidèle aux articles (recopie le résumé s'il est bon)."""
+dans le résumé, c'est un problème. Liste les problèmes. Un titre d'article est une preuve suffisante.
+resume_corrige : le résumé à publier, corrigé et fidèle (recopie-le s'il est bon). Il s'adresse au lecteur et parle de
+l'événement : n'y commente jamais les articles, les extraits ou ta relecture.
+faits_a_retirer : numéros (1, 2, 3…) des faits_cles qu'aucun article ne soutient."""
 C_DOUBLONS = """Voici les fiches de la veille du jour. Réunis les id qui racontent le même fait sous deux titres différents
 (exemple : « Yamal ralentit ses exportations » et « Ralentissement du GNL de Yamal »). Deux faits distincts d'un même conflit
 ne sont pas des doublons. Ne renvoie que les groupes d'au moins deux id ; liste vide s'il n'y en a pas."""
@@ -92,6 +105,7 @@ l'id du sujet d'aujourd'hui qui le prolonge, ou « aucun »."""
 
 
 TITRES_MAX = 45
+GROS = 40            # au-delà, l'événement est traité seul, avec plus d'articles
 
 
 def _donnees(e: Evenement, code: str, n: int) -> tuple[dict, dict]:
@@ -105,7 +119,7 @@ def _donnees(e: Evenement, code: str, n: int) -> tuple[dict, dict]:
     variete = premiers[:max(n - 4, n // 2)]
     detail = variete + [a for a in recents if a not in variete][:n - len(variete)]
     detail.sort(key=lambda a: a.date or "", reverse=True)
-    tous = detail + [a for a in recents if a not in detail][:TITRES_MAX - len(detail)]
+    tous = detail + [a for a in recents if a not in detail][:(130 if len(e.articles) > GROS else TITRES_MAX) - len(detail)]
     index = {f"{code}.A{i}": a for i, a in enumerate(tous, 1)}
     return {"id": code, "niveau": e.niveau, "articles": [
         {"id": k, "source": a.source_nom, "type": a.type, "etat": a.etat, "date": a.date, "titre": a.titre,
@@ -135,6 +149,21 @@ def _par_lots(ia, role, consigne, lots, schema, cle, erreurs):
 
 def _lots(x, n):
     return [x[i:i + n] for i in range(0, len(x), n)]
+
+
+def _lots_par_taille(x, n):
+    """Un très gros événement passe seul : sinon il écrase les autres, ou l'inverse."""
+    gros = [[d] for d in x if len(d["articles"]) > GROS]
+    return gros + _lots([d for d in x if len(d["articles"]) <= GROS], n)
+
+
+_META = re.compile(r"\b(l'article|les articles|cet article|un article|l'extrait|les extraits|le résumé|texte fourni|"
+                   r"sans plus de détails|ne fournit|n'est pas précisé dans)\b", re.I)
+_ANGLAIS = re.compile(r"\b(the|of|and|with|its|from|which|has been|are)\b")
+
+
+def anglais(texte: str) -> bool:
+    return len(_ANGLAIS.findall(texte)) >= 2
 
 
 def candidats(evenements, n):
@@ -229,7 +258,7 @@ def _appui(texte: str, idx) -> str:
     codes = [c for c in _CODE.findall(texte) if c in idx]
     reste = re.sub(r"[\W_]+", " ", _CODE.sub("", texte)).strip()
     if len(reste.split()) >= 5:
-        return texte.strip()
+        return "" if anglais(texte) else texte.strip()
     return f"{idx[codes[0]].source_nom} : « {idx[codes[0]].titre} »" if codes else ""
 
 
@@ -248,11 +277,15 @@ def _composer(e: Evenement, t: dict, idx: dict, f: dict | None, v: dict | None) 
     ecartes, rang = set(), {}
     if f:
         f = {k: x for k, x in f.items() if k not in ("id", "fait_nouveau")}
+        principal = f.pop("article_principal")
         r["titre"], r["phrase"] = _sans_codes(f.pop("titre"), idx), _sans_codes(f.pop("phrase"), idx)
         confirment = [a for a in f.pop("confirment") if a in idx]
         cites = [a for ver in f["versions"] for a in ver["articles"] if a in idx]
         # Les articles qui confirment ET sont cités passent devant : le premier sert de lien principal
-        rang = {a: (a not in confirment) + (a not in cites) for a in idx}
+        # À égalité, un lien en français puis en anglais ; l'article désigné par l'IA passe en tête s'il confirme le fait
+        rang = {a: ((a not in confirment) + (a not in cites), {"fr": 0, "en": 1}.get(idx[a].langue, 2)) for a in idx}
+        if principal in confirment:
+            rang[principal] = (-1, 0)
         ecartes = {a for a in f.pop("hors_sujet") if a in idx} - set(confirment) - set(cites)
         # Une version sans article réel derrière elle est supprimée
         for ver in f["versions"]:
@@ -285,32 +318,39 @@ def _composer(e: Evenement, t: dict, idx: dict, f: dict | None, v: dict | None) 
             r["controle"] = "relu, fidèle aux articles"
         else:
             r["controle"], r["problemes"] = "corrigé à la relecture", _sans_codes(v["problemes"][:5], idx)
-            f["resume"] = v["resume_corrige"].strip() or f["resume"]
-        connus = _nombres(" ".join(f"{a.titre} {a.extrait}" for a in idx.values()))
+            corrige = v["resume_corrige"].strip()
+            if corrige and not _META.search(corrige):
+                f["resume"] = corrige
+            elif corrige:                      # la relecture a commenté au lieu de corriger
+                r["controle"] = "relu, réserves signalées"
+        if v:
+            f["faits_cles"] = [x for i, x in enumerate(f["faits_cles"], 1) if i not in v["faits_a_retirer"]]
+        connus = _nombres(" ".join(f"{a.titre} {a.extrait} {(a.date or '')[:4]}" for a in idx.values()))
+        f["faits_cles"] = [x for x in f["faits_cles"] if not _nombres(x) - connus][:8]   # chiffre introuvable : fait retiré
         absents = sorted(_nombres(f"{f['resume']} {r['phrase']}") - connus)
         if absents:
             r["problemes"].append("Chiffre non retrouvé tel quel dans les extraits : " + ", ".join(absents))
         r["analyse"] = _sans_codes(f, idx)
     r["sources"] = [{"nom": a.source_nom, "type": a.type, "etat": a.etat, "titre": a.titre, "lien": a.lien}
-                    for k, a in sorted(idx.items(), key=lambda x: rang.get(x[0], 2)) if k not in ecartes][:15]
+                    for k, a in sorted(idx.items(), key=lambda x: rang.get(x[0], (2, 2))) if k not in ecartes][:15]
     return r
 
 
 def rediger(ia: IA, majeurs, fiches_pays: dict, cfg, erreurs) -> list[dict]:
     entrees, index = [], {}
     for i, (e, t) in enumerate(majeurs, 1):
-        d, idx = _donnees(e, f"M{i}", cfg["articles_par_fiche"])
+        d, idx = _donnees(e, f"M{i}", cfg["articles_par_fiche"] * (3 if len(e.articles) > GROS else 1))
         d["fiches_pays"] = {p: fiches_pays[p] for p in t["pays"][:4] if p in fiches_pays}
         entrees.append(d)
         index[f"M{i}"] = idx
-    fiches = _par_lots(ia, "fort", C_FICHES, _lots(entrees, cfg["lot_fiches"]), S_FICHES, "fiches", erreurs)
+    fiches = _par_lots(ia, "fort", C_FICHES, _lots_par_taille(entrees, cfg["lot_fiches"]), S_FICHES, "fiches", erreurs)
     manquent = [d for d in entrees if d["id"] not in fiches]
     if fiches and manquent:                    # seconde chance, une par une
         fiches |= _par_lots(ia, "leger", C_FICHES, _lots(manquent, 1), S_FICHES, "fiches", erreurs)
     a_verifier = [{"id": d["id"], "articles": d["articles"],
-                   "fiche": {k: fiches[d["id"]][k] for k in ("titre", "phrase", "resume", "pourquoi", "versions")}}
+                   "fiche": {k: fiches[d["id"]][k] for k in ("titre", "phrase", "resume", "pourquoi", "faits_cles", "versions")}}
                   for d in entrees if d["id"] in fiches]
-    verifs = _par_lots(ia, "leger", C_VERIF, _lots(a_verifier, cfg["lot_fiches"]), S_VERIF, "verifications", erreurs)
+    verifs = _par_lots(ia, "leger", C_VERIF, _lots_par_taille(a_verifier, cfg["lot_fiches"]), S_VERIF, "verifications", erreurs)
 
     sortie = []
     for i, (e, t) in enumerate(majeurs, 1):

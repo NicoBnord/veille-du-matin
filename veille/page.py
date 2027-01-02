@@ -76,7 +76,11 @@ def messages_telegram(e: dict, url: str, limite: int = 3900) -> list[str]:
     blocs = [f"<b>Veille du {date_fr(e['date'])}</b>\n{len(e['fiches'])} événements majeurs"]
     if une:
         blocs.append("<b>L'ESSENTIEL</b>")
-        blocs += [f"{i}. <b>{lien(f)}</b>\n{x(accroche(f)[:350])}\n<i>{etat(f)}</i>" for i, f in enumerate(une, 1)]
+        for i, f in enumerate(une, 1):
+            # Les points clés du sujet n°1, et de tout autre événement hors norme
+            cles = (f["analyse"] or {}).get("faits_cles", [])[:5] if i == 1 or f.get("nb_articles", 0) > 40 else []
+            blocs.append(f"{i}. <b>{lien(f)}</b>\n{x(accroche(f)[:350])}\n"
+                         + "".join(f"   – {x(c[:220])}\n" for c in cles) + f"<i>{etat(f)}</i>")
     faible = lambda f: f["niveau"] == "probable" and f.get("importance", 100) < 58
     bref = [f for _, fiches in themes for f in fiches if faible(f)]
     themes = [(t, reste) for t, fiches in themes if (reste := [f for f in fiches if not faible(f)])]

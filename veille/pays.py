@@ -6,17 +6,19 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import quote
 
-from .analyse import T, _liste, _obj
+from .analyse import T, _liste, _obj, anglais
 from .collecte import telecharger
 from .ia import IA, IAErreur
 
 RUBRIQUES = {"besoins_vitaux": "Besoins vitaux", "dependances": "Dépendances", "allies": "Alliés et partenaires",
              "rivaux": "Rivaux", "priorites": "Priorités du pouvoir", "contraintes": "Contraintes intérieures",
              "lignes_rouges": "Lignes rouges", "reactions_passees": "Réactions passées"}
+VERSION = 2            # à augmenter pour refaire toutes les fiches
 _FAIT = _obj(fait=T, page={"type": "integer"}, extrait=T)
 SCHEMA = _obj(**{r: _liste(_FAIT, maxItems=5) for r in RUBRIQUES})
 CONSIGNE = """Remplis la fiche du pays uniquement d'après les pages fournies : 3 à 5 faits par rubrique quand les pages le permettent.
-Préfère les faits récents à l'histoire ancienne. Chaque fait : une phrase courte en français,
+Préfère les faits récents à l'histoire ancienne. Chaque fait : une phrase courte en FRANÇAIS
+correct, avec tous les accents et les nombres en chiffres,
 « page » = numéro de la page, « extrait » = 5 à 14 mots RECOPIÉS EXACTEMENT de cette page (en anglais) qui le prouvent.
 Donne les dates quand la page les donne. Rubrique vide si la page ne dit rien. Jamais de trait de caractère national."""
 
@@ -64,6 +66,8 @@ def mettre_a_jour(ia: IA, conf: dict, reglages: dict, dossier: Path, jour: str, 
     for p in conf["pays"]:
         f = dossier / f"{p['code']}.json"
         maj = json.loads(f.read_text(encoding="utf-8"))["date"] if f.exists() else "2000-01-01"
+        if f.exists() and json.loads(f.read_text(encoding="utf-8")).get("version", 1) < VERSION:
+            maj = "2000-01-01"
         if (date.fromisoformat(jour) - date.fromisoformat(maj)).days >= cfg["jours_validite"]:
             a_faire.append((maj, p, f))
     for _, p, f in sorted(a_faire, key=lambda x: x[0])[:maximum]:
@@ -79,13 +83,19 @@ def mettre_a_jour(ia: IA, conf: dict, reglages: dict, dossier: Path, jour: str, 
                         chiffres.append({"nom": nom, **x})
                 except Exception:
                     erreurs.append(f"{p['nom']} : indicateur {ind} indisponible")
-            brut = ia.demander("leger", CONSIGNE, {"pays": p["nom"], "pages": [
-                {"page": i, "titre": w["titre"], "texte": w["texte"]} for i, w in enumerate(pages, 1)]}, SCHEMA)
+            for essai in range(3):
+                brut = ia.demander("leger", CONSIGNE, {"pays": p["nom"], "pages": [
+                    {"page": i, "titre": w["titre"], "texte": w["texte"]} for i, w in enumerate(pages, 1)]}, SCHEMA)
+                tous = [x["fait"] for r in brut.values() for x in r]
+                if tous and not any(anglais(x) for x in tous) and sum(bool(re.search("[éèêàçôîù]", x)) for x in tous) > len(tous) / 2:
+                    break
+            else:
+                raise IAErreur("fiche mal écrite (anglais ou sans accents)")
             faits = filtrer(brut, pages)
             print(f"{p['nom']} : {sum(map(len, faits.values()))} faits prouvés sur {sum(map(len, brut.values()))} proposés")
             if sum(map(len, faits.values())) < 5:
                 raise IAErreur("trop peu de faits prouvés, ancienne fiche conservée")
-            f.write_text(json.dumps({"code": p["code"], "nom": p["nom"], "date": jour, "faits": faits, "chiffres": chiffres,
+            f.write_text(json.dumps({"code": p["code"], "nom": p["nom"], "version": VERSION, "date": jour, "faits": faits, "chiffres": chiffres,
                                      "pages": [{"titre": w["titre"], "lien": w["lien"]} for w in pages]},
                                     ensure_ascii=False, indent=1), encoding="utf-8")
         except Exception as e:      # une fiche ratée ne bloque pas les autres

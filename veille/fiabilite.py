@@ -17,6 +17,12 @@ def classer(e: Evenement) -> Evenement:
     fusionner_reprises(e)
     etiquetes = [a for a in e.articles if a.type not in ("inconnu", "reseau")]
     e.origines = sorted({a.origine for a in etiquetes})
+    # Un même média ne compte qu'une fois, même s'il publie une dépêche et un article maison.
+    # Un agrégateur compte au plus pour deux : ses « journaux » sont parfois des communiqués.
+    medias = {a.source_id for a in etiquetes}
+    plafond = len(medias) + any(a.type == "agregateur" for a in etiquetes)
+    e.origines = e.origines[:plafond] if all(not o.startswith("etat:") for o in e.origines) else \
+        sorted(e.origines, key=lambda o: o.startswith("etat:"))[:plafond]
     hors_etat = [o for o in e.origines if not o.startswith("etat:")]
     e.dementi_signale = any(_DEMENTI.search(a.titre) for a in e.articles)
 

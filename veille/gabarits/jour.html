@@ -21,10 +21,11 @@
 <h3 class="sujet">{{ f.titre }}</h3>
 {% if a %}
 <p>{{ a.resume }}</p>
+{% if a.faits_cles %}<ul>{% for c in a.faits_cles %}<li>{{ c }}</li>{% endfor %}</ul>{% endif %}
 <p><strong>Pourquoi c’est important.</strong> {{ a.pourquoi }}</p>
 <details><summary>Analyse complète</summary>
 {% if a.versions %}<h3>Ce que dit chaque camp</h3><ul>{% for v in a.versions %}<li><strong>{{ v.camp }}</strong> : {{ v.recit }} {% for s in v.sources %}<a href="{{ s.lien }}">{{ s.nom }}</a>{{ ", " if not loop.last }}{% endfor %}</li>{% endfor %}</ul>{% endif %}
-<h3>Version la plus probable</h3><p>{{ a.probable.texte }} {{ a.probable.raison }}</p><p class="doux">Confiance : {{ a.probable.confiance }}</p>
+{% if a.versions|length > 1 %}<h3>Version la plus probable</h3><p>{{ a.probable.texte }} {{ a.probable.raison }}</p>{% endif %}<p class="doux">Confiance : {{ a.probable.confiance }}</p>
 {% if a.reactions %}<h3>Réactions probables</h3><ul>{% for r in a.reactions %}<li><strong>{{ r.pays }}</strong> : {{ r.reaction }} <span class="doux">Appui : {{ r.appui }}</span></li>{% endfor %}</ul>{% endif %}
 {% if a.chaine %}<h3>Chaîne d’impacts</h3><ol>{% for c in a.chaine %}<li>{{ c }}</li>{% endfor %}</ol>{% endif %}
 {% if a.entreprises %}<h3>Entreprises touchées</h3><ul>{% for x in a.entreprises %}<li><strong>{{ x.nom }}</strong>, effet {{ x.effet }} : {{ x.pourquoi }}</li>{% endfor %}</ul>{% endif %}

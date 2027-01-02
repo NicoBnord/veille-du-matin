@@ -11,7 +11,7 @@ from veille.modeles import Evenement
 
 def fiche(id, **k):
     f = {"id": id, "titre": "Séisme <b>fort</b>", "resume": "Un séisme a fait 12 blessés.", "pourquoi": "Port touché.", "phrase": "Séisme <b>fort</b> au Pérou.",
-         "fait_nouveau": True, "hors_sujet": [],
+         "fait_nouveau": True, "hors_sujet": [], "faits_cles": [], "article_principal": "",
          "termes": [{"anglais": "earthquake", "francais": "séisme"}],
          "versions": [{"camp": "Autorités", "recit": "12 blessés", "articles": [id + ".A1"]},
                       {"camp": "Inventé", "recit": "x", "articles": ["M9.A9"]}],
@@ -40,7 +40,7 @@ class FausseIA:
             return {"fiches": [fiche(x["id"]) for x in d]}
         if schema is analyse.S_VERIF:
             return {"verifications": [{"id": x["id"], "fidele": False, "problemes": ["chiffre absent"],
-                                       "resume_corrige": "Un séisme a fait 99 blessés."} for x in d]}
+                                       "resume_corrige": "Un séisme a fait 99 blessés.", "faits_a_retirer": [1]} for x in d]}
         raise mod_ia.IAIndisponible("fin")
 
 
@@ -326,3 +326,41 @@ def test_section_en_bref():
     m = "".join(page.messages_telegram({"date": "2026-01-01", "fiches": [f(f"Une{i}", 90) for i in range(5)] + [f("Gros", 60), f("Petit", 55)],
                                         "avis": [], "silencieux": []}, ""))
     assert m.index("Gros") < m.index("EN BREF") < m.index("Petit")
+
+
+def test_faits_cles_controles():
+    """Le fait n°1 est rejeté à la relecture, le n°3 contient un chiffre introuvable."""
+    f = _un(_avec(faits_cles=["Faux", "Un dirigeant visé", "Il y a 777 morts"]), art("a", titre="Quake"))[0]
+    assert f["analyse"]["faits_cles"] == ["Un dirigeant visé"]
+
+
+def test_relecture_qui_commente_est_refusee():
+    class X(FausseIA):
+        def demander(self, role, c, d, s):
+            r = super().demander(role, c, d, s)
+            if s is analyse.S_VERIF:
+                r["verifications"][0]["resume_corrige"] = "Un article d'Infobae mentionne une attaque, sans plus de détails."
+            return r
+    f = _un(X, art("a", titre="12 hurt"))[0]
+    assert f["analyse"]["resume"] == "Un séisme a fait 12 blessés." and "réserves" in f["controle"]
+
+
+def test_un_media_compte_une_fois():
+    n = lambda *a: fiabilite.classer(Evenement("x", "t", list(a)))
+    assert n(art("scmp", titre="Un"), art("scmp", titre="Deux", origine="agence:AFP")).niveau == "probable"
+    aa = [art("allafrica", "agregateur", titre=f"Titre {i}", origine=f"journal:{i}") for i in range(6)]
+    assert len(n(*aa).origines) == 2 and len(n(*aa, art("rfi"), art("guardian")).origines) == 4
+
+
+def test_gros_evenement_seul_et_lien_principal():
+    gros, petits = {"articles": [0] * 90}, [{"articles": [0]}] * 7
+    assert [len(x) for x in analyse._lots_par_taille(petits + [gros], 5)] == [1, 5, 2]
+    a = [art("folha", titre="Um", langue="pt"), art("cnbc", titre="One", langue="en"), art("rfi", titre="Un", langue="fr")]
+    v = lambda: [{"camp": "A", "recit": "r", "articles": ["M1.A1", "M1.A2", "M1.A3"]}]
+    noms = lambda **k: [x["nom"] for x in _un(_avec(versions=v(), confirment=["M1.A1", "M1.A2", "M1.A3"], **k), *a)[0]["sources"]]
+    assert noms() == ["rfi", "cnbc", "folha"] and noms(article_principal="M1.A2")[0] == "cnbc"
+
+
+def test_appui_anglais_rejete():
+    r = [{"pays": "Israël", "reaction": "r", "appui": "Israel's relations with Iran are influenced by the conflict and its program"}]
+    assert _un(_avec(reactions=r), art("a"))[0]["analyse"]["reactions"] == []
